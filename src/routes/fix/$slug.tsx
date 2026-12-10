@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound, stripSearchParams } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect, stripSearchParams } from "@tanstack/react-router";
 import { Fragment, useState } from "react";
 import {
   ArrowLeft,
@@ -43,6 +43,14 @@ function metaDescription(fix: { summary: string; device: string; metaDescription
 export const Route = createFileRoute("/fix/$slug")({
   validateSearch: filterSearch,
   search: { middlewares: [stripSearchParams(emptyFilters)] },
+  // A fix page never depends on directory filters. Filtered variants (e.g. ?app=WhatsApp)
+  // were being crawled as separate URLs, so send them permanently to the clean address.
+  beforeLoad: ({ search, params }) => {
+    const hasFilter = (Object.keys(emptyFilters) as (keyof typeof emptyFilters)[]).some(
+      (k) => search[k] !== emptyFilters[k],
+    );
+    if (hasFilter) throw redirect({ to: "/fix/$slug", params, search: emptyFilters, statusCode: 301 });
+  },
   loader: ({ params }) => {
     const fix = fixes.find((f) => f.slug === params.slug);
     if (!fix) throw notFound();
@@ -372,7 +380,7 @@ function FixContent({ fix }: { fix: (typeof fixes)[number] }) {
                 key={r.slug}
                 to="/fix/$slug"
                 params={{ slug: r.slug }}
-                search={filters}
+                search={emptyFilters}
                 className="spotlight-card rounded-2xl p-4 focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <p className="font-semibold">{r.title}</p>

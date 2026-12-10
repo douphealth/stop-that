@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
-import { fixes, type FixFilters } from "@/lib/fixes";
+import { emptyFilters, fixes, type FixFilters } from "@/lib/fixes";
 import { AppBadge } from "@/components/AppBadge";
 
 type SimItem = {
@@ -155,7 +155,7 @@ export function HeroNoiseSimulator({ filters }: { filters: FixFilters }) {
                       <Link
                         to="/fix/$slug"
                         params={{ slug: item.slug }}
-                        search={filters}
+                        search={emptyFilters}
                         className="shrink-0 font-semibold text-primary hover:underline"
                       >
                         Real fix →

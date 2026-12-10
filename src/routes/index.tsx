@@ -427,7 +427,7 @@ function Index() {
                     <Link
                       to="/fix/$slug"
                       params={{ slug: f.slug }}
-                      search={filters}
+                      search={emptyFilters}
                       className="font-display text-base font-bold text-foreground transition-colors group-hover:text-primary"
                     >
                       {f.title}
@@ -519,7 +519,7 @@ function Index() {
                 <Link
                   to="/fix/$slug"
                   params={{ slug: f.slug }}
-                  search={filters}
+                  search={emptyFilters}
                   className="outline-none after:absolute after:inset-0 after:rounded-2xl focus-visible:after:ring-2 focus-visible:after:ring-ring"
                 >
                   <h2 className="text-lg font-bold leading-snug transition-colors group-hover:text-primary">
@@ -605,7 +605,7 @@ function Index() {
               <Link
                 to="/fix/$slug"
                 params={{ slug: peekFix.slug }}
-                search={filters}
+                search={emptyFilters}
                 onClick={() => setPeekFix(null)}
                 className="inline-flex items-center gap-1.5 rounded-full bg-hot px-4 py-2 text-xs font-semibold text-primary-foreground shadow-md"
               >
