@@ -18,7 +18,26 @@ export function shortAnswer(f: Fix): string {
 }
 
 export const otherDevices = (f: Fix) => fixes.filter((x) => x.slug !== f.slug && x.app === f.app && x.category === f.category && x.device !== f.device);
-export const sameCategory = (f: Fix, n = 8) => fixes.filter((x) => x.app !== f.app && x.category === f.category).slice(0, n);
+/**
+ * Fixes from other apps in the same category: neighbours on both sides of this fix (wrapping round), so every fix is
+ * linked from several others. Taking the category's first n linked the same few fixes from everywhere.
+ */
+/** Neighbours of `f` in `list` on both sides, wrapping round, skipping `f` itself and anything `skip` rejects. */
+const ring = (list: Fix[], f: Fix, n: number, skip: (x: Fix) => boolean = () => false) => {
+  const i = Math.max(0, list.findIndex((x) => x.slug === f.slug)), len = list.length, out: Fix[] = [];
+  for (let k = 1; k < len && out.length < n; k++) {
+    const x = list[(((i + (k % 2 ? (k + 1) / 2 : -k / 2)) % len) + len) % len];
+    if (x && x.slug !== f.slug && !skip(x) && !out.includes(x)) out.push(x);
+  }
+  return out;
+};
+/** Other fixes for the same app, neighbours first, so each is linked from several of its siblings. */
+export const sameApp = (f: Fix, n = 4) => ring(fixes.filter((x) => x.app === f.app), f, n);
+export const sameCategory = (f: Fix, n = 8) => {
+  // Interleave apps first, so a run of one app's fixes does not leave its middle out of every other app's reach.
+  const list = fixes.filter((x) => x.category === f.category && x.app !== f.app || x.slug === f.slug);
+  return ring(list, f, n);
+};
 export const statusText = (f: Fix) => statusLabel[f.status];
 
 export function fixFaq(f: Fix): QA[] {

@@ -22,7 +22,7 @@ import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useSaved } from "@/lib/saved";
 import { useSilenced } from "@/lib/app-theme";
-import { fixFaq, otherDevices, sameCategory, shortAnswer } from "@/lib/fix-content";
+import { fixFaq, otherDevices, sameApp, sameCategory, shortAnswer } from "@/lib/fix-content";
 
 const DEVICE_LABEL: Record<string, string> = {
   iphone: "iPhone",
@@ -165,7 +165,7 @@ function FixContent({ fix }: { fix: (typeof fixes)[number] }) {
   const { saved, toggle } = useSaved();
   const { silenced, toggleSilenced, markSilenced } = useSilenced();
 
-  const related = fixes.filter((f) => f.app === fix.app && f.slug !== fix.slug).slice(0, 4);
+  const related = sameApp(fix);
   const isSilenced = silenced.includes(fix.slug);
   const pct = fix.steps.length ? Math.round((done.length / fix.steps.length) * 100) : 0;
 
