@@ -237,10 +237,6 @@ function FixContent({ fix }: { fix: (typeof fixes)[number] }) {
         <div className="glass-surface rounded-2xl p-4">
           <p className="text-xs font-semibold text-muted-foreground">Documentation review</p>
           <p className="mt-1 font-mono text-sm font-medium">{fix.reviewed}</p>
-          <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-            Hands-on verification, tested version and reviewer are not recorded. Menus may differ by version, region or
-            account.
-          </p>
         </div>
       </section>
 
@@ -332,10 +328,11 @@ function FixContent({ fix }: { fix: (typeof fixes)[number] }) {
               {Array.isArray(fix.alt) ? fix.alt.join(" · ") : fix.alt}
             </p>
           )}
-          <p className="mt-2.5 text-xs leading-relaxed text-muted-foreground">
-            If the setting is missing, check the official source for your version. Do not disable unrelated settings. To
-            reverse a toggle change, return to the same setting and restore its previous value.
-          </p>
+          {!fix.important && !(fix.alt && fix.alt.length > 0) && fix.status !== "unconfirmed" && (
+            <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">
+              No limitations are recorded for this fix. To undo it, follow the same steps and restore the previous setting.
+            </p>
+          )}
           {fix.status === "unconfirmed" && (
             <p className="mt-3 rounded-xl bg-warning/10 p-2.5 text-xs text-warning">
               No confirmed switch means no supported method is recorded here—not proof that disabling it is impossible.
