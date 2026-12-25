@@ -3,7 +3,10 @@ import { useEffect, useState, type ReactNode } from "react";
 import { ArrowUp, Moon, Search, Sun } from "lucide-react";
 import { fixes } from "@/lib/fixes";
 import { useSilenced } from "@/lib/app-theme";
+import { appPages } from "@/lib/guide-links";
 import { CommandPalette } from "@/components/CommandPalette";
+
+const FOOTER = [["/about", "About"], ["/contact", "Contact"], ["/terms", "Terms"], ["/privacy", "Privacy policy"]] as const;
 
 export function SiteShell({ children }: { children: ReactNode }) {
   const { silenced } = useSilenced();
@@ -105,6 +108,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 key={to}
                 to={to}
                 activeOptions={{ exact: true }}
+                // Pages without ads get a fresh document, so an ad script from the last page does not follow.
+                reloadDocument={to === "/about"}
                 className="rounded-full px-2.5 py-1.5 font-medium text-muted-foreground transition hover:text-foreground sm:px-3.5"
                 activeProps={{ className: "bg-secondary text-foreground ring-1 ring-border" }}
               >
@@ -170,10 +175,14 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <main className="relative z-10">{children}</main>
 
       <footer className="relative z-10 mt-24 border-t border-border py-10 text-center text-sm text-muted-foreground">
-        Independent guide. Every fix links to official vendor documentation. Not affiliated with any app listed.{" "}
-        <a href="/privacy" className="underline underline-offset-4 hover:text-foreground">
-          Privacy policy
-        </a>
+        <p className="px-5">Independent guide. Every fix links to official vendor documentation. Not affiliated with any app listed.</p>
+        <nav aria-label="Footer" className="mt-3 flex flex-wrap justify-center gap-x-5 px-5">
+          {[...appPages.map((p) => [`/apps/${p.slug}`, `${p.app} settings`] as const), ...FOOTER].map(([href, label]) => (
+            <a key={href} href={href} className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-foreground">
+              {label}
+            </a>
+          ))}
+        </nav>
       </footer>
 
       <button

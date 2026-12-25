@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, ChevronDown, Sparkles } from "lucide-react";
-import { apps, emptyFilters, fixes } from "@/lib/fixes";
+import { apps, fixes } from "@/lib/fixes";
+import { appPageOf, fixLink, placeOf } from "@/lib/guide-links";
 import { AppBadge } from "@/components/AppBadge";
 
 const HOMEPAGE_FAQS = [
@@ -10,15 +11,15 @@ const HOMEPAGE_FAQS = [
   },
   {
     q: "Can I stop Uber Eats promotional notifications without missing delivery updates?",
-    a: "On Android, you can often switch off promotional notification categories in Android App notifications while leaving Orders and Delivery alerts on. On iPhone, iOS has no guaranteed system-level Promotions switch for Uber Eats, so check in-app notification preferences first.",
+    a: "Start at Uber: its help says you can select which marketing messages you receive by push, text and email, while receipts and safety messages keep coming. On Android you can also switch off a promotional notification category if the app lists one. iOS has no Promotions switch of its own for Uber Eats.",
   },
   {
     q: "How do I turn off Apple Intelligence AI notification summaries on iPhone?",
-    a: "Apple documents a dedicated switch in iPhone Settings → Notifications → Summarize Notifications where you can disable AI-generated summaries globally or per app, alongside separate toggles for Priority Notifications and Apple Mail AI summaries.",
+    a: "Apple documents a dedicated switch in iPhone Settings → Notifications → Summarize Notifications where you can disable AI-generated summaries, alongside separate toggles for Priority Notifications and Apple Mail AI summaries.",
   },
   {
     q: "How do I stop websites from showing Chrome notification pop-ups?",
-    a: "On desktop Chrome and Android Chrome, open Settings → Privacy and security → Site settings → Notifications to block site notification requests or switch to quieter messaging, plus use Pop-ups and redirects to block intrusive windows.",
+    a: "In Chrome on a computer open Settings → Privacy and security → Site settings → Notifications. There you can block the requests or switch to quieter messaging. On Android the same list is under Settings → Site settings. Pop-ups and redirects have a separate switch next to it.",
   },
   {
     q: "What do 'Can disable', 'Can reduce', and 'No confirmed switch' mean?",
@@ -26,16 +27,18 @@ const HOMEPAGE_FAQS = [
   },
   {
     q: "Are STOP THAT! instructions AI-generated or device-tested?",
-    a: "No steps are AI-guessed. Every fix links directly to official OS vendor or app-maker documentation and lists its documentation review date. Hands-on device testing is not claimed where it is not recorded.",
+    a: "Neither guessed nor tested. The steps are taken from the help pages of the app or phone maker; each page links to them and names the day on which they were read. We have not tried the steps on a device, and we say so on every page.",
   },
 ];
 
 export function AeoDirectorySection({ onSelectApp }: { onSelectApp: (app: string) => void }) {
   const appGroups = apps.map((app) => {
     const list = fixes.filter((f) => f.app === app);
+    // One line per page: the iPhone and Android versions of a fix share an address.
+    const pages = list.filter((f, i) => list.findIndex((x) => placeOf(x.slug)?.page === placeOf(f.slug)?.page) === i);
     const disable = list.filter((f) => f.status === "disable").length;
     const reduce = list.filter((f) => f.status === "reduce").length;
-    return { app, list, disable, reduce };
+    return { app, list, pages, disable, reduce, hub: appPageOf(app) };
   });
 
   const faqJsonLd = {
@@ -50,24 +53,24 @@ export function AeoDirectorySection({ onSelectApp }: { onSelectApp: (app: string
 
   return (
     <div className="mt-16 space-y-14 border-t border-border pt-12">
-      {/* Crawlable 19-App Authority Directory for Internal Linking & Topical SEO */}
+      {/* Directory of all apps */}
       <section aria-labelledby="app-directory-heading">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className="font-mono text-xs font-semibold uppercase tracking-widest text-primary">
-              Browse by App · Internal Directory
+              Browse by app
             </p>
             <h2 id="app-directory-heading" className="mt-1.5 font-display text-2xl font-extrabold sm:text-3xl">
               Every supported app &amp; its top fixes
             </h2>
           </div>
           <p className="text-xs text-muted-foreground">
-            {apps.length} apps · {fixes.length} official-source guides
+            {apps.length} apps · {fixes.length} fixes
           </p>
         </div>
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {appGroups.map(({ app, list, disable, reduce }) => (
+          {appGroups.map(({ app, list, pages, disable, reduce, hub }) => (
             <div key={app} className="spotlight-card flex flex-col rounded-2xl p-4">
               <div className="flex items-center justify-between gap-2">
                 <button
@@ -93,12 +96,10 @@ export function AeoDirectorySection({ onSelectApp }: { onSelectApp: (app: string
               </div>
 
               <ul className="mt-3 space-y-1.5 border-t border-border pt-3 text-xs">
-                {list.slice(0, 2).map((fix) => (
+                {pages.slice(0, 2).map((fix) => (
                   <li key={fix.slug}>
                     <Link
-                      to="/fix/$slug"
-                      params={{ slug: fix.slug }}
-                      search={emptyFilters}
+                      {...fixLink(fix.slug)}
                       className="flex items-center justify-between gap-2 text-muted-foreground transition hover:text-primary"
                     >
                       <span className="truncate">{fix.title}</span>
@@ -106,6 +107,18 @@ export function AeoDirectorySection({ onSelectApp }: { onSelectApp: (app: string
                     </Link>
                   </li>
                 ))}
+                {hub && (
+                  <li>
+                    <Link
+                      to="/apps/$app"
+                      params={{ app: hub.slug }}
+                      className="flex items-center justify-between gap-2 font-semibold text-foreground transition hover:text-primary"
+                    >
+                      <span className="truncate">Which {app} switch does what</span>
+                      <ArrowUpRight className="size-3 shrink-0 opacity-60" />
+                    </Link>
+                  </li>
+                )}
               </ul>
             </div>
           ))}

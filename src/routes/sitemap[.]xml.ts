@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SEO, seoPages } from "@/seo.config";
+import { SEO } from "@/seo.config";
+import { seoPages } from "@/lib/seo-pages";
 
 const esc = (v: string) => v.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" })[c]!);
 

@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SEO, seoPages, LLMS_NOTES } from "@/seo.config";
+import { SEO, LLMS_NOTES } from "@/seo.config";
+import { seoPages } from "@/lib/seo-pages";
 
 // llms.txt (https://llmstxt.org): a plain-text map of the site for AI assistants and answer engines.
 export const Route = createFileRoute("/llms.txt")({

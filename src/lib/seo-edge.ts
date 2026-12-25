@@ -1,12 +1,16 @@
 // Edge SEO, AEO & GEO layer (runs in src/server.ts around the TanStack Start handler).
 // - 301s the production *.pages.dev host and www to the canonical domain (duplicate-content fix)
 // - 301s trailing-slash URLs to the slash-less canonical form
+// - 301s the old one-device fix addresses to the device's anchor on the joined page, in one hop from any host
 // - Serves /llms-full.txt (complete Markdown knowledge base for AI assistants & answer engines)
-// - Serves /ads.txt when AdSense is configured
+// - Serves /ads.txt when AdSense is configured; the ad script only goes on pages named in src/lib/ad-entry.ts
 // - Ensures every indexable HTML page has a self-referencing canonical + og:url + og:image on the canonical host
 // - Adds a rich site-wide JSON-LD graph (Organization, WebSite + SearchAction, WebPage + Speakable, BreadcrumbList)
 import { SEO, LLMS_NOTES } from "../seo.config";
-import { apps, deviceLabel, fixes, statusLabel } from "./fixes";
+import { isAdPage } from "./ad-entry";
+import { emptyFilters, fixes, statusLabel } from "./fixes";
+import { appPageOf, guidePages, movedFix } from "./guide-links";
+import { appGuides, guides, plain, variantsOf, type GuideText } from "./guides";
 
 type Rewriter = {
   on(selector: string, handlers: Record<string, (x: never) => void>): Rewriter;
@@ -24,34 +28,63 @@ function canonicalPath(pathname: string) {
   return pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
 }
 
+function pageMarkdown(page: GuideText, path: string, steps: string[]): string[] {
+  const lines = [
+    `## ${page.title}`,
+    "",
+    `URL: ${ORIGIN}${path}`,
+    `Official pages read: ${page.read}`,
+    "",
+    page.answer,
+    "",
+    ...steps,
+  ];
+  for (const s of page.sections) {
+    lines.push(`### ${s.heading}`, "");
+    for (const b of s.body)
+      lines.push(...("text" in b ? [plain(b.text)] : b.list.map((x) => `- ${plain(x)}`)), "");
+  }
+  lines.push(
+    `### ${page.table.caption}`,
+    "",
+    `| ${page.table.head.join(" | ")} |`,
+    `|${page.table.head.map(() => " --- |").join("")}`,
+  );
+  for (const row of page.table.rows) lines.push(`| ${row.map(plain).join(" | ")} |`);
+  lines.push(
+    "",
+    "Sources:",
+    ...page.sources.map((s) => `- [${s.label}](${s.url}) (read ${s.read})`),
+    "",
+  );
+  return lines;
+}
+
 function buildLlmsFullMarkdown(): string {
-  const lines: string[] = [
-    `# ${SEO.name} — Complete Source-Backed Knowledge Base`,
+  return [
+    `# ${SEO.name}: all pages in one file`,
     "",
     `> ${SEO.description}`,
     "",
-    `Canonical site: ${ORIGIN}`,
-    `Catalog size: ${fixes.length} fixes across ${apps.length} apps`,
+    `Site: ${ORIGIN} (${fixes.length} fixes on ${guides.length} pages)`,
     "",
     ...LLMS_NOTES.map((n) => `- ${n}`),
     "",
-  ];
-  for (const app of apps) {
-    const appFixes = fixes.filter((f) => f.app === app);
-    lines.push(`## ${app} (${appFixes.length} fixes)`, "");
-    for (const f of appFixes) {
-      lines.push(`### ${f.title}`);
-      lines.push(`- **URL:** ${ORIGIN}/fix/${f.slug}`);
-      lines.push(`- **Platform:** ${deviceLabel[f.device] ?? f.device} | **Category:** ${f.category} | **Outcome:** ${statusLabel[f.status]} | **Estimated time:** ${f.estimatedTime} | **Doc reviewed:** ${f.reviewed}`);
-      lines.push(`- **Summary:** ${f.summary}`);
-      lines.push("- **Steps:**");
-      f.steps.forEach((step, idx) => lines.push(`  ${idx + 1}. ${step}`));
-      if (f.important) lines.push(`- **Limitations:** ${f.important}`);
-      lines.push(`- **Official source:** [${f.source.label}](${f.source.url})`);
-      lines.push("");
-    }
-  }
-  return lines.join("\n");
+    ...guides.flatMap((g) =>
+      pageMarkdown(
+        g,
+        `/fix/${g.slug}`,
+        variantsOf(g).flatMap(({ id, label, more, fix }) => [
+          `### ${g.variants.length > 1 ? label : "Steps"} (${statusLabel[fix.status]}, ${fix.estimatedTime}, ${ORIGIN}/fix/${g.slug}#${id})`,
+          "",
+          ...fix.steps.map((step, i) => `${i + 1}. ${step}`),
+          "",
+          ...((more ?? fix.important) ? [plain(more ?? fix.important ?? ""), ""] : []),
+        ]),
+      ),
+    ),
+    ...appGuides.flatMap((p) => pageMarkdown(p, `/apps/${p.slug}`, [])),
+  ].join("\n");
 }
 
 /** Redirects and edge-served AI/SEO documents that run before rendering. */
@@ -72,7 +105,23 @@ export function seoPreflight(request: Request): Response | null {
 
   if (ADSENSE && url.pathname === "/ads.txt") {
     return new Response(`google.com, ${ADSENSE.replace(/^ca-/, "")}, DIRECT, f08c47fec0942fa0\n`, {
-      headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" },
+      headers: {
+        "content-type": "text/plain; charset=utf-8",
+        "cache-control": "public, max-age=3600",
+      },
+    });
+  }
+
+  const moved = movedFix(url.pathname);
+  if (moved) {
+    // Built by hand, because the anchor has to survive. Tracking tags stay, old directory filters go.
+    for (const key of Object.keys(emptyFilters)) url.searchParams.delete(key);
+    return new Response(null, {
+      status: 301,
+      headers: {
+        location: `${ORIGIN}${moved.path}${url.search}#${moved.hash}`,
+        "cache-control": "public, max-age=3600",
+      },
     });
   }
 
@@ -80,17 +129,31 @@ export function seoPreflight(request: Request): Response | null {
   if (redirectHosts.includes(host)) {
     return Response.redirect(`${ORIGIN}${url.pathname}${url.search}`, 301);
   }
-  if (host === CANON_HOST && url.pathname.length > 1 && url.pathname.endsWith("/") && !SEO.keepTrailingSlash) {
+  if (
+    host === CANON_HOST &&
+    url.pathname.length > 1 &&
+    url.pathname.endsWith("/") &&
+    !SEO.keepTrailingSlash
+  ) {
     return Response.redirect(`${ORIGIN}${canonicalPath(url.pathname)}${url.search}`, 301);
   }
   return null;
 }
 
-const humanize = (s: string) => decodeURIComponent(s).replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 const cleanTitle = (t: string) =>
-  t.replace(new RegExp(`\\s*[|—–-]\\s*${SEO.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}.*$`, "i"), "").trim() || t.trim();
+  t
+    .replace(
+      new RegExp(`\\s*[|—–-]\\s*${SEO.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}.*$`, "i"),
+      "",
+    )
+    .trim() || t.trim();
 const decode = (s: string) =>
-  s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  s
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">");
 
 function graph(url: URL, title: string, description: string, existing: string) {
   const path = canonicalPath(url.pathname);
@@ -126,12 +189,13 @@ function graph(url: URL, title: string, description: string, existing: string) {
     });
   }
   const segs = path.split("/").filter(Boolean);
+  // Only addresses that exist: there is no /fix or /apps page to point to.
+  const guide = segs[0] === "fix" ? guidePages.find((p) => p.slug === segs[1]) : undefined;
+  const hub = guide && appPageOf(guide.app);
   const crumbs = [
     { name: "Home", item: `${ORIGIN}/` },
-    ...segs.map((s, i) => ({
-      name: i === segs.length - 1 && title ? cleanTitle(title) : (SEO.sectionNames?.[segs.slice(0, i + 1).join("/")] ?? humanize(s)),
-      item: `${ORIGIN}/${segs.slice(0, i + 1).join("/")}`,
-    })),
+    ...(hub ? [{ name: hub.app, item: `${ORIGIN}/apps/${hub.slug}` }] : []),
+    ...(segs.length ? [{ name: cleanTitle(title), item: pageUrl }] : []),
   ];
   const hasCrumbs = segs.length > 0 && !/"BreadcrumbList"/.test(existing);
   if (!/"WebPage"|"CollectionPage"|"AboutPage"|"FAQPage"|"Article"/.test(existing)) {
@@ -154,10 +218,17 @@ function graph(url: URL, title: string, description: string, existing: string) {
     nodes.push({
       "@type": "BreadcrumbList",
       "@id": `${pageUrl}#breadcrumb`,
-      itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: c.item })),
+      itemListElement: crumbs.map((c, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: c.name,
+        item: c.item,
+      })),
     });
   }
-  return nodes.length ? JSON.stringify({ "@context": "https://schema.org", "@graph": nodes }).replace(/</g, "\\u003c") : "";
+  return nodes.length
+    ? JSON.stringify({ "@context": "https://schema.org", "@graph": nodes }).replace(/</g, "\\u003c")
+    : "";
 }
 
 /** Rewrites successful HTML responses. Safe no-op where HTMLRewriter is unavailable (dev/tests). */
@@ -168,17 +239,33 @@ export function seoRewrite(request: Request, response: Response): Response {
   const url = new URL(request.url);
   if (url.hostname !== CANON_HOST) return response;
   const canonical = `${ORIGIN}${canonicalPath(url.pathname)}`;
-  const s = { canonical: false, ogUrl: false, robots: false, noindex: false, ogImage: false, twCard: false, title: "", desc: "", ld: "" };
+  const s = {
+    canonical: false,
+    ogUrl: false,
+    robots: false,
+    noindex: false,
+    ogImage: false,
+    twCard: false,
+    title: "",
+    desc: "",
+    ld: "",
+  };
   const onCanon = (h: string | null) => !h || !h.startsWith(ORIGIN);
   return new Ctor()
     .on('link[rel="canonical"]', {
-      element: (el: { getAttribute(n: string): string | null; setAttribute(n: string, v: string): void }) => {
+      element: (el: {
+        getAttribute(n: string): string | null;
+        setAttribute(n: string, v: string): void;
+      }) => {
         s.canonical = true;
         if (onCanon(el.getAttribute("href"))) el.setAttribute("href", canonical);
       },
     })
     .on('meta[property="og:url"]', {
-      element: (el: { getAttribute(n: string): string | null; setAttribute(n: string, v: string): void }) => {
+      element: (el: {
+        getAttribute(n: string): string | null;
+        setAttribute(n: string, v: string): void;
+      }) => {
         s.ogUrl = true;
         if (onCanon(el.getAttribute("content"))) el.setAttribute("content", canonical);
       },
@@ -189,20 +276,46 @@ export function seoRewrite(request: Request, response: Response): Response {
         if (/noindex/i.test(el.getAttribute("content") ?? "")) s.noindex = true;
       },
     })
-    .on('meta[name="author"][content="Lovable"]', { element: (el: { remove(): void }) => el.remove() })
-    .on('meta[name="twitter:site"][content="@Lovable"]', { element: (el: { remove(): void }) => el.remove() })
-    .on('meta[property="og:image"]', { element: () => { s.ogImage = true; } })
-    .on('meta[name="twitter:card"]', {
-      element: (el: { getAttribute(n: string): string | null; setAttribute(n: string, v: string): void }) => {
-        s.twCard = true;
-        if (!s.ogImage && el.getAttribute("content") === "summary") el.setAttribute("content", "summary_large_image");
+    .on('meta[name="author"][content="Lovable"]', {
+      element: (el: { remove(): void }) => el.remove(),
+    })
+    .on('meta[name="twitter:site"][content="@Lovable"]', {
+      element: (el: { remove(): void }) => el.remove(),
+    })
+    .on('meta[property="og:image"]', {
+      element: () => {
+        s.ogImage = true;
       },
     })
-    .on('meta[name="description"]', { element: (el: { getAttribute(n: string): string | null }) => { s.desc = el.getAttribute("content") ?? ""; } })
-    .on("title", { text: (t: { text: string }) => { s.title += t.text; } })
-    .on('script[type="application/ld+json"]', { text: (t: { text: string }) => { s.ld += t.text; } })
+    .on('meta[name="twitter:card"]', {
+      element: (el: {
+        getAttribute(n: string): string | null;
+        setAttribute(n: string, v: string): void;
+      }) => {
+        s.twCard = true;
+        if (!s.ogImage && el.getAttribute("content") === "summary")
+          el.setAttribute("content", "summary_large_image");
+      },
+    })
+    .on('meta[name="description"]', {
+      element: (el: { getAttribute(n: string): string | null }) => {
+        s.desc = el.getAttribute("content") ?? "";
+      },
+    })
+    .on("title", {
+      text: (t: { text: string }) => {
+        s.title += t.text;
+      },
+    })
+    .on('script[type="application/ld+json"]', {
+      text: (t: { text: string }) => {
+        s.ld += t.text;
+      },
+    })
     .on("head", {
-      element: (el: { onEndTag(cb: (end: { before(html: string, o: { html: boolean }): void }) => void): void }) => {
+      element: (el: {
+        onEndTag(cb: (end: { before(html: string, o: { html: boolean }): void }) => void): void;
+      }) => {
         el.onEndTag((end) => {
           if (s.noindex) return;
           let html = "";
@@ -214,18 +327,24 @@ export function seoRewrite(request: Request, response: Response): Response {
             html += `<meta property="og:image" content="${OG_IMAGE}"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="${alt}"/><meta name="twitter:image" content="${OG_IMAGE}"/>`;
             if (!s.twCard) html += `<meta name="twitter:card" content="summary_large_image"/>`;
           }
-          if (!s.robots) html += `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>`;
-          if (ADSENSE) html += `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}" crossorigin="anonymous"></script>`;
+          if (!s.robots)
+            html += `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>`;
+          if (ADSENSE) html += `<meta name="google-adsense-account" content="${ADSENSE}"/>`;
+          if (ADSENSE && isAdPage(url))
+            html += `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}" crossorigin="anonymous"></script>`;
           if (html) end.before(html, { html: true });
         });
       },
     })
     .on("body", {
-      element: (el: { onEndTag(cb: (end: { before(html: string, o: { html: boolean }): void }) => void): void }) => {
+      element: (el: {
+        onEndTag(cb: (end: { before(html: string, o: { html: boolean }): void }) => void): void;
+      }) => {
         el.onEndTag((end) => {
           if (s.noindex) return;
           const json = graph(url, decode(s.title), decode(s.desc), s.ld);
-          if (json) end.before(`<script type="application/ld+json">${json}</script>`, { html: true });
+          if (json)
+            end.before(`<script type="application/ld+json">${json}</script>`, { html: true });
         });
       },
     })

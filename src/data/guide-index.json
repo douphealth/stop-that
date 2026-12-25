@@ -1,0 +1,391 @@
+{
+  "apps": [
+    {
+      "slug": "iphone",
+      "app": "iPhone",
+      "title": "iPhone notification settings: which switch does what"
+    },
+    {
+      "slug": "android",
+      "app": "Android",
+      "title": "Android notification settings: which switch does what"
+    },
+    {
+      "slug": "youtube",
+      "app": "YouTube",
+      "title": "YouTube settings to turn off: autoplay, alerts, dubbing"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "uber-eats-promotions",
+      "app": "Uber Eats",
+      "title": "Stop Uber Eats promo notifications, keep order alerts",
+      "fixes": {
+        "uber-eats-promotions-android": "android",
+        "uber-eats-promotions-iphone": "iphone"
+      }
+    },
+    {
+      "slug": "instagram-notifications",
+      "app": "Instagram",
+      "title": "Turn off Instagram suggestions and other notifications",
+      "fixes": {
+        "instagram-suggestions-android": "android",
+        "instagram-suggestions-iphone": "iphone",
+        "instagram-push-notifications-desktop": "computer"
+      }
+    },
+    {
+      "slug": "snapchat-notifications",
+      "app": "Snapchat",
+      "title": "Turn off Snapchat notifications by type",
+      "fixes": {
+        "snapchat-notification-types-android": "android",
+        "snapchat-notification-types-iphone": "iphone",
+        "snapchat-story-alerts-iphone": "stories"
+      }
+    },
+    {
+      "slug": "snapchat-logged-out-reminders",
+      "app": "Snapchat",
+      "title": "Why Snapchat sends notifications after you log out",
+      "fixes": {
+        "snapchat-logged-out-reminders": "steps"
+      }
+    },
+    {
+      "slug": "whatsapp-mute-chats",
+      "app": "WhatsApp",
+      "title": "Mute a WhatsApp group or one person",
+      "fixes": {
+        "whatsapp-group-mute-android": "android-group",
+        "whatsapp-person-mute-android": "android-person",
+        "whatsapp-group-mute-iphone": "iphone-group",
+        "whatsapp-person-mute-iphone": "iphone-person"
+      }
+    },
+    {
+      "slug": "whatsapp-hide-message-previews",
+      "app": "WhatsApp",
+      "title": "Hide WhatsApp message text in iPhone notifications",
+      "fixes": {
+        "whatsapp-hide-message-previews": "steps"
+      }
+    },
+    {
+      "slug": "facebook-notifications-desktop",
+      "app": "Facebook",
+      "title": "Reduce Facebook notifications on computer and phone",
+      "fixes": {
+        "facebook-notifications-desktop": "computer"
+      }
+    },
+    {
+      "slug": "linkedin-push-notifications",
+      "app": "LinkedIn",
+      "title": "Turn off LinkedIn push notifications, keep messages",
+      "fixes": {
+        "linkedin-selective-push-iphone": "iphone",
+        "linkedin-selective-push-android": "android"
+      }
+    },
+    {
+      "slug": "reddit-notifications",
+      "app": "Reddit",
+      "title": "Turn off Reddit trending and recommendation alerts",
+      "fixes": {
+        "reddit-trending-iphone": "trending-iphone",
+        "reddit-trending-android": "trending-android",
+        "reddit-trending-desktop": "trending-computer",
+        "reddit-notification-types-iphone": "types-iphone",
+        "reddit-notification-types-android": "types-android"
+      }
+    },
+    {
+      "slug": "discord-server-notifications",
+      "app": "Discord",
+      "title": "Mute a Discord server and stop @everyone pings",
+      "fixes": {
+        "discord-mute-server-iphone": "mute-iphone",
+        "discord-mute-server-android": "mute-android",
+        "discord-suppress-everyone-iphone": "everyone-iphone",
+        "discord-suppress-everyone-android": "everyone-android"
+      }
+    },
+    {
+      "slug": "gmail-high-priority-notifications",
+      "app": "Gmail",
+      "title": "Only get Gmail notifications for important mail",
+      "fixes": {
+        "gmail-high-priority-android": "android",
+        "gmail-high-priority-iphone": "iphone"
+      }
+    },
+    {
+      "slug": "gmail-label-notifications-android",
+      "app": "Gmail",
+      "title": "Get Gmail alerts for one label only (Android)",
+      "fixes": {
+        "gmail-label-notifications-android": "steps"
+      }
+    },
+    {
+      "slug": "gmail-notification-sounds",
+      "app": "Gmail",
+      "title": "Turn off the Gmail notification sound, keep the alerts",
+      "fixes": {
+        "gmail-notification-sounds-iphone": "iphone"
+      }
+    },
+    {
+      "slug": "youtube-recommended-notifications",
+      "app": "YouTube",
+      "title": "Stop YouTube recommended video notifications",
+      "fixes": {
+        "youtube-recommended-notifications-android": "android",
+        "youtube-recommended-notifications-iphone": "iphone"
+      }
+    },
+    {
+      "slug": "youtube-next-video-autoplay",
+      "app": "YouTube",
+      "title": "Stop YouTube playing the next video automatically",
+      "fixes": {
+        "youtube-next-video-autoplay-android": "android",
+        "youtube-next-video-autoplay-iphone": "iphone"
+      }
+    },
+    {
+      "slug": "youtube-feed-preview",
+      "app": "YouTube",
+      "title": "Stop YouTube videos playing while you scroll",
+      "fixes": {
+        "youtube-feed-preview-android": "android",
+        "youtube-feed-preview-iphone": "iphone"
+      }
+    },
+    {
+      "slug": "youtube-original-audio",
+      "app": "YouTube",
+      "title": "Turn off YouTube auto-dubbing and hear the original",
+      "fixes": {
+        "youtube-original-audio": "one-video",
+        "youtube-preferred-original-languages": "all-videos"
+      }
+    },
+    {
+      "slug": "youtube-break-reminder",
+      "app": "YouTube",
+      "title": "Turn off the YouTube take a break reminder",
+      "fixes": {
+        "youtube-break-reminder-android": "android",
+        "youtube-break-reminder-iphone": "iphone"
+      }
+    },
+    {
+      "slug": "spotify-notifications",
+      "app": "Spotify",
+      "title": "Turn off Spotify marketing alerts and podcast pings",
+      "fixes": {
+        "spotify-marketing-alerts": "marketing",
+        "spotify-sponsored-recommendations": "sponsored",
+        "spotify-podcast-notifications": "podcasts"
+      }
+    },
+    {
+      "slug": "chrome-site-notifications",
+      "app": "Chrome",
+      "title": "Stop websites sending notifications in Chrome",
+      "fixes": {
+        "chrome-android-site-notifications": "android",
+        "chrome-desktop-site-notifications": "computer",
+        "chrome-quiet-prompts-android": "quiet-android",
+        "chrome-quiet-prompts-desktop": "quiet-computer"
+      }
+    },
+    {
+      "slug": "chrome-popups",
+      "app": "Chrome",
+      "title": "Block pop-ups and redirects in Chrome",
+      "fixes": {
+        "chrome-android-popups": "android",
+        "chrome-desktop-popups": "computer"
+      }
+    },
+    {
+      "slug": "chrome-desktop-intrusive-ads",
+      "app": "Chrome",
+      "title": "Block intrusive ads in Chrome on a computer",
+      "fixes": {
+        "chrome-desktop-intrusive-ads": "steps"
+      }
+    },
+    {
+      "slug": "safari-iphone-popups",
+      "app": "Safari",
+      "title": "Block pop-ups in Safari on iPhone",
+      "fixes": {
+        "safari-iphone-popups": "steps"
+      }
+    },
+    {
+      "slug": "safari-hide-page-items",
+      "app": "Safari",
+      "title": "Hide distracting items on web pages in Safari",
+      "fixes": {
+        "safari-hide-page-items": "hide",
+        "safari-reader-default": "reader"
+      }
+    },
+    {
+      "slug": "android-selective-app-notifications",
+      "app": "Android",
+      "title": "Turn off one type of notification for an Android app",
+      "fixes": {
+        "android-selective-app-notifications": "steps"
+      }
+    },
+    {
+      "slug": "android-silent-notifications",
+      "app": "Android",
+      "title": "Make Android notifications silent without losing them",
+      "fixes": {
+        "android-silent-notifications": "silent",
+        "android-notification-cooldown": "cooldown"
+      }
+    },
+    {
+      "slug": "android-chat-bubbles",
+      "app": "Android",
+      "title": "Get rid of chat bubbles on Android (Pixel and Samsung)",
+      "fixes": {
+        "android-chat-bubbles": "steps"
+      }
+    },
+    {
+      "slug": "android-hide-lockscreen-previews",
+      "app": "Android",
+      "title": "Hide message content on the Android lock screen",
+      "fixes": {
+        "android-hide-lockscreen-previews": "steps"
+      }
+    },
+    {
+      "slug": "android-emergency-alerts",
+      "app": "Android",
+      "title": "Turn off AMBER alerts on Android",
+      "fixes": {
+        "android-emergency-alerts": "steps"
+      }
+    },
+    {
+      "slug": "iphone-hide-lockscreen-previews",
+      "app": "iPhone",
+      "title": "Hide message previews on the iPhone Lock Screen",
+      "fixes": {
+        "iphone-hide-lockscreen-previews": "previews",
+        "iphone-screen-sharing-notifications": "screen-sharing"
+      }
+    },
+    {
+      "slug": "iphone-app-notifications",
+      "app": "iPhone",
+      "title": "Turn off badges, sounds or all alerts for one iPhone app",
+      "fixes": {
+        "iphone-turn-off-badges": "badges",
+        "iphone-quiet-app-sound": "sounds",
+        "iphone-disable-all-app-alerts": "all"
+      }
+    },
+    {
+      "slug": "iphone-time-sensitive-alerts",
+      "app": "iPhone",
+      "title": "Turn off time-sensitive notifications on iPhone",
+      "fixes": {
+        "iphone-time-sensitive-alerts": "steps"
+      }
+    },
+    {
+      "slug": "iphone-scheduled-summary",
+      "app": "iPhone",
+      "title": "Bundle iPhone notifications in a Scheduled Summary",
+      "fixes": {
+        "iphone-scheduled-summary": "steps"
+      }
+    },
+    {
+      "slug": "iphone-apple-intelligence-notifications",
+      "app": "iPhone",
+      "title": "Turn off Apple Intelligence in iPhone notifications",
+      "fixes": {
+        "iphone-apple-intelligence-summaries": "summaries",
+        "iphone-priority-notifications": "priority",
+        "iphone-mail-ai-previews": "mail"
+      }
+    },
+    {
+      "slug": "iphone-government-alerts",
+      "app": "iPhone",
+      "title": "Turn off AMBER alerts on iPhone (and other emergency alerts)",
+      "fixes": {
+        "iphone-government-alerts": "steps"
+      }
+    },
+    {
+      "slug": "windows-app-notifications",
+      "app": "Windows",
+      "title": "Turn off Windows 11 notifications for one app",
+      "fixes": {
+        "windows-app-notifications": "one-app",
+        "windows-silence-specific-app": "sound",
+        "windows-tips-suggestions": "tips"
+      }
+    },
+    {
+      "slug": "windows-do-not-disturb",
+      "app": "Windows",
+      "title": "Windows 11 do not disturb: schedule it, let some apps in",
+      "fixes": {
+        "windows-do-not-disturb": "schedule",
+        "windows-allow-priority-notifications": "exceptions"
+      }
+    },
+    {
+      "slug": "mac-app-notifications",
+      "app": "Mac",
+      "title": "Turn off notifications for an app on Mac",
+      "fixes": {
+        "mac-app-notifications": "steps"
+      }
+    },
+    {
+      "slug": "slack-pause-notifications",
+      "app": "Slack",
+      "title": "Pause Slack notifications for a while",
+      "fixes": {
+        "slack-snooze-desktop": "computer",
+        "slack-snooze-iphone": "phone"
+      }
+    },
+    {
+      "slug": "slack-notification-schedule",
+      "app": "Slack",
+      "title": "Limit Slack notifications to your working hours",
+      "fixes": {
+        "slack-schedule-desktop": "computer",
+        "slack-schedule-iphone": "phone"
+      }
+    },
+    {
+      "slug": "teams-notifications",
+      "app": "Microsoft Teams",
+      "title": "Quieter Microsoft Teams: channels, meetings, missed emails",
+      "fixes": {
+        "teams-quiet-channel-desktop": "channel",
+        "teams-notify-during-meetings": "meetings",
+        "teams-missed-activity-emails": "emails"
+      }
+    }
+  ]
+}
