@@ -27,6 +27,7 @@ import { QuietPlanWizard } from "@/components/QuietPlanWizard";
 import { AppMarquee } from "@/components/AppMarquee";
 import { AeoDirectorySection } from "@/components/AeoDirectorySection";
 import { Button } from "@/components/ui/button";
+import { fixLink, guidePages } from "@/lib/guide-links";
 import { useSaved } from "@/lib/saved";
 import { useSilenced } from "@/lib/app-theme";
 
@@ -61,12 +62,12 @@ export const Route = createFileRoute("/")({
           description: `Search ${fixes.length} official-source-backed fixes across ${apps.length} apps.`,
           mainEntity: {
             "@type": "ItemList",
-            numberOfItems: fixes.length,
-            itemListElement: fixes.slice(0, 20).map((f, i) => ({
+            numberOfItems: guidePages.length,
+            itemListElement: guidePages.map((p, i) => ({
               "@type": "ListItem",
               position: i + 1,
-              name: f.title,
-              url: `https://stopthat.shop/fix/${f.slug}`,
+              name: p.title,
+              url: `https://stopthat.shop/fix/${p.slug}`,
             })),
           },
         }),
@@ -425,9 +426,7 @@ function Index() {
                   <AppBadge app={f.app} />
                   <div className="min-w-0">
                     <Link
-                      to="/fix/$slug"
-                      params={{ slug: f.slug }}
-                      search={emptyFilters}
+                      {...fixLink(f.slug)}
                       className="font-display text-base font-bold text-foreground transition-colors group-hover:text-primary"
                     >
                       {f.title}
@@ -517,9 +516,7 @@ function Index() {
                 </div>
 
                 <Link
-                  to="/fix/$slug"
-                  params={{ slug: f.slug }}
-                  search={emptyFilters}
+                  {...fixLink(f.slug)}
                   className="outline-none after:absolute after:inset-0 after:rounded-2xl focus-visible:after:ring-2 focus-visible:after:ring-ring"
                 >
                   <h2 className="text-lg font-bold leading-snug transition-colors group-hover:text-primary">
@@ -603,9 +600,7 @@ function Index() {
                 {peekFix.source.label} <ArrowUpRight className="size-3.5" />
               </a>
               <Link
-                to="/fix/$slug"
-                params={{ slug: peekFix.slug }}
-                search={emptyFilters}
+                {...fixLink(peekFix.slug)}
                 onClick={() => setPeekFix(null)}
                 className="inline-flex items-center gap-1.5 rounded-full bg-hot px-4 py-2 text-xs font-semibold text-primary-foreground shadow-md"
               >

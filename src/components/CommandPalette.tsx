@@ -1,8 +1,9 @@
 import { useNavigate } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Search } from "lucide-react";
-import { deviceLabel, emptyFilters, fixes, searchFixes } from "@/lib/fixes";
+import { deviceLabel, fixes, searchFixes } from "@/lib/fixes";
 import { AppBadge } from "@/components/AppBadge";
+import { fixLink } from "@/lib/guide-links";
 
 export function CommandPalette({ open, onClose }: { open: boolean; onClose: () => void }) {
   const [query, setQuery] = useState("");
@@ -38,7 +39,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
         e.preventDefault();
         const slug = matches[index].slug;
         onClose();
-        void navigate({ to: "/fix/$slug", params: { slug }, search: emptyFilters });
+        void navigate(fixLink(slug));
       }
     };
     window.addEventListener("keydown", onKey);
@@ -92,7 +93,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
                 type="button"
                 onClick={() => {
                   onClose();
-                  void navigate({ to: "/fix/$slug", params: { slug: fix.slug }, search: emptyFilters });
+                  void navigate(fixLink(fix.slug));
                 }}
                 className={`flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-left transition ${
                   i === index ? "bg-primary/15 ring-1 ring-primary/40" : "hover:bg-secondary/70"

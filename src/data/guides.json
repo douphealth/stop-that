@@ -1,0 +1,4827 @@
+[
+  {
+    "slug": "uber-eats-promotions",
+    "app": "Uber Eats",
+    "title": "Stop Uber Eats promo notifications, keep order alerts",
+    "description": "Turn off Uber Eats offers on Android and iPhone without losing courier updates: Uber’s own marketing choices, Android categories, and what iPhone cannot do.",
+    "lead": "The same app tells you that the courier is outside and that burgers are on offer. The two can be separated, but not in the same place on every phone.",
+    "answer": "Start at Uber: its help page says you can select which marketing messages you get by email, text or push. On Android you can also switch off one notification category for Uber Eats, if the app lists it. iPhone has no system switch for offers alone, so there the choice has to be made at Uber.",
+    "variants": [
+      {
+        "fix": "uber-eats-promotions-android",
+        "id": "android",
+        "label": "Android",
+        "more": "Android shows categories only when the app has created them. The names on your screen are Uber’s, not Google’s, so read them before you switch anything off."
+      },
+      {
+        "fix": "uber-eats-promotions-iphone",
+        "id": "iphone",
+        "label": "iPhone",
+        "more": "Apple’s page for app notifications names switches for sounds, badges, banners and time-sensitive alerts. None of them knows the difference between an offer and an order."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Where Uber lets you choose",
+        "body": [
+          {
+            "text": "Uber’s help for Uber Eats names a **Communication preferences** page for email, text and push marketing. It also says that push preferences can be managed directly in your phone settings or in the Uber app."
+          },
+          {
+            "text": "For the rides app Uber gives an exact path: **Account**, then **Settings**, then **Privacy**, then **Notifications**. Pick a notification and tap **Update settings**, or the change is not saved. Uber wrote that path for riders, so the Uber Eats app may look different."
+          },
+          {
+            "text": "Text messages have their own exit: reply STOP to any Uber text."
+          }
+        ]
+      },
+      {
+        "heading": "What you will still get",
+        "body": [
+          {
+            "list": [
+              "Order receipts and answers from support. Uber calls these transactional and does not let you unsubscribe from them.",
+              "Safety and privacy updates.",
+              "Offers shown inside the app. A notification setting only decides what reaches you while the app is closed."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If Android lists no category for offers",
+        "body": [
+          {
+            "text": "Some versions of an app send everything through one category. Then the choice is between two halves: leave it on, or set the whole app to **Silent**, so that order updates wait in the list without a sound. If you are waiting for food, set it back before you order."
+          }
+        ]
+      },
+      {
+        "heading": "How to get the offers back",
+        "body": [
+          {
+            "text": "Turn the same category or preference on again. For texts, Uber says to message START to the number shown on its help page. For email there is a form on the same page to resume updates."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "What each choice does to offers and to order updates",
+      "head": [
+        "Where you change it",
+        "Offers",
+        "Order updates"
+      ],
+      "rows": [
+        [
+          "Communication preferences at Uber",
+          "Off for the channels you choose",
+          "Stay on"
+        ],
+        [
+          "One Android category",
+          "Off, if the app separates them",
+          "Stay on"
+        ],
+        [
+          "Sounds off on iPhone",
+          "Arrive without a sound",
+          "Also arrive without a sound"
+        ],
+        [
+          "Allow Notifications off",
+          "Off",
+          "Off as well"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Uber Help: Manage my notification settings",
+        "url": "https://help.uber.com/en/ubereats/restaurants/article/manage-my-notification-settings?nodeId=8e85202a-1107-48a9-895e-dc234b114dbc",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Uber Help: Update email, text or push settings",
+        "url": "https://help.uber.com/en/ubereats/restaurants/article/i-want-to-update-email-text-or-push-notification-settings?nodeId=d9e41737-5f0a-4a19-926f-7451724d8fe5",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Uber Help for riders: Changing push notification settings",
+        "url": "https://help.uber.com/en/riders/article/changing-push-notification-settings?nodeId=80305412-9928-4be0-839c-c78ee789b3ff",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "android-selective-app-notifications",
+      "iphone-app-notifications"
+    ]
+  },
+  {
+    "slug": "instagram-notifications",
+    "app": "Instagram",
+    "title": "Turn off Instagram suggestions and other notifications",
+    "description": "Switch off Instagram notification types on Android, iPhone and a computer, pause them for a while, and keep message alerts. What Instagram does and does not let you pick.",
+    "lead": "Instagram decides with an automatic system which posts and activity to tell you about. You can switch off whole types of notification, or pause them all for a time.",
+    "answer": "In the Instagram app open your profile, tap Menu, then Notifications below How you use Instagram. Turn off the types you do not want, or use Pause push notifications for a break. Instagram’s help names no single switch called suggestions, so go through the types one by one and leave messages on.",
+    "variants": [
+      {
+        "fix": "instagram-suggestions-android",
+        "id": "android",
+        "label": "Android",
+        "more": "Android gives you a second filter outside the app. It helps when Instagram keeps a type on that you cannot find in its own menu."
+      },
+      {
+        "fix": "instagram-suggestions-iphone",
+        "id": "iphone",
+        "label": "iPhone",
+        "more": "Turning off Allow Notifications in iPhone Settings works, but it takes direct messages with it."
+      },
+      {
+        "fix": "instagram-push-notifications-desktop",
+        "id": "computer",
+        "label": "Computer",
+        "more": "The menu sits in the bottom left corner of the website, not behind your profile picture."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Pause everything for a while",
+        "body": [
+          {
+            "text": "Next to **Pause push notifications** there is a switch and a choice of times. Instagram describes this as a temporary stop. It also mentions a sleep mode on the same settings page. Your other choices stay as they are and apply again when the pause is over."
+          }
+        ]
+      },
+      {
+        "heading": "One person posts too much",
+        "body": [
+          {
+            "text": "Notifications for people you follow are set on their profile, not in the general menu. Open the profile, tap **Notifications** in the top right and choose **Posts**, **Stories**, **Reels** or **Live videos**. There is no list for all of them at once: Instagram says you have to visit each profile. The other person is not told."
+          }
+        ]
+      },
+      {
+        "heading": "Why an alert can still slip through",
+        "body": [
+          {
+            "list": [
+              "You may get a push when someone you follow shares something for the first time in a while, even with notifications off for that person. Instagram says so on its help page.",
+              "Likes, comments, new followers, mentions and photo tags are separate reasons for a notification. Turning one off leaves the others.",
+              "The activity list inside Instagram stays. The settings here decide about push, not about that list."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If the menu looks different",
+        "body": [
+          {
+            "text": "Instagram has separate help for its Android app, iPhone app, Lite app, computer and mobile browser, so the wording can differ. Look for the word **Notifications** in Settings first. If the app gives you nothing useful, use the phone’s own settings for Instagram."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Which Instagram setting fits which annoyance",
+      "head": [
+        "What bothers you",
+        "Setting",
+        "Messages still come?"
+      ],
+      "rows": [
+        [
+          "Too much of everything, for a few hours",
+          "Pause push notifications",
+          "No, push is paused"
+        ],
+        [
+          "One type, for example reels",
+          "That type below the pause switch",
+          "Yes"
+        ],
+        [
+          "One account you follow",
+          "Notifications on that profile",
+          "Yes"
+        ],
+        [
+          "The app as a whole",
+          "Phone settings, notifications off for Instagram",
+          "No"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Instagram Help: Manage push notifications you receive",
+        "url": "https://help.instagram.com/546541825361643/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Instagram Help: Mute push notifications",
+        "url": "https://help.instagram.com/417173528786894/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Instagram Help: Notifications for someone you follow",
+        "url": "https://help.instagram.com/1687419104847502/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Instagram Help: How notifications work",
+        "url": "https://help.instagram.com/124119401075803/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "facebook-notifications-desktop",
+      "snapchat-notifications"
+    ]
+  },
+  {
+    "slug": "snapchat-notifications",
+    "app": "Snapchat",
+    "title": "Turn off Snapchat notifications by type",
+    "description": "Choose which Snapchat alerts you get on Android and iPhone: Stories, Spotlight, Map, friend suggestions and more, with the Opt-In list for Story alerts.",
+    "lead": "Snapchat has one of the clearer notification menus: a list of types with a switch for each. Chats can stay on while Spotlight and friend suggestions go quiet.",
+    "answer": "Open your profile, tap the gear, then Notifications, and switch off the types you do not want. On iPhone the list is grouped into Messages, Spotlight, Stories, Map, Friends and Suggestions, From Snapchat and My Public Profile. Story alerts have their own list of people under Stories.",
+    "variants": [
+      {
+        "fix": "snapchat-notification-types-android",
+        "id": "android",
+        "label": "Android",
+        "more": "Snapchat’s Android page speaks of unchecking boxes and does not list the names. If nothing changes, check that the phone itself allows notifications for Snapchat."
+      },
+      {
+        "fix": "snapchat-notification-types-iphone",
+        "id": "iphone",
+        "label": "iPhone",
+        "more": "Snapchat gives the groups by name only and does not explain them. Open a group before you judge it: there is one switch per notification inside."
+      },
+      {
+        "fix": "snapchat-story-alerts-iphone",
+        "id": "stories",
+        "label": "Story alerts (iPhone)",
+        "more": "Earlier versions of this page called the menu Manage Story Notifications. Snapchat’s help now calls it Opt-In Story Notifications: you name the people whose Stories you want, everyone else stays quiet."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The banner that greys out every switch",
+        "body": [
+          {
+            "text": "If you see **App Notifications are Disabled**, your phone blocks Snapchat completely. The switches inside the app can then look dead. Tap **Open Phone Settings**, allow notifications, and come back. After that the types can be set one at a time."
+          }
+        ]
+      },
+      {
+        "heading": "Snapchat on an Apple Watch",
+        "body": [
+          {
+            "list": [
+              "**Tap to Show Full Notification** hides the chat text on the watch until you tap.",
+              "Turning off **Mirror iPhone Alerts** for Snapchat stops the alerts on the watch only.",
+              "Both are set in the Watch app on the iPhone, not in Snapchat."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What these switches leave alone",
+        "body": [
+          {
+            "text": "They change alerts, not the app. Snaps, chats and Stories are still there when you open Snapchat, and friends can still reach you. **SMS Preferences** is a separate entry in the iPhone list, so text messages from Snapchat are not covered by the push switches."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Go back to the same list and turn the type on again. If you had switched off the whole app in the phone settings, turn that on first. Otherwise the banner returns and the list stays grey."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Snapchat types on iPhone and when to keep them",
+      "head": [
+        "Type",
+        "Keep it on if"
+      ],
+      "rows": [
+        [
+          "Messages",
+          "you answer chats and Snaps from your lock screen"
+        ],
+        [
+          "Stories",
+          "you follow a few people closely; choose them in the Opt-In list"
+        ],
+        [
+          "Map",
+          "you share your location with friends on purpose"
+        ],
+        [
+          "Friends and Suggestions",
+          "you are still looking for people you know"
+        ],
+        [
+          "Spotlight, From Snapchat",
+          "you want news and clips from people you do not follow"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Snapchat Support: Notifications on iOS",
+        "url": "https://help.snapchat.com/hc/en-us/articles/7012316327444-How-do-I-control-my-Snapchat-notifications-on-iOS",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Snapchat Support: Notifications on Android",
+        "url": "https://help.snapchat.com/hc/en-gb/articles/7012326186900-How-do-I-control-Snapchat-notifications-on-Android",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "snapchat-logged-out-reminders",
+      "iphone-app-notifications"
+    ]
+  },
+  {
+    "slug": "snapchat-logged-out-reminders",
+    "app": "Snapchat",
+    "title": "Why Snapchat sends notifications after you log out",
+    "description": "Snapchat can remind you for about 28 days after logging out, because one-tap login keeps the account on the phone. Three ways to stop it, and which one costs least.",
+    "lead": "You logged out, and the phone still says that something is waiting in Snapchat. That is intended, it is limited in time, and you can end it today.",
+    "answer": "Snapchat keeps your account on the login screen for one-tap login, and while it is there the phone may get a small number of reminders. Remove the account from the login screen and they stop. If you do nothing, Snapchat says they end by themselves after about 28 days.",
+    "variants": [
+      {
+        "fix": "snapchat-logged-out-reminders",
+        "id": "steps",
+        "label": "iPhone and Android",
+        "more": "The second step is the one to choose if you do not want to go back into the app. It removes the saved login from this phone, not the account itself."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What a logged-out reminder says",
+        "body": [
+          {
+            "text": "The text is general on purpose. Snapchat explains that it does not show private message content or who sent a Snap. The reason for a reminder can be an unread message or a friend’s Story update, so the alert alone does not tell you whether somebody is waiting for an answer."
+          }
+        ]
+      },
+      {
+        "heading": "Why some people never see one",
+        "body": [
+          {
+            "list": [
+              "They are still logged in on another device. Snapchat says you may then not get reminders on the one where you signed out.",
+              "They removed the account from the login screen when they left.",
+              "Notifications for Snapchat were already off in the phone settings, or the types were off inside the app. The reminders follow the settings you had before you logged out.",
+              "More than about four weeks have passed."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which of the three ways to pick",
+        "body": [
+          {
+            "text": "Sharing or lending the phone: remove the saved account, because anybody who holds the phone could otherwise get in from the login screen. Taking a break but planning to return: turn off notifications for Snapchat in the phone settings, and your login stays handy. Only logged out by accident: log in again and set the types you want instead."
+          }
+        ]
+      },
+      {
+        "heading": "If you wanted to leave for good",
+        "body": [
+          {
+            "text": "Logging out does not delete the account, and the reminders are a sign of that. Deleting it is a different step that starts in Snapchat’s own help and is not covered here. Be careful with the alert itself: tapping it may sign you straight back in through one-tap login."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Three ways to stop the reminders",
+      "head": [
+        "Way",
+        "One-tap login afterwards",
+        "Other Snapchat alerts"
+      ],
+      "rows": [
+        [
+          "Log in again",
+          "Kept",
+          "Normal alerts return"
+        ],
+        [
+          "Remove the account from the login screen",
+          "Gone, you sign in anew",
+          "None from this account"
+        ],
+        [
+          "Turn off notifications in phone settings",
+          "Kept",
+          "All off until you allow them again"
+        ],
+        [
+          "Wait about 28 days",
+          "Kept",
+          "Reminders end by themselves"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Snapchat Support: Notifications when logged out",
+        "url": "https://help.snapchat.com/hc/en-us/articles/54151727046548-Why-am-I-getting-Snapchat-notifications-when-I-m-logged-out",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "snapchat-notifications",
+      "iphone-app-notifications"
+    ]
+  },
+  {
+    "slug": "whatsapp-mute-chats",
+    "app": "WhatsApp",
+    "title": "Mute a WhatsApp group or one person",
+    "description": "Mute one WhatsApp group or contact for 8 hours, a week or always, on Android and iPhone. Who still gets through, @all mentions, and what the other side sees.",
+    "lead": "One loud group is no reason to silence WhatsApp. Muting works per chat, lasts as long as you say, and nobody in the chat is told.",
+    "answer": "Open the chat, tap its name, then Notifications, and mute it for 8 hours, 1 week or Always. New messages still arrive and are counted, but your phone neither rings nor vibrates for them. In a group you are still alerted when somebody mentions you or replies to you.",
+    "variants": [
+      {
+        "fix": "whatsapp-group-mute-android",
+        "id": "android-group",
+        "label": "Android: group",
+        "more": "Messages and Calls have separate mute switches, so a group can stay silent and still ring for a group call."
+      },
+      {
+        "fix": "whatsapp-person-mute-android",
+        "id": "android-person",
+        "label": "Android: one person"
+      },
+      {
+        "fix": "whatsapp-group-mute-iphone",
+        "id": "iphone-group",
+        "label": "iPhone: group",
+        "more": "On iPhone the entry is called Mute notifications and stands under both Messages and Calls."
+      },
+      {
+        "fix": "whatsapp-person-mute-iphone",
+        "id": "iphone-person",
+        "label": "iPhone: one person"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Quiet groups without muting them",
+        "body": [
+          {
+            "text": "Two newer choices sit in the same group menu. **Notify for** can be set to **Highlights**, which WhatsApp describes as mentions, replies, messages from your contacts and other relevant messages. **Mute @all mentions** stops the call-out that addresses everybody at once, while a mention of you alone still comes through."
+          }
+        ]
+      },
+      {
+        "heading": "What the other person notices",
+        "body": [
+          {
+            "list": [
+              "Nothing about the mute. WhatsApp says contacts are not told.",
+              "Read receipts work as before, so blue ticks still appear once you open the chat.",
+              "The number of unread messages keeps growing on your chat list."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Muted, and it still makes a noise",
+        "body": [
+          {
+            "text": "Look at three places. Calls can have their own switch in the same menu. A chat with custom notifications has its own category in the phone settings, and WhatsApp says that category is switched on when it is created. And if a whole list of chats is muted under **Lists**, a mention in one of them still alerts you."
+          }
+        ]
+      },
+      {
+        "heading": "Undo a mute early",
+        "body": [
+          {
+            "text": "On Android open the same screen and turn **Mute** off. On iPhone tap **Muted**, then **Unmute**. With 8 hours or 1 week you can also just wait. Always means until you change it yourself."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Mute, highlights or phone settings",
+      "head": [
+        "Choice",
+        "Ordinary messages",
+        "Mentions and replies",
+        "Other chats"
+      ],
+      "rows": [
+        [
+          "Mute",
+          "Silent",
+          "Alert you",
+          "Not touched"
+        ],
+        [
+          "Notify for: Highlights",
+          "Mostly silent",
+          "Alert you",
+          "Not touched"
+        ],
+        [
+          "Mute @all mentions",
+          "As before",
+          "Only direct ones",
+          "Not touched"
+        ],
+        [
+          "WhatsApp off in phone settings",
+          "Silent",
+          "Silent",
+          "All silent"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "WhatsApp Help: Mute or unmute notifications",
+        "url": "https://faq.whatsapp.com/694350718331007/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "WhatsApp Help: Manage your notifications (Android)",
+        "url": "https://faq.whatsapp.com/797069521522888/?cms_platform=android",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "WhatsApp Help: Manage your notifications (iPhone)",
+        "url": "https://faq.whatsapp.com/797069521522888/?cms_platform=iphone",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "whatsapp-hide-message-previews",
+      "discord-server-notifications"
+    ]
+  },
+  {
+    "slug": "whatsapp-hide-message-previews",
+    "app": "WhatsApp",
+    "title": "Hide WhatsApp message text in iPhone notifications",
+    "description": "Turn off Show preview in WhatsApp on iPhone so alerts no longer show the message. How it works together with the iPhone’s own Show Previews and with locked chats.",
+    "lead": "The alert may say that somebody wrote, without printing the message for the whole table. WhatsApp and the iPhone each have a switch for this.",
+    "answer": "In WhatsApp tap Settings, then Notifications, and turn off Show preview. New message alerts then arrive without the text. If you want the text to appear once you have unlocked the phone, leave WhatsApp alone and set Show Previews to When Unlocked in the iPhone settings instead.",
+    "variants": [
+      {
+        "fix": "whatsapp-hide-message-previews",
+        "id": "steps",
+        "label": "iPhone",
+        "more": "The fourth step is a second lock on the same door. If either switch hides the text, it stays hidden."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Which of the two switches to use",
+        "body": [
+          {
+            "text": "The switch in WhatsApp is all or nothing: text in alerts, or no text. The iPhone offers three positions, **Always**, **When Unlocked** and **Never**, for each app or for all apps together. Most people who worry about a phone lying on a desk want When Unlocked: strangers see a neutral alert, you see the message after a glance at the screen."
+          }
+        ]
+      },
+      {
+        "heading": "When the sender’s name is hidden too",
+        "body": [
+          {
+            "text": "A locked chat goes further. WhatsApp hides both the contact name and the content in every notification, and the alert only says WhatsApp. If you see that and did not expect it, the chat has been locked with a passcode or your face or finger, and Show preview is not the reason."
+          }
+        ]
+      },
+      {
+        "heading": "Previews that vanish by themselves",
+        "body": [
+          {
+            "text": "With previews on, WhatsApp may still hide the text of a message that contains a suspicious link. That is a safety measure of the app, and there is nothing to repair."
+          }
+        ]
+      },
+      {
+        "heading": "What stays visible",
+        "body": [
+          {
+            "list": [
+              "That you got a message, and from whom, unless the chat is locked.",
+              "The text inside WhatsApp once somebody opens it on your unlocked phone.",
+              "Alerts on other devices, such as a computer with WhatsApp open. They have settings of their own."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Android and undo",
+        "body": [
+          {
+            "text": "WhatsApp’s Android help has no switch of the same name. There the lock screen is the place to hide text: see [hiding sensitive content on Android](/fix/android-hide-lockscreen-previews). To undo the change on iPhone, turn **Show preview** on again, and check that the iPhone setting is not on Never."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Who sees what on a locked iPhone",
+      "head": [
+        "Setting",
+        "Text on the lock screen",
+        "Text after unlocking"
+      ],
+      "rows": [
+        [
+          "WhatsApp: Show preview off",
+          "No",
+          "No, open the app"
+        ],
+        [
+          "iPhone: When Unlocked",
+          "No",
+          "Yes"
+        ],
+        [
+          "iPhone: Never",
+          "No",
+          "No, open the app"
+        ],
+        [
+          "Chat locked in WhatsApp",
+          "No, and no name",
+          "No, and no name"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "WhatsApp Help: Manage your notifications (iPhone)",
+        "url": "https://faq.whatsapp.com/797069521522888/?cms_platform=iphone",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "iphone-hide-lockscreen-previews",
+      "whatsapp-mute-chats"
+    ]
+  },
+  {
+    "slug": "facebook-notifications-desktop",
+    "app": "Facebook",
+    "title": "Reduce Facebook notifications on computer and phone",
+    "description": "Facebook says its notifications cannot be turned off entirely. Here is what you can switch off: types, push, sounds, pop-ups and the red dots, on a computer and in the app.",
+    "lead": "Facebook’s own help is plain about it: you cannot turn notifications off entirely. You can choose what they are about, and stop most of the ways they reach you.",
+    "answer": "On a computer click your profile picture, Settings & privacy, Settings, then Notifications, and turn off what you do not need. On a phone start with Menu instead of the picture. Push notifications can be stopped completely in the phone’s own settings. The red numbers inside Facebook can only be reduced.",
+    "variants": [
+      {
+        "fix": "facebook-notifications-desktop",
+        "id": "computer",
+        "label": "Computer",
+        "more": "The page has two halves: what you are notified about, and where you receive it. Start with the first, because a type you do not want at all needs no choice of channel."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "In the Facebook app",
+        "body": [
+          {
+            "text": "On Android and iPhone tap **Menu** in the top left, then **Settings & Privacy**, then **Settings**. Below Preferences you find **Notifications**. The choices are the same kind as on the website."
+          },
+          {
+            "text": "For the red dots there is a second place: below Preferences tap **Tab bar**, then **Manage notification dots**, and switch the dot off for each shortcut you do not care about."
+          }
+        ]
+      },
+      {
+        "heading": "Stop push for good on the phone",
+        "body": [
+          {
+            "list": [
+              "iPhone: Settings, **Notifications**, **Facebook**, then turn off **Allow Notifications**.",
+              "Android: open the settings for your apps, choose **Facebook**, then **Notifications**, and turn them off. Meta describes this for Android 6 and later.",
+              "Push is what arrives while you are not using Facebook. The bell inside the app goes on counting."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sounds and pop-ups in the browser",
+        "body": [
+          {
+            "text": "The ping comes from the browser channel. On the Notifications page scroll to **Where you receive notifications**, click **Browser**, and below Sounds switch off the types you no longer want to hear. Pop-ups that slide in while you are logged in exist on computers only, and an X closes the single one."
+          }
+        ]
+      },
+      {
+        "heading": "Email and text messages",
+        "body": [
+          {
+            "text": "Facebook counts both as separate channels. Text notifications are sent to phones only. If mails go on after you have quietened the website, look for the email channel in the same list of places where you receive notifications."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Every switch works in both directions. If somebody’s posts are missing afterwards, check the type first and the phone setting second: with push off in the phone settings, no choice inside Facebook can bring an alert back."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Ways Facebook reaches you, and whether they can be stopped",
+      "head": [
+        "Channel",
+        "Where to stop it",
+        "Fully?"
+      ],
+      "rows": [
+        [
+          "Push on the phone",
+          "Phone settings",
+          "Yes"
+        ],
+        [
+          "Sounds in the browser",
+          "Notifications, Browser",
+          "Yes, by type"
+        ],
+        [
+          "Red number at the bell",
+          "Notification types",
+          "No, only fewer"
+        ],
+        [
+          "Dots on shortcuts",
+          "Tab bar, Manage notification dots",
+          "Yes, one by one"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Facebook Help: Change notifications and dots",
+        "url": "https://www.facebook.com/help/390022341057202/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Facebook Help: Mobile push notifications",
+        "url": "https://www.facebook.com/help/103859036372845/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Facebook Help: Notification sounds",
+        "url": "https://www.facebook.com/help/302202129901479/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Facebook Help: Types of notifications",
+        "url": "https://www.facebook.com/help/1668906000006551/",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "instagram-notifications",
+      "chrome-site-notifications"
+    ]
+  },
+  {
+    "slug": "linkedin-push-notifications",
+    "app": "LinkedIn",
+    "title": "Turn off LinkedIn push notifications, keep messages",
+    "description": "LinkedIn lets you switch push off for each notification category. The path in the app, how it differs from the phone’s own switch, and how to keep messages coming.",
+    "lead": "LinkedIn files its notifications under categories, and each category has a push switch. So one category can go quiet while another keeps its alerts.",
+    "answer": "Tap your profile picture, then Settings & Privacy, then Notifications. Open a category under Notifications you receive and turn off Push notifications for it. Repeat for each category you can do without. The switch in the phone settings is quicker, but it silences messages from recruiters and colleagues as well.",
+    "variants": [
+      {
+        "fix": "linkedin-selective-push-iphone",
+        "id": "iphone",
+        "label": "iPhone"
+      },
+      {
+        "fix": "linkedin-selective-push-android",
+        "id": "android",
+        "label": "Android",
+        "more": "The path in the app is the same on both phones. What differs is the phone’s own switch, described below."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The switch outside the app",
+        "body": [
+          {
+            "list": [
+              "iPhone: Settings, **Notifications**, **LinkedIn**, then **Allow Notifications**.",
+              "Android: open the list of apps in the phone settings, choose LinkedIn and its notifications. LinkedIn’s help says the entry to look for there is called **Updates**.",
+              "If push is off here, the switches inside LinkedIn have no effect on this phone."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Going through the categories",
+        "body": [
+          {
+            "text": "LinkedIn’s help page describes the path but does not list the categories, and we could not find a list we can quote. Open them one after the other. A useful question for each: would I open the app because of this? If not, turn off push and leave the rest of the category as it is."
+          }
+        ]
+      },
+      {
+        "heading": "Push is only one of the channels",
+        "body": [
+          {
+            "text": "This guide covers push, the alert on your phone. LinkedIn has a separate help page for email, so do not be surprised if your inbox stays as full as before. The website leads to the same categories: click your profile picture, then Settings & Privacy, then Notifications on the left."
+          }
+        ]
+      },
+      {
+        "heading": "It came back after a new phone",
+        "body": [
+          {
+            "text": "The phone’s permission belongs to the device, the category switches belong to your settings at LinkedIn. After moving to another phone, check the device permission first. If alerts you had removed appear again, open the category and see whether push is still off."
+          }
+        ]
+      },
+      {
+        "heading": "If you want a break, not a clean-up",
+        "body": [
+          {
+            "text": "For a week off, the phone settings are the better tool: one switch, and one switch back. For good, use the categories, because messages you may be waiting for keep arriving."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Two places, two effects",
+      "head": [
+        "",
+        "Category in LinkedIn",
+        "Phone settings"
+      ],
+      "rows": [
+        [
+          "Messages",
+          "Stay on if you leave that category alone",
+          "Stop as well"
+        ],
+        [
+          "Effort",
+          "One visit per category",
+          "One switch"
+        ],
+        [
+          "Applies to",
+          "The type of notification",
+          "This phone only"
+        ],
+        [
+          "Way back",
+          "Same category, push on",
+          "Allow notifications again"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "LinkedIn Help: Push notifications",
+        "url": "https://www.linkedin.com/help/linkedin/answer/a544161",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "teams-notifications",
+      "gmail-high-priority-notifications"
+    ]
+  },
+  {
+    "slug": "reddit-notifications",
+    "app": "Reddit",
+    "title": "Turn off Reddit trending and recommendation alerts",
+    "description": "Where Reddit keeps the Trending posts switch on iPhone, Android and the website, how to choose other alert types, and the phone settings that work whatever the app calls it.",
+    "lead": "A reply to your comment is worth a buzz. A post that is popular somewhere is not. Reddit keeps the second kind under Recommendations.",
+    "answer": "In the Reddit app open Settings, your account, then Manage Notifications, and turn off Trending posts under Recommendations. On the website it is Settings, then Notifications. It is one switch for all communities. Replies and messages have their own switches and can stay on.",
+    "variants": [
+      {
+        "fix": "reddit-trending-iphone",
+        "id": "trending-iphone",
+        "label": "Trending: iPhone"
+      },
+      {
+        "fix": "reddit-trending-android",
+        "id": "trending-android",
+        "label": "Trending: Android",
+        "more": "The difference to iPhone is the middle step: Android goes through Account Settings under General, iPhone through your username."
+      },
+      {
+        "fix": "reddit-trending-desktop",
+        "id": "trending-computer",
+        "label": "Trending: computer"
+      },
+      {
+        "fix": "reddit-notification-types-iphone",
+        "id": "types-iphone",
+        "label": "Other types: iPhone"
+      },
+      {
+        "fix": "reddit-notification-types-android",
+        "id": "types-android",
+        "label": "Other types: Android"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "How sure are these steps?",
+        "body": [
+          {
+            "text": "Less sure than the rest of this site. The steps were taken from Reddit’s help pages on 1 November 2026. On 25 December 2026 Reddit’s help site refused our automatic request, so we could not check them again. If a menu is called something else on your phone, trust the phone. The next section works without any of Reddit’s menus."
+          }
+        ]
+      },
+      {
+        "heading": "The way that does not depend on Reddit",
+        "body": [
+          {
+            "list": [
+              "Android: open Settings, **Notifications**, **App notifications**, then Reddit. If categories are listed, turn off the one for recommendations. Google’s own example is a shopping app where you drop promotions and keep shipping updates.",
+              "iPhone: open Settings, **Notifications**, then Reddit. If **Customize Notifications** is there, the app lets you choose types. If a line with the app’s name and Notification Settings stands at the bottom, it opens Reddit’s own page.",
+              "Either phone: touch the unwanted alert itself. On Android hold it, on iPhone swipe it left and tap **Options**."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What the trending switch does not change",
+        "body": [
+          {
+            "text": "Your home feed keeps its recommendations, because the switch is about alerts only. A community you follow can still notify you if you asked for that. There is also no way to stop trending alerts for one community and keep them for another; Reddit described the switch as all or nothing."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "The same switch brings the alerts back. If nothing arrives after that, the phone may be blocking the app: check **Allow Notifications** on iPhone or the main switch for Reddit under App notifications on Android."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Which Reddit alert, which switch",
+      "head": [
+        "Alert",
+        "Where it is decided"
+      ],
+      "rows": [
+        [
+          "Popular post from anywhere",
+          "Recommendations, Trending posts"
+        ],
+        [
+          "Reply to your comment",
+          "Its own type under Manage Notifications"
+        ],
+        [
+          "Every Reddit alert at once",
+          "Phone settings for the app"
+        ],
+        [
+          "Posts in your feed",
+          "Not a notification setting at all"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Pixel Help: Turn app notifications on or off",
+        "url": "https://support.google.com/pixelphone/answer/16785344?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: View and respond to notifications",
+        "url": "https://support.apple.com/guide/iphone/view-and-respond-to-notifications-iph6534c01bc/ios",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Reddit Help",
+        "url": "https://support.reddithelp.com/hc/en-us/articles/360043033972-How-do-I-turn-off-trending-notifications",
+        "read": "2026-11-01"
+      },
+      {
+        "label": "Reddit Help",
+        "url": "https://support.reddithelp.com/hc/en-us/articles/360043034552-How-do-I-opt-in-or-out-of-notifications",
+        "read": "2026-11-01"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "android-selective-app-notifications",
+      "iphone-app-notifications"
+    ]
+  },
+  {
+    "slug": "discord-server-notifications",
+    "app": "Discord",
+    "title": "Mute a Discord server and stop @everyone pings",
+    "description": "Mute one Discord server, set it to mentions only, or suppress @everyone and @here, on phone and computer. Which level wins, and why Do Not Disturb still lets push through.",
+    "lead": "Discord can be set per server, per category and per channel. That is powerful, and it is the reason a muted server sometimes still pings.",
+    "answer": "Open the server’s notification settings and either mute the server, or choose Only @mentions and suppress @everyone and @here. The first is for servers you rarely read, the second for servers where a direct mention matters. Other servers and direct messages are not affected.",
+    "variants": [
+      {
+        "fix": "discord-mute-server-iphone",
+        "id": "mute-iphone",
+        "label": "Mute: iPhone"
+      },
+      {
+        "fix": "discord-mute-server-android",
+        "id": "mute-android",
+        "label": "Mute: Android"
+      },
+      {
+        "fix": "discord-suppress-everyone-iphone",
+        "id": "everyone-iphone",
+        "label": "@everyone: iPhone"
+      },
+      {
+        "fix": "discord-suppress-everyone-android",
+        "id": "everyone-android",
+        "label": "@everyone: Android"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "On a computer",
+        "body": [
+          {
+            "text": "Discord’s guide of 18 June 2026 describes the desktop app: right-click the server icon and open **Notification Settings**. You can choose **All Messages**, **Only @mentions** or **Nothing**. Below that are switches to suppress @everyone and @here, role mentions and new events. **Mute** for the whole server is in the same menu."
+          }
+        ]
+      },
+      {
+        "heading": "Channels can overrule the server",
+        "body": [
+          {
+            "text": "Every channel can have its own setting, reached by a right-click or the bell at the top. A channel follows the server only while it is on **Use Server Default**. So if one channel still makes noise in a quiet server, open that channel first. Whole categories can be muted too. Discord then greys out every channel inside and keeps the category closed. At the bottom of the server’s notification menu there is a list of the channels that have a setting of their own."
+          }
+        ]
+      },
+      {
+        "heading": "Do Not Disturb is not a mute",
+        "body": [
+          {
+            "text": "Setting your status to Do Not Disturb silences sounds on the computer and on the phone, but Discord says that push notifications on the phone still arrive. For a quiet evening, mute the servers or use the phone’s own [Do Not Disturb or Focus](/apps/iphone)."
+          }
+        ]
+      },
+      {
+        "heading": "Pop-ups and sounds separately",
+        "body": [
+          {
+            "text": "Under **User Settings** and **Notifications** there is a list of more than twenty sounds, each with a switch, and a separate switch for desktop notifications. The second one only removes the pop-ups."
+          }
+        ]
+      },
+      {
+        "heading": "How fresh the phone steps are",
+        "body": [
+          {
+            "text": "The phone steps come from Discord’s support pages as read on 1 November 2026. Those pages refused our automatic request on 25 December, so only the computer part was checked again, on Discord’s own blog."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Which setting for which server",
+      "head": [
+        "Your server",
+        "Setting",
+        "What goes quiet"
+      ],
+      "rows": [
+        [
+          "Huge, you only look in",
+          "Mute the server",
+          "The whole server"
+        ],
+        [
+          "Active, you are needed sometimes",
+          "Only @mentions, suppress @everyone",
+          "Ordinary messages and mass pings"
+        ],
+        [
+          "Small group of friends",
+          "All Messages",
+          "Nothing, each message alerts you"
+        ],
+        [
+          "Fine apart from one channel",
+          "Mute that channel or its category",
+          "Only that part"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Discord: How to manage your desktop notifications",
+        "url": "https://discord.com/blog/how-to-manage-your-discord-desktop-notifications",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Discord Support",
+        "url": "https://support.discord.com/hc/en-us/articles/218892547--Mobile-Notifications-Settings-101",
+        "read": "2026-11-01"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "slack-pause-notifications",
+      "whatsapp-mute-chats",
+      "reddit-notifications"
+    ]
+  },
+  {
+    "slug": "gmail-high-priority-notifications",
+    "app": "Gmail",
+    "title": "Only get Gmail notifications for important mail",
+    "description": "Set Gmail to High priority only on a phone, or Important mail on a computer. What Gmail counts as important, and when labels are the better choice.",
+    "lead": "Gmail can stay quiet for newsletters and still speak up for a mail that needs an answer. Which mail that is, Gmail decides.",
+    "answer": "In the Gmail app open Menu, Settings, Email notifications and choose High priority only. You are then alerted only for mail that Gmail thinks needs your immediate attention. You cannot edit that list. If one sender or project must never be missed, use a label with its own alert on Android instead.",
+    "variants": [
+      {
+        "fix": "gmail-high-priority-android",
+        "id": "android",
+        "label": "Android",
+        "more": "Google lists three levels here: All, High priority only and None. The level belongs to the account, so a work account can be stricter than a private one."
+      },
+      {
+        "fix": "gmail-high-priority-iphone",
+        "id": "iphone",
+        "label": "iPhone",
+        "more": "Google’s iPhone page has no settings per label. The level is the main tool there, together with the sound."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "On a computer it is called Important mail",
+        "body": [
+          {
+            "text": "Open Gmail in the browser, click **Settings**, then **See all settings**, and scroll to Desktop notifications. Choose **Important mail notifications on** and click **Save Changes** at the bottom, otherwise nothing is kept. These alerts appear in Chrome, Firefox or Safari while Gmail is open. Choosing this level also turns on the importance markers in your inbox."
+          }
+        ]
+      },
+      {
+        "heading": "Primary only, a milder step",
+        "body": [
+          {
+            "text": "Before you change anything, Gmail already alerts you only for the Primary inbox. If you use inbox categories, Promotions and Social do not ring. So when too much still comes through, the mails are landing in Primary, and moving a sender to another category may be enough."
+          }
+        ]
+      },
+      {
+        "heading": "What High priority only switches off",
+        "body": [
+          {
+            "list": [
+              "Alerts you had set up for single labels, for example for mails marked Important. Google says this level overrides them.",
+              "Alerts for normal mail in Primary. The mail arrives as usual, you only see it when you open the app.",
+              "Not the notifications of Chat and Meet. They have entries of their own in the same settings."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If the alerts stop completely",
+        "body": [
+          {
+            "text": "On Android look at **Email notifications**, then **Manage notifications**: the switch **All Gmail notifications** must be on. Then check **Data usage** in the account settings, where **Sync Gmail** has to be on. On iPhone the phone’s own settings for Gmail come first."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Choose **All** in the same list. Alerts for labels that you had set before should be checked one by one afterwards, because we found no statement by Google on whether they return by themselves."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Three ways to get fewer Gmail alerts",
+      "head": [
+        "Way",
+        "Who decides",
+        "Where"
+      ],
+      "rows": [
+        [
+          "High priority only",
+          "Gmail",
+          "Android, iPhone"
+        ],
+        [
+          "Important mail notifications",
+          "Gmail, by its importance markers",
+          "Browser"
+        ],
+        [
+          "Alerts for one label",
+          "You, with a filter or label",
+          "Android"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Gmail Help: Notifications on Android",
+        "url": "https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DAndroid&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Gmail Help: Notifications on iPhone",
+        "url": "https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DiOS&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Gmail Help: Notifications on a computer",
+        "url": "https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DDesktop&hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "gmail-label-notifications-android",
+      "gmail-notification-sounds"
+    ]
+  },
+  {
+    "slug": "gmail-label-notifications-android",
+    "app": "Gmail",
+    "title": "Get Gmail alerts for one label only (Android)",
+    "description": "Give single Gmail labels their own notifications on Android: sync first, then tick Label notifications. Why the box is grey, and why High priority only cancels the plan.",
+    "lead": "The strictest useful setup in Gmail: silence for everything, and an alert for the one label you care about, such as a school, a client or a parcel.",
+    "answer": "In Gmail for Android open Menu, Settings, your account, Email notifications, Manage labels, and pick the label. Set Sync messages to Last 30 days or All, then tick Label notifications. Without syncing first the box cannot be used. Leave the general level on All, because High priority only overrides labels.",
+    "variants": [
+      {
+        "fix": "gmail-label-notifications-android",
+        "id": "steps",
+        "label": "Android",
+        "more": "Do this for each label. The choice is stored per account, so a second account in the same app needs its own round."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The order matters",
+        "body": [
+          {
+            "text": "Google marks one point as important: messages of a label must be synced before notifications for it can be switched on. If **Label notifications** cannot be ticked, go back one line and look at **Sync messages**. The choice Last 30 days is enough for alerts; All also keeps older mail of that label on the phone."
+          }
+        ]
+      },
+      {
+        "heading": "A quiet inbox with one loud label",
+        "body": [
+          {
+            "list": [
+              "Create the label in Gmail and let a filter put the right mails into it.",
+              "On the phone, sync the label and tick its notifications.",
+              "Open the label for your main inbox in the same list and untick its **Label notifications**.",
+              "Keep the level for the account on **All**. It sounds wrong, but the ticks per label do the filtering."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Two settings that undo your work",
+        "body": [
+          {
+            "text": "**High priority only** is the first: Google writes that it overrides the settings of other labels. **None** is the second, because it ends all mail alerts of the account. If your label was silent on a day when mail did arrive, look at the level before you look at the label."
+          }
+        ]
+      },
+      {
+        "heading": "Not available everywhere",
+        "body": [
+          {
+            "text": "Google describes label alerts for the Android app. Its iPhone page offers levels and sounds, and its computer page offers new mail, important mail or nothing. On these devices the nearest thing is [High priority only](/fix/gmail-high-priority-notifications)."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Untick **Label notifications** for the label. You can leave the syncing on; it does not cause alerts by itself."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "What has to be set for a label alert",
+      "head": [
+        "Setting",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Phone: All Gmail notifications",
+          "On"
+        ],
+        [
+          "Account: level under Notifications",
+          "All"
+        ],
+        [
+          "Label: Sync messages",
+          "Last 30 days or All"
+        ],
+        [
+          "Label: Label notifications",
+          "Ticked"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Gmail Help: Notifications on Android",
+        "url": "https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DAndroid&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Gmail Help: Notifications on iPhone",
+        "url": "https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DiOS&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Gmail Help: Notifications on a computer",
+        "url": "https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DDesktop&hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "gmail-high-priority-notifications",
+      "android-selective-app-notifications"
+    ]
+  },
+  {
+    "slug": "gmail-notification-sounds",
+    "app": "Gmail",
+    "title": "Turn off the Gmail notification sound, keep the alerts",
+    "description": "Silence Gmail on iPhone, Android and in the browser without losing the alerts. The three menus use three different words: None, Silent and None again.",
+    "lead": "The alert may stay on the screen, only the ping has to go. Gmail has its own sound setting on every device, and it is called something else each time.",
+    "answer": "On iPhone open Gmail, Menu, Settings, Email notifications, Notification sounds and tap None. On Android the last step is See more, then Silent. In the browser choose None next to Mail notification sounds and save. In all three cases the alert itself stays.",
+    "variants": [
+      {
+        "fix": "gmail-notification-sounds-iphone",
+        "id": "iphone",
+        "label": "iPhone",
+        "more": "When a sound is on, Gmail shows its name in the menu. After you tap None, no name should stand there."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "On Android",
+        "body": [
+          {
+            "text": "Open Gmail, then **Menu**, **Settings**, your account, **Email notifications** and **Notification sounds**. Below Email tap **Notification sound**. A small window opens; tap **See more**, then **Silent**. Google adds that this switches off all notification sounds for that account in the Gmail app, not only the one for new mail. The menu depends on the maker of the phone."
+          }
+        ]
+      },
+      {
+        "heading": "In the browser",
+        "body": [
+          {
+            "text": "Click **Settings**, then **See all settings**, and scroll to Desktop notifications. The list next to **Mail notification sounds** appears once new mail or important mail notifications are on. Choose **None** and click **Save changes**. The sound can only play while Gmail is open in the browser."
+          }
+        ]
+      },
+      {
+        "heading": "Chat still makes a noise",
+        "body": [
+          {
+            "text": "Chat and Spaces have a sound of their own. On iPhone it is under **Chat notifications**, then **Notification sounds**. On Android and on a computer look for Chat in the same settings. People often switch off the mail sound twice before they notice that it was a chat message."
+          }
+        ]
+      },
+      {
+        "heading": "The same with the phone’s own settings",
+        "body": [
+          {
+            "list": [
+              "iPhone: Settings, **Notifications**, **Gmail**. If **Sounds** is offered there, it silences the whole app.",
+              "Android: hold a Gmail notification and choose **Silent**. It then waits in the list without sound or vibration.",
+              "This is quicker, but it covers Chat and Mail together."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Open the same list and tap any sound to hear it. If the phone stays silent after that, the ringer switch, a Focus or Do Not Disturb is on, and no setting in Gmail will change that."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "The silent option by device",
+      "head": [
+        "Device",
+        "Name of the option",
+        "Applies to"
+      ],
+      "rows": [
+        [
+          "iPhone",
+          "None",
+          "Mail of this account"
+        ],
+        [
+          "Android",
+          "Silent",
+          "All Gmail sounds of this account"
+        ],
+        [
+          "Browser",
+          "None",
+          "New mail alerts in this browser"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Gmail Help: Notifications on iPhone",
+        "url": "https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DiOS&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Gmail Help: Notifications on Android",
+        "url": "https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DAndroid&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Gmail Help: Notifications on a computer",
+        "url": "https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DDesktop&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Pixel Help: Turn app notifications on or off",
+        "url": "https://support.google.com/pixelphone/answer/16785344?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "gmail-high-priority-notifications",
+      "android-silent-notifications"
+    ]
+  },
+  {
+    "slug": "youtube-recommended-notifications",
+    "app": "YouTube",
+    "title": "Stop YouTube recommended video notifications",
+    "description": "Turn off Recommended videos in the YouTube app on Android and iPhone, keep the channels you follow, and set the bell per channel to All, Personalized or None.",
+    "lead": "You did not subscribe, and YouTube still tells you about a video. That is one single switch, and it does not touch your subscriptions.",
+    "answer": "In the YouTube app tap your profile picture, then Settings, then Notifications, and turn off Recommended videos. These are alerts from channels you do not follow. For channels you do follow, use the bell on the channel page and choose All, Personalized or None.",
+    "variants": [
+      {
+        "fix": "youtube-recommended-notifications-android",
+        "id": "android",
+        "label": "Android"
+      },
+      {
+        "fix": "youtube-recommended-notifications-iphone",
+        "id": "iphone",
+        "label": "iPhone",
+        "more": "The menu inside YouTube is the same on both phones. The switch belongs to the app, not to iOS."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Too much from one channel",
+        "body": [
+          {
+            "text": "New subscriptions start with **Personalized**. YouTube then decides by your watch history, by how popular a video is and by how often you open its notifications. If a channel is too loud, tap the bell next to **Subscribed** and choose **None**: you stay subscribed and hear nothing. A list of all channels with their bells is in the **Subs** tab, behind **All**."
+          }
+        ]
+      },
+      {
+        "heading": "Set to All, and still nothing comes",
+        "body": [
+          {
+            "text": "YouTube holds back in some cases, and it says so. If you have not watched a channel for a while, its notifications go only to the bell inside the app. Channels made for children send none. And if you leave a channel and subscribe again, the bell starts from the beginning."
+          }
+        ]
+      },
+      {
+        "heading": "Fewer interruptions without losing a video",
+        "body": [
+          {
+            "list": [
+              "**Scheduled digest**: all push notifications of the day in one, at a time you choose. It is off by default. YouTube warns that you may hear of a live stream only after it has ended.",
+              "**Disable sounds & vibrations**: alerts come silently between two times of the day. By default that is 10 pm to 8 am.",
+              "Both are on the same **Notifications** page as the switch above. YouTube describes the second for phones only, not for tablets."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "On a computer",
+        "body": [
+          {
+            "text": "The website has its own page for notifications in the account settings, with separate parts for general preferences, email and desktop notifications. Turning off alerts on the phone does not turn off mails."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Turn **Recommended videos** on again. If you see no YouTube alerts at all, start with the phone: YouTube’s switches need the permission of Android or iOS."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Which switch stops which YouTube alert",
+      "head": [
+        "Alert",
+        "Switch"
+      ],
+      "rows": [
+        [
+          "Video from a channel you never followed",
+          "Recommended videos"
+        ],
+        [
+          "Too many from one channel you follow",
+          "Bell: Personalized or None"
+        ],
+        [
+          "All of them, but at one time of day",
+          "Scheduled digest"
+        ],
+        [
+          "The ping at night",
+          "Disable sounds & vibrations"
+        ],
+        [
+          "Everything on this phone",
+          "Phone settings for YouTube"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "YouTube Help: Manage YouTube notifications",
+        "url": "https://support.google.com/youtube/answer/3382248?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "YouTube Help: Scheduled digest",
+        "url": "https://support.google.com/youtube/answer/9012820?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "YouTube Help: Turn off sounds and vibrations",
+        "url": "https://support.google.com/youtube/answer/9012950?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "youtube-next-video-autoplay",
+      "youtube-break-reminder"
+    ]
+  },
+  {
+    "slug": "youtube-next-video-autoplay",
+    "app": "YouTube",
+    "title": "Stop YouTube playing the next video automatically",
+    "description": "Turn YouTube autoplay off on Android, iPhone, computer, TV and while casting. Why it comes back on another device, and why Shorts and feed previews need another switch.",
+    "lead": "The video ends, and the next one starts. YouTube calls it Autoplay, and it is set separately on every device you watch on.",
+    "answer": "Tap the Autoplay switch at the top of the video player, or open your profile picture, Settings, Autoplay and turn it off. On a computer the switch is at the bottom of the player. Each device keeps its own choice, so turn it off on the TV and in the browser too.",
+    "variants": [
+      {
+        "fix": "youtube-next-video-autoplay-android",
+        "id": "android",
+        "label": "Android"
+      },
+      {
+        "fix": "youtube-next-video-autoplay-iphone",
+        "id": "iphone",
+        "label": "iPhone",
+        "more": "The switch in the player and the one in Settings are the same thing. Use the one that is closer."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Computer, TV and casting",
+        "body": [
+          {
+            "list": [
+              "Browser: open any video and click the **Autoplay** switch at the bottom of the player.",
+              "TV or game console: open **Settings** in the YouTube app on the TV and scroll to **Autoplay**.",
+              "Casting: tap the control bar at the bottom of the phone, open the queue and use the switch there.",
+              "Google smart displays: in the Home app choose the display, then **Settings** and **Notifications & digital wellbeing**, then the YouTube settings."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Stop only this one time",
+        "body": [
+          {
+            "text": "When the preview of the next video appears, tap **Cancel**. YouTube also gives up by itself if you scroll past the player or start typing, for example a comment or a search."
+          }
+        ]
+      },
+      {
+        "heading": "Autoplay with a time limit",
+        "body": [
+          {
+            "text": "Even when it is on, it does not run for ever. On a mobile network it stops after 30 minutes without any action from you, on Wi-Fi after 4 hours. That is little comfort if you fell asleep with headphones on, so for the evening the switch is the better choice."
+          }
+        ]
+      },
+      {
+        "heading": "Three things that look like autoplay",
+        "body": [
+          {
+            "text": "Videos that move while you scroll are the inline player: see [feed previews](/fix/youtube-feed-preview). Shorts that jump to the next one use a setting called **Shorts Autoscroll**. A playlist simply plays its next entry."
+          }
+        ]
+      },
+      {
+        "heading": "Accounts of teenagers",
+        "body": [
+          {
+            "text": "For ages 13 to 17 Autoplay is off by default, and they can change it. In a supervised account a parent can switch it off, and then the child may not see the option at all. So a missing switch is not always a fault."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Where the switch is",
+      "head": [
+        "Device",
+        "Place",
+        "Shared with other devices?"
+      ],
+      "rows": [
+        [
+          "Phone or tablet",
+          "Top of the player, or Settings",
+          "No"
+        ],
+        [
+          "Computer",
+          "Bottom of the player",
+          "No"
+        ],
+        [
+          "TV or console",
+          "Settings of the TV app",
+          "No"
+        ],
+        [
+          "Casting",
+          "Queue on the phone",
+          "Only while casting"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "YouTube Help: Autoplay videos",
+        "url": "https://support.google.com/youtube/answer/6327615?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "youtube-feed-preview",
+      "youtube-break-reminder"
+    ]
+  },
+  {
+    "slug": "youtube-feed-preview",
+    "app": "YouTube",
+    "title": "Stop YouTube videos playing while you scroll",
+    "description": "Turn off Playback in feeds on Android and iPhone, or Inline playback on a computer. What the inline player does to your watch history and to your mobile data.",
+    "lead": "You scroll through the Home feed and the pictures begin to move. YouTube calls this the inline player. It plays without sound, but it plays.",
+    "answer": "In the app open your profile picture, Settings, General, Playback in feeds and choose Off. Choose Wi-Fi only if you just want to protect your mobile data. This has nothing to do with the next video starting after the current one: that is Autoplay, a separate switch.",
+    "variants": [
+      {
+        "fix": "youtube-feed-preview-android",
+        "id": "android",
+        "label": "Android"
+      },
+      {
+        "fix": "youtube-feed-preview-iphone",
+        "id": "iphone",
+        "label": "iPhone",
+        "more": "Off means what it says here. The still picture stays until you tap it."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "On a computer",
+        "body": [
+          {
+            "text": "Click your profile picture, then **Settings**, then **Playback and performance**, and turn off **Inline playback**. According to YouTube you then still see a preview of 3 seconds when the mouse rests on a picture. There is no documented switch for those three seconds."
+          }
+        ]
+      },
+      {
+        "heading": "Why people switch it off",
+        "body": [
+          {
+            "list": [
+              "**Mobile data.** The player may be on by default for Wi-Fi and for mobile data. YouTube describes the three choices by exactly that.",
+              "**Watch history.** If a video runs in the feed for a certain time, it may be added to your history. That can shape what you are shown next. YouTube does not say how long that time is.",
+              "Captions switch on by themselves while the video is muted, so there is text moving as well."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Already still, without your doing?",
+        "body": [
+          {
+            "text": "YouTube says that previews are turned off on some devices and for some formats, to save the battery and to keep scrolling smooth. If you never see a preview, there may be nothing to change."
+          }
+        ]
+      },
+      {
+        "heading": "Not affected",
+        "body": [
+          {
+            "text": "Shorts have a setting of their own, called Shorts Autoscroll. Ads in the feed are not mentioned on YouTube’s page, so we cannot promise that they stand still. And videos you open yourself start as always."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Choose **Always on** or **Wi-Fi only** in the same list. The choice belongs to the app on this phone, so another phone has to be set as well."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "The three positions of Playback in feeds",
+      "head": [
+        "Position",
+        "On Wi-Fi",
+        "On mobile data"
+      ],
+      "rows": [
+        [
+          "Always on",
+          "Plays",
+          "Plays and uses data"
+        ],
+        [
+          "Wi-Fi only",
+          "Plays",
+          "Stands still"
+        ],
+        [
+          "Off",
+          "Stands still",
+          "Stands still"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "YouTube Help: Use the inline player (app)",
+        "url": "https://support.google.com/youtube/answer/7640367?co=GENIE.Platform%3DAndroid&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "YouTube Help: Use the inline player (computer)",
+        "url": "https://support.google.com/youtube/answer/7640367?co=GENIE.Platform%3DDesktop&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "YouTube Help: Autoplay videos",
+        "url": "https://support.google.com/youtube/answer/6327615?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "youtube-next-video-autoplay",
+      "youtube-original-audio"
+    ]
+  },
+  {
+    "slug": "youtube-original-audio",
+    "app": "YouTube",
+    "title": "Turn off YouTube auto-dubbing and hear the original",
+    "description": "YouTube has no switch that ends dubbing everywhere. Two settings do most of the work: Audio track for one video, and your preferred languages for all of them.",
+    "lead": "A creator you know suddenly speaks with a stranger’s voice. YouTube has translated the video by machine and picked the language for you.",
+    "answer": "For one video open the player settings, tap Audio track and choose the original. To avoid it from the start, add the languages you understand to your preferred languages: YouTube says videos whose original audio is in one of them are not translated and start with the original. A switch that ends dubbing everywhere is not documented.",
+    "variants": [
+      {
+        "fix": "youtube-original-audio",
+        "id": "one-video",
+        "label": "For one video",
+        "more": "The list shows only the tracks that exist for this video. If there is no entry called Audio track, the video has one track and nothing was dubbed."
+      },
+      {
+        "fix": "youtube-preferred-original-languages",
+        "id": "all-videos",
+        "label": "For all videos (computer)",
+        "more": "In the app the path is shorter: profile picture, Settings, Languages, Preferred languages, then confirm."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "How to tell that a video is dubbed",
+        "body": [
+          {
+            "text": "YouTube marks such videos as **auto-dubbed** in the description. Titles and descriptions can be translated too, which is why a familiar video may suddenly have a strange title. The preferred languages cover all three: sound, title and description."
+          }
+        ]
+      },
+      {
+        "heading": "Why your phone language is not the point",
+        "body": [
+          {
+            "text": "The preferred language is separate from the language of the app and from your location. So you can use YouTube in Spanish and still tell it that you understand English. Add every language you follow without help, not only your first one."
+          }
+        ]
+      },
+      {
+        "heading": "What will not be dubbed in any case",
+        "body": [
+          {
+            "list": [
+              "Videos longer than 120 minutes.",
+              "Videos without speech, with music only, or with very little talking.",
+              "Videos where the speaker is too fast, or where YouTube cannot recognise the language.",
+              "Videos with content claimed by others. All this comes from YouTube’s page for creators."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If the dub sounds wrong",
+        "body": [
+          {
+            "text": "YouTube itself warns of errors through accents, dialects, background noise, names and idioms. Only some languages imitate the tone of the speaker. As a viewer you cannot correct a dub. The creator can: dubbing can be switched off for a channel, or be checked before it is published."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Remove the language from the list and confirm. Videos in that language can then arrive with a translated track again."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Audio track or preferred languages",
+      "head": [
+        "",
+        "Audio track",
+        "Preferred languages"
+      ],
+      "rows": [
+        [
+          "Works for",
+          "The video you are watching",
+          "Videos you open from now on"
+        ],
+        [
+          "Changes titles too",
+          "No",
+          "Yes"
+        ],
+        [
+          "Needs",
+          "A video with several tracks",
+          "A list of languages you understand"
+        ],
+        [
+          "Guarantee",
+          "Yes, if the original is listed",
+          "No, it sets the default"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "YouTube Help: Watch videos in your preferred language",
+        "url": "https://support.google.com/youtube/answer/13339776?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "YouTube Help: Use automatic dubbing",
+        "url": "https://support.google.com/youtube/answer/15569972?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "youtube-feed-preview",
+      "youtube-recommended-notifications"
+    ]
+  },
+  {
+    "slug": "youtube-break-reminder",
+    "app": "YouTube",
+    "title": "Turn off the YouTube take a break reminder",
+    "description": "Switch off Remind me to take a break in the YouTube app on Android and iPhone, change how often it comes, and tell it apart from the bedtime reminder.",
+    "lead": "The video stops and YouTube asks whether you would like a break. The reminder pauses playback until you answer, and it is one switch away.",
+    "answer": "In the YouTube app tap your profile picture, then Settings, then General, and turn off Remind me to take a break. When the reminder is on the screen, Change break reminder leads to the same choice. If it comes late in the evening only, you are probably looking at the bedtime reminder, which has a switch of its own.",
+    "variants": [
+      {
+        "fix": "youtube-break-reminder-android",
+        "id": "android",
+        "label": "Android"
+      },
+      {
+        "fix": "youtube-break-reminder-iphone",
+        "id": "iphone",
+        "label": "iPhone",
+        "more": "You can also get there through your profile picture and Time Watched."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Who sees it without asking",
+        "body": [
+          {
+            "text": "For viewers of 13 to 17 the reminder is on from the start, for adults it is off. YouTube says it can be changed at any time. So if you are an adult and get it, somebody has switched it on, or the account holds a younger age. YouTube’s page does not describe what applies to supervised accounts."
+          }
+        ]
+      },
+      {
+        "heading": "Keep it, but less often",
+        "body": [
+          {
+            "text": "With the switch on, **Reminder frequency** decides how long you can watch before it comes. A longer interval is a fair middle way: it still catches the evening that got out of hand."
+          }
+        ]
+      },
+      {
+        "heading": "Why the timing seems random",
+        "body": [
+          {
+            "list": [
+              "The clock starts again when you close the app, sign out or change to another device.",
+              "It also starts again after a pause of more than 30 minutes.",
+              "It does not run while you cast to a TV or watch downloaded videos.",
+              "It needs version 13.17 or later of the app on a phone or tablet."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The bedtime reminder is something else",
+        "body": [
+          {
+            "text": "Its switch is on the same page and is called **Remind me when it’s bedtime**. You give it a start and an end time, and you can let it wait until the video is over. When it appears you can close it or tap **Remind Me Again** for another 15 minutes. If a reminder comes at a fixed time of day, this is the one."
+          }
+        ]
+      },
+      {
+        "heading": "If you want a real limit",
+        "body": [
+          {
+            "text": "Both reminders can be waved away. YouTube describes them as reminders, not as a lock. For a fixed limit use the tools of the phone, such as Digital Wellbeing on Android or Screen Time on iPhone."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Break reminder and bedtime reminder",
+      "head": [
+        "",
+        "Take a break",
+        "Bedtime"
+      ],
+      "rows": [
+        [
+          "Comes after",
+          "A length of watching",
+          "A time of day"
+        ],
+        [
+          "On by default",
+          "Ages 13 to 17",
+          "Not stated on the page"
+        ],
+        [
+          "Pauses the video",
+          "Yes",
+          "Can wait until the video ends"
+        ],
+        [
+          "Counts while casting",
+          "No",
+          "Not stated on the page"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "YouTube Help: Take a break reminder",
+        "url": "https://support.google.com/youtube/answer/9012523?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "YouTube Help: Set a bedtime reminder",
+        "url": "https://support.google.com/youtube/answer/9884905?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "youtube-next-video-autoplay",
+      "youtube-recommended-notifications"
+    ]
+  },
+  {
+    "slug": "spotify-notifications",
+    "app": "Spotify",
+    "title": "Turn off Spotify marketing alerts and podcast pings",
+    "description": "Three kinds of Spotify messages, three places to stop them: marketing push and email, sponsored recommendations in the app, and new podcast episodes.",
+    "lead": "Offers, tour dates, a sponsored album on your home screen, a new episode: Spotify keeps them in different places, so one switch is never enough.",
+    "answer": "Marketing push and email are chosen on the Notification settings page of your Spotify account, not in the player. Sponsored recommendations stop through Learn more on the next one you see. Podcast alerts are switched off on the page of the show. Mails about new logins cannot be turned off.",
+    "variants": [
+      {
+        "fix": "spotify-marketing-alerts",
+        "id": "marketing",
+        "label": "Marketing push and email",
+        "more": "The page lists push and email side by side, so you can keep one and drop the other."
+      },
+      {
+        "fix": "spotify-sponsored-recommendations",
+        "id": "sponsored",
+        "label": "Sponsored recommendations",
+        "more": "You have to wait until one appears. Spotify describes no menu for it."
+      },
+      {
+        "fix": "spotify-podcast-notifications",
+        "id": "podcasts",
+        "label": "New podcast episodes",
+        "more": "This works in the mobile app only. It is one switch per show."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What always gets through",
+        "body": [
+          {
+            "text": "Spotify sends account mails for new logins and for new members of a Family or Duo plan, and says that these cannot be turned off for security reasons. Do not send them to the spam folder: a login you do not recognise is the one mail from Spotify that you want to read."
+          }
+        ]
+      },
+      {
+        "heading": "The quick way for email",
+        "body": [
+          {
+            "text": "Every marketing mail from Spotify has an **unsubscribe** link at the bottom. It takes you off that list without signing in. If you want to go through all lists at once, use the account page."
+          }
+        ]
+      },
+      {
+        "heading": "Push that never arrives, or never stops",
+        "body": [
+          {
+            "list": [
+              "Spotify needs the permission of your phone for push. If the phone blocks the app, no choice on the account page has any effect.",
+              "The account page applies to your account, the phone permission to one phone. On a second phone the choices from the account page are already in place.",
+              "If only the noise bothers you, turn off the sound for Spotify in the phone settings and leave the rest."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What none of this changes",
+        "body": [
+          {
+            "text": "Audio and video ads in the free version are not notifications, and none of the three settings removes them. The same goes for the recommendations on the home screen that are not marked as sponsored."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Marketing: tick the category on the account page again. Podcasts: open the show, tap **Following** and turn **Get notified of new episodes** on. For sponsored recommendations Spotify’s page describes how to stop them, but not how to bring them back."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Which place for which message",
+      "head": [
+        "Message",
+        "Where to stop it",
+        "Applies to"
+      ],
+      "rows": [
+        [
+          "Offers, concerts, news",
+          "Account page, Notification settings",
+          "Your account"
+        ],
+        [
+          "Sponsored album or artist",
+          "Learn more on the recommendation",
+          "That artist or all"
+        ],
+        [
+          "New episode",
+          "Page of the podcast",
+          "One show"
+        ],
+        [
+          "Login or plan member",
+          "Cannot be stopped",
+          "-"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Spotify Support: Your notification settings",
+        "url": "https://support.spotify.com/us/article/notification-settings/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "iphone-app-notifications",
+      "android-silent-notifications"
+    ]
+  },
+  {
+    "slug": "chrome-site-notifications",
+    "app": "Chrome",
+    "title": "Stop websites sending notifications in Chrome",
+    "description": "Block website notifications in Chrome on Android and computer, unsubscribe one site, or keep the question but make it quiet. With the bell icon explained.",
+    "lead": "At some point you clicked Allow, and now a website writes to your screen while Chrome is not even in front. It takes one tap to end it.",
+    "answer": "To end one site’s messages, remove it from the allowed list under Site settings, Notifications. To end the questions as well, choose there that sites may not send notifications. If you want to keep the choice without the pop-up, pick Use quieter messaging: Chrome then shows only a small sign.",
+    "variants": [
+      {
+        "fix": "chrome-android-site-notifications",
+        "id": "android",
+        "label": "Block: Android"
+      },
+      {
+        "fix": "chrome-desktop-site-notifications",
+        "id": "computer",
+        "label": "Block: computer",
+        "more": "The same page has two lists, sites that are allowed and sites that are not. Go through the first one: you will not remember half of them."
+      },
+      {
+        "fix": "chrome-quiet-prompts-android",
+        "id": "quiet-android",
+        "label": "Quieter questions: Android"
+      },
+      {
+        "fix": "chrome-quiet-prompts-desktop",
+        "id": "quiet-computer",
+        "label": "Quieter questions: computer",
+        "more": "With this choice a bell icon next to the website’s address replaces the window. Select it if you do want the site’s messages."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "End it from the message itself",
+        "body": [
+          {
+            "text": "On some Android devices the notification has a button called **Unsubscribe**. Tap it and the site is out; **Undo** takes the step back. If Chrome suspects fraud, it shows a warning instead of the text. After **Unsubscribe** you can then choose **Report spam to Chrome**. If the message is wanted, tap **Show notification** and **Always show**. Both reports send details of the message to Google."
+          }
+        ]
+      },
+      {
+        "heading": "Virus warnings that come as notifications",
+        "body": [
+          {
+            "text": "A message that your phone is infected, sent by a website, is an advertisement. It can only appear because that site has the permission. Remove the site from the list and the warnings end. If windows open by themselves as well, continue with [pop-ups in Chrome](/fix/chrome-popups)."
+          }
+        ]
+      },
+      {
+        "heading": "What Chrome does without you",
+        "body": [
+          {
+            "list": [
+              "It blocks notifications from sites it finds intrusive or misleading.",
+              "It can take the permission away from sites you have not visited for a while. You can review that under Safety Check.",
+              "In private browsing there are no website notifications at all.",
+              "If you swipe the question **Get notifications?** away, Chrome treats that as a no."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The switch is grey",
+        "body": [
+          {
+            "text": "On a computer from work or school the administrator can decide this for you. Then the page shows the setting, but you cannot change it. Also check the operating system: Windows, macOS and Android can block or allow Chrome as a whole."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Open the site, click the sign to the left of its address, open the site settings and set **Notifications** to allowed. For all sites, choose again that sites can ask."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Block, quieter or one site only",
+      "head": [
+        "Choice",
+        "New questions",
+        "Sites already allowed"
+      ],
+      "rows": [
+        [
+          "Do not allow sites to send",
+          "None",
+          "Check the allowed list as well"
+        ],
+        [
+          "Use quieter messaging",
+          "A small sign, no window",
+          "Go on sending"
+        ],
+        [
+          "Remove one site",
+          "Still asked by others",
+          "Only this one stops"
+        ],
+        [
+          "Unsubscribe on the message",
+          "Still asked by others",
+          "Only this one stops"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Chrome Help: Notifications on Android",
+        "url": "https://support.google.com/chrome/answer/3220216?co=GENIE.Platform%3DAndroid&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Chrome Help: Notifications on a computer",
+        "url": "https://support.google.com/chrome/answer/3220216?co=GENIE.Platform%3DDesktop&hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "chrome-popups",
+      "windows-app-notifications"
+    ]
+  },
+  {
+    "slug": "chrome-popups",
+    "app": "Chrome",
+    "title": "Block pop-ups and redirects in Chrome",
+    "description": "Chrome blocks pop-ups by default. How to check the setting on Android and computer, allow one site, and find out why windows still open: notifications, ads or malware.",
+    "lead": "Chrome already blocks pop-ups unless somebody changed it. So if windows still open, the setting is only the first of three things to look at.",
+    "answer": "Open Chrome’s Settings, Site settings, Pop-ups and redirects and choose that sites may not send them. Then look at the list of allowed sites. If pop-ups go on after that, they are either website notifications or unwanted software, and the pop-up setting cannot stop those.",
+    "variants": [
+      {
+        "fix": "chrome-android-popups",
+        "id": "android",
+        "label": "Android"
+      },
+      {
+        "fix": "chrome-desktop-popups",
+        "id": "computer",
+        "label": "Computer",
+        "more": "An entry such as [*.]example.com covers a site with all its parts. Use it when a bank opens its forms from several addresses."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Pop-ups that are still there",
+        "body": [
+          {
+            "list": [
+              "They sit in the corner of the screen and name a website: that is a notification. Remove the permission as shown under [website notifications](/fix/chrome-site-notifications).",
+              "They lie on the page itself, for example a box for a newsletter: that is part of the page. No browser setting for pop-ups reaches it.",
+              "New tabs open on every site, or your start page has changed: suspect unwanted software."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Signs of unwanted software",
+        "body": [
+          {
+            "text": "Google names these: pop-up ads that will not go away, a start page or search engine that changes without your permission, extensions or toolbars that keep coming back, pages that lead you somewhere else, and warnings about a virus. Remove programs you do not know. Then use **Reset settings** and **Restore settings to their original defaults** in Chrome."
+          }
+        ]
+      },
+      {
+        "heading": "When you need a pop-up",
+        "body": [
+          {
+            "text": "Some shops, banks and offices open a real form this way. Chrome then shows **Pop-up blocked** in the address bar. Click it to open the window once, or choose to always allow pop-ups for this site. This is better than turning the protection off for everybody and forgetting about it."
+          }
+        ]
+      },
+      {
+        "heading": "Devices from work or school",
+        "body": [
+          {
+            "text": "On a managed Chromebook the administrator decides about pop-ups. The setting is visible, but not yours to change."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Set the main choice back to allowed, or delete the single site from the list. Chrome’s own default is to block, so there is rarely a reason to go back."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "What kind of pop-up is it?",
+      "head": [
+        "What you see",
+        "What it is",
+        "What helps"
+      ],
+      "rows": [
+        [
+          "New window or tab",
+          "Pop-up or redirect",
+          "This setting"
+        ],
+        [
+          "Message in the corner",
+          "Website notification",
+          "Notification permission"
+        ],
+        [
+          "Box inside the page",
+          "Part of the page",
+          "Close it"
+        ],
+        [
+          "Ads on every site",
+          "Maybe unwanted software",
+          "Remove programs, reset Chrome"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Chrome Help: Pop-ups on Android",
+        "url": "https://support.google.com/chrome/answer/95472?co=GENIE.Platform%3DAndroid&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Chrome Help: Pop-ups on a computer",
+        "url": "https://support.google.com/chrome/answer/95472?co=GENIE.Platform%3DDesktop&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Chrome Help: Remove unwanted ads, pop-ups and malware",
+        "url": "https://support.google.com/chrome/answer/2765944?co=GENIE.Platform%3DDesktop&hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "chrome-site-notifications",
+      "chrome-desktop-intrusive-ads"
+    ]
+  },
+  {
+    "slug": "chrome-desktop-intrusive-ads",
+    "app": "Chrome",
+    "title": "Block intrusive ads in Chrome on a computer",
+    "description": "Chrome can block ads on sites with a bad ad experience. What Google counts as intrusive, where the setting is, and why it is not a general ad blocker.",
+    "lead": "Chrome has a filter for the worst kind of advertising. It judges the site, not the single ad.",
+    "answer": "Open Chrome’s Settings, Privacy and security, Site settings, Additional content settings, Intrusive ads, and choose the option that blocks them. Chrome then removes ads on sites that are known for intrusive or misleading ones. Ordinary ads on ordinary sites stay.",
+    "variants": [
+      {
+        "fix": "chrome-desktop-intrusive-ads",
+        "id": "steps",
+        "label": "Computer",
+        "more": "The entry is easy to miss because it is folded away under Additional content settings at the end of the list."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What Google calls intrusive",
+        "body": [
+          {
+            "list": [
+              "Pages with too many ads.",
+              "Ads that flash or start playing sound on their own.",
+              "Walls of advertising that you have to get past before you see the content.",
+              "On such a site Chrome shows the message **Intrusive ads blocked**."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A page is broken after blocking",
+        "body": [
+          {
+            "text": "Sometimes the filter takes more than the ad. Click the sign to the left of the address, **View site information**, open **Site settings** and allow ads for this site. The filter goes on working everywhere else. This is also the way to support a site that you like and that has been filtered."
+          }
+        ]
+      },
+      {
+        "heading": "Why you still see advertising",
+        "body": [
+          {
+            "text": "The filter follows a standard for bad ad experiences. An ad that stands quietly beside a text is not one of them, and Google does not claim to remove it. Ads inside a video, sponsored entries in a search and paid posts on social networks are a different matter as well. If you want fewer of those, this setting is not the tool."
+          }
+        ]
+      },
+      {
+        "heading": "Intrusive ads or unwanted software?",
+        "body": [
+          {
+            "text": "If advertising appears on every page, even on sites that never had any, the source is probably on your computer. Google’s signs are pop-ups that do not go away and extensions that come back. In that case see [how to find the cause of pop-ups](/fix/chrome-popups) first."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Choose **Any site you visit can show any ad to you** in the same place. The single exceptions you have made stay in the list, so remove them if you no longer want them."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Three settings that people mix up",
+      "head": [
+        "Setting",
+        "Stops",
+        "Does not stop"
+      ],
+      "rows": [
+        [
+          "Intrusive ads",
+          "Ads on sites with a bad record",
+          "Normal ads"
+        ],
+        [
+          "Pop-ups and redirects",
+          "New windows and jumps",
+          "Ads inside the page"
+        ],
+        [
+          "Notifications",
+          "Messages from websites",
+          "Anything on the page"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Chrome Help: Chrome’s ad blocker",
+        "url": "https://support.google.com/chrome/answer/7632919?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Chrome Help: Remove unwanted ads, pop-ups and malware",
+        "url": "https://support.google.com/chrome/answer/2765944?co=GENIE.Platform%3DDesktop&hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "chrome-popups",
+      "chrome-site-notifications"
+    ]
+  },
+  {
+    "slug": "safari-iphone-popups",
+    "app": "Safari",
+    "title": "Block pop-ups in Safari on iPhone",
+    "description": "Turn on Block Pop-ups in Safari on iPhone and recognise the ones it cannot stop: fake virus warnings, false close buttons and banners in the page. With the Mac path.",
+    "lead": "Safari’s blocker is one switch. More useful is to know what to do with the window that says your iPhone has been hacked.",
+    "answer": "Open Settings, Apps, Safari and turn on Block Pop-ups. Turn on Fraudulent Website Warning in the same place. If a page still shows an alarm about a virus or a prize, do not tap its close button. Close the whole tab, or type a new address.",
+    "variants": [
+      {
+        "fix": "safari-iphone-popups",
+        "id": "steps",
+        "label": "iPhone",
+        "more": "Apple’s guide for iOS 27 lists Safari under Apps. If your Settings have no Apps entry, use the search field at the top of Settings."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The warning that is not from Apple",
+        "body": [
+          {
+            "text": "Apple describes windows that imitate a warning from Apple, offer free downloads or fake an update. Some have a false close button that does the opposite of closing. Apple’s advice is not to touch it, but to leave the page: close the tab or enter another address. Never call a number shown there."
+          }
+        ]
+      },
+      {
+        "heading": "Still pop-ups after the switch",
+        "body": [
+          {
+            "list": [
+              "Install the latest software. Apple puts this first.",
+              "A cookie notice or a newsletter box belongs to the page. You can hide it for yourself, see [hiding distracting items](/fix/safari-hide-page-items).",
+              "Blocking can also stop something useful, such as a form of a bank. Turn the switch off for that one visit and on again afterwards."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "On a Mac you can decide per site",
+        "body": [
+          {
+            "text": "In Safari open **Settings**, then **Websites**, then **Pop-up Windows** at the end of the list. For each site you can choose **Allow**, **Block** or **Block and Notify**. With the last one Safari tells you that something was blocked, and you can open it from the address field. The iPhone has no such list in Apple’s guide."
+          }
+        ]
+      },
+      {
+        "heading": "When the Mac still shows ads everywhere",
+        "body": [
+          {
+            "text": "Apple then suspects unwanted software. Look for extensions you do not know in Safari’s settings and for programs you did not install. If a bad page opens again each time, hold the Shift key while you open Safari: it then starts without the old windows."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Turn **Block Pop-ups** off. We would leave **Fraudulent Website Warning** on in any case, because it has nothing to do with pop-ups that you may want."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "iPhone and Mac compared",
+      "head": [
+        "",
+        "iPhone",
+        "Mac"
+      ],
+      "rows": [
+        [
+          "One switch for all sites",
+          "Yes",
+          "Yes, When visiting other websites"
+        ],
+        [
+          "Choice per site",
+          "Not described",
+          "Allow, Block, Block and Notify"
+        ],
+        [
+          "Shows that something was blocked",
+          "Not described",
+          "With Block and Notify"
+        ],
+        [
+          "Website notifications",
+          "A separate matter",
+          "A separate matter, needs permission"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Block pop-ups in Safari on iPhone",
+        "url": "https://support.apple.com/en-ie/guide/iphone/ipha49a83ae8/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Block pop-up ads and windows in Safari",
+        "url": "https://support.apple.com/en-us/102524",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Allow or block pop-ups in Safari on Mac",
+        "url": "https://support.apple.com/guide/safari/block-pop-ups-sfri40696/mac",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "safari-hide-page-items",
+      "chrome-popups"
+    ]
+  },
+  {
+    "slug": "safari-hide-page-items",
+    "app": "Safari",
+    "title": "Hide distracting items on web pages in Safari",
+    "description": "Remove a banner or box from a page with Hide Distracting Items, or read articles in Reader by default. What each one can do on iPhone, and how to bring things back.",
+    "lead": "Two tools in the same Page menu clear a page: one hides the single thing that bothers you, the other shows only the article.",
+    "answer": "Open the Page menu in Safari and tap Hide Distracting Items, choose the item and tap Hide. For long articles use Show Reader instead, which leaves only text and pictures. Reader can open by itself on all supported sites. Neither of them is an ad blocker.",
+    "variants": [
+      {
+        "fix": "safari-hide-page-items",
+        "id": "hide",
+        "label": "Hide one item",
+        "more": "You can hide as many things on a page as you like before you finish."
+      },
+      {
+        "fix": "safari-reader-default",
+        "id": "reader",
+        "label": "Reader for every article",
+        "more": "If Reader is missing in the menu, the page does not support it. That is common on start pages, shops and search results."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Which one for what",
+        "body": [
+          {
+            "text": "Take **Hide Distracting Items** when you need the page as it is, only without the box over the timetable or the video that follows you. Take **Reader** when you only want to read: Apple says it shows just the relevant text and images."
+          }
+        ]
+      },
+      {
+        "heading": "What hiding does not do",
+        "body": [
+          {
+            "list": [
+              "It answers no question. Hiding a cookie notice is not the same as refusing cookies.",
+              "It does not stop the page from loading the thing. You just do not see it.",
+              "Apple’s guide does not say how long an item stays hidden, and parts that change by themselves may come back.",
+              "It works on the page in front of you, not on all sites."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Bring everything back",
+        "body": [
+          {
+            "text": "Apple describes a button in the address field that ends the hiding. If a page behaves strangely after you have hidden something, for example a button without an answer, use it first."
+          }
+        ]
+      },
+      {
+        "heading": "Reader on some sites only",
+        "body": [
+          {
+            "text": "You do not have to switch Reader on for all websites. While you are on a site, open the Page menu, then **Website Settings**, and turn on **Use Reader Automatically**. This is a good choice for a newspaper that you read every day. The switch for all sites is in Settings, Apps, Safari, Reader."
+          }
+        ]
+      },
+      {
+        "heading": "Long articles",
+        "body": [
+          {
+            "text": "On supported pages Reader can show a table of contents and a summary above the text. If you see these by surprise, you are in Reader. **Hide Reader** in the Page menu leads back to the normal page."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Hide an item, Reader or block pop-ups",
+      "head": [
+        "Tool",
+        "Removes",
+        "Works on"
+      ],
+      "rows": [
+        [
+          "Hide Distracting Items",
+          "What you tap",
+          "The page in front of you"
+        ],
+        [
+          "Reader",
+          "Everything except the article",
+          "Pages that support it"
+        ],
+        [
+          "Block Pop-ups",
+          "New windows",
+          "All sites"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Hide distractions when browsing",
+        "url": "https://support.apple.com/en-my/guide/iphone/iph7778f2888/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Hide distractions when reading",
+        "url": "https://support.apple.com/en-ie/guide/iphone/iphdc30e3b86/ios",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "safari-iphone-popups",
+      "iphone-app-notifications"
+    ]
+  },
+  {
+    "slug": "android-selective-app-notifications",
+    "app": "Android",
+    "title": "Turn off one type of notification for an Android app",
+    "description": "Use Android notification categories to drop promotions and keep shipping updates. Two ways in, what to do when an app has no categories, and why Recently sent is missing.",
+    "lead": "Android can switch off a part of an app’s notifications. Whether you can use that depends on the app: it has to sort its messages into categories first.",
+    "answer": "Open Settings, Notifications, App notifications, choose the app and turn off the category you do not want. Faster: hold an unwanted notification and tap Settings, and you land in the right place. If the app has no categories, you can only silence it as a whole or look in the app itself.",
+    "variants": [
+      {
+        "fix": "android-selective-app-notifications",
+        "id": "steps",
+        "label": "Android",
+        "more": "Google’s example is a shopping app: turn off promotions, keep shipping updates. On some phones the list sits behind Notification categories."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Start from the notification itself",
+        "body": [
+          {
+            "text": "This is the best way when you do not know the name of the category. Swipe down, touch and hold the message, and tap **Settings**. The page that opens shows the switches of this app. Turn off the one that belongs to this message, or **All notifications** if you want nothing from it any more."
+          }
+        ]
+      },
+      {
+        "heading": "The app has no categories",
+        "body": [
+          {
+            "list": [
+              "Look inside the app. Google notes that many apps have a menu of their own for notifications.",
+              "Make the app silent instead of blocking it: see [silent notifications](/fix/android-silent-notifications).",
+              "Switch off the dot. **Allow notification dot** is a separate switch, so the reminder on the icon can go while the messages stay.",
+              "If you never use the app, turn everything off or remove it."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Your menu has other names",
+        "body": [
+          {
+            "text": "Google repeats one warning on almost every section: settings can vary by phone. If you do not find **Most recent**, look for **Recently sent**; if neither is there, Google says your Android version is older. In that case tap App notifications and choose the app from the full list. The search field at the top of Settings is often quicker than the path."
+          }
+        ]
+      },
+      {
+        "heading": "Which categories to leave alone",
+        "body": [
+          {
+            "text": "Keep on whatever tells you about money, sign-ins, deliveries and appointments. Names such as General or Miscellaneous are chosen by the developer and say little. If you are not sure, turn the category off for a week and check in the **notification history** what you would have missed. Not every phone has that history."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "In the list of apps you can show only those that are **Turned off**. That is the quickest way to find a switch you flipped months ago."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Block, silence or sort",
+      "head": [
+        "What you do",
+        "Sound",
+        "Still in the list"
+      ],
+      "rows": [
+        [
+          "Category off",
+          "None for this type",
+          "No"
+        ],
+        [
+          "Silent",
+          "None",
+          "Yes"
+        ],
+        [
+          "Dot off",
+          "As before",
+          "Yes"
+        ],
+        [
+          "App off",
+          "None",
+          "No, nothing from this app"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Pixel Help: Turn app notifications on or off",
+        "url": "https://support.google.com/pixelphone/answer/16785344?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Pixel Help: Control notifications",
+        "url": "https://support.google.com/pixelphone/answer/6111294?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "android-silent-notifications",
+      "android-chat-bubbles"
+    ]
+  },
+  {
+    "slug": "android-silent-notifications",
+    "app": "Android",
+    "title": "Make Android notifications silent without losing them",
+    "description": "Set an app or a type of message to Silent, or let Notification cooldown calm a burst. What Alerting, Default, Silent and Minimize mean, and how Do Not Disturb differs.",
+    "lead": "You want to read it later, not hear it now. Android has a setting for one app and another for the moment when twenty messages arrive at once.",
+    "answer": "Touch and hold a notification and choose Silent. From then on messages of this kind make no sound and do not vibrate, but they wait in the list when you swipe down. If the trouble is a burst of messages, turn on Notification cooldown in the notification settings instead.",
+    "variants": [
+      {
+        "fix": "android-silent-notifications",
+        "id": "silent",
+        "label": "Silent for one app",
+        "more": "The other choice is called Default on Pixel phones and Alerting in Google’s general guide. Both mean the same: sound, lock screen, icon at the top."
+      },
+      {
+        "fix": "android-notification-cooldown",
+        "id": "cooldown",
+        "label": "Calm a burst of messages",
+        "more": "Google’s Pixel page asks for Android 14 or later. Phones of other makers may not have it, or may use another name."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What cooldown does, and what it leaves",
+        "body": [
+          {
+            "text": "Google’s example is the moment when you turn off airplane mode after a flight and everything arrives together. With cooldown on, the phone reduces the sounds and the pop-ups on the screen while many messages come in within a short time. Calls, alarms, emergency alerts and priority conversations are exceptions. No message is lost."
+          }
+        ]
+      },
+      {
+        "heading": "Even quieter than Silent",
+        "body": [
+          {
+            "text": "If an app is set to Silent, some phones offer **Minimize** as well, which folds the notification into one line. In the general settings there is **Hide silent notifications in status bar**: then not even the small icon at the top appears. The other way round, **Pop on screen** decides whether an alerting message drops over what you are doing."
+          }
+        ]
+      },
+      {
+        "heading": "Silent is not Do Not Disturb",
+        "body": [
+          {
+            "list": [
+              "Silent belongs to an app or a type of message, day and night.",
+              "[Do Not Disturb](/apps/android) belongs to the phone and lasts until you end it. It can let single people and alarms through.",
+              "A conversation marked as priority is shown even during Do Not Disturb.",
+              "So use Silent for the app that is always unimportant, and Do Not Disturb for the hour that is always important."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "It still makes a noise",
+        "body": [
+          {
+            "text": "Check whether the app plays its sound itself, for example a chat that is open on the screen. Some apps have several categories, and you may have silenced only one. And if the message comes from a person, look under **Conversations**: a chat has its own level there."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Swipe down, hold the silent notification and choose **Default** or **Alerting**. If it has already gone, open the app under App notifications."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Four levels of quiet",
+      "head": [
+        "Level",
+        "Sound",
+        "Pop-up",
+        "In the list"
+      ],
+      "rows": [
+        [
+          "Default or Alerting",
+          "Yes",
+          "Possible",
+          "Yes"
+        ],
+        [
+          "Cooldown on",
+          "Less during a burst",
+          "Less during a burst",
+          "Yes"
+        ],
+        [
+          "Silent",
+          "No",
+          "No",
+          "Yes, lower down"
+        ],
+        [
+          "Off",
+          "No",
+          "No",
+          "No"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Pixel Help: Turn app notifications on or off",
+        "url": "https://support.google.com/pixelphone/answer/16785344?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Pixel Help: Advanced notification features",
+        "url": "https://support.google.com/pixelphone/answer/16786524?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Android Help: Modes and Do Not Disturb",
+        "url": "https://support.google.com/android/answer/9069335?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "android-selective-app-notifications",
+      "android-hide-lockscreen-previews"
+    ]
+  },
+  {
+    "slug": "android-chat-bubbles",
+    "app": "Android",
+    "title": "Get rid of chat bubbles on Android (Pixel and Samsung)",
+    "description": "Turn off floating chat bubbles on Pixel, Samsung Galaxy and other Android phones, for all apps, one app or one chat. With Messenger chat heads and the Dismiss trap.",
+    "lead": "A round picture floats over your screen and will not leave. It is a chat bubble, and there are four places to switch it off, depending on the phone and the app.",
+    "answer": "On Pixel and most Android phones open Settings, Notifications, Bubbles and turn off Allow apps to show bubbles. On a Samsung Galaxy look under Notifications, Advanced settings, Floating notifications. For a single chat tap the bubble, then Manage, then Don’t bubble conversation. Messenger has its own switch for chat heads.",
+    "variants": [
+      {
+        "fix": "android-chat-bubbles",
+        "id": "steps",
+        "label": "Pixel, Samsung and one app",
+        "more": "These are five separate ways, not five steps in a row. Take the first one that fits your phone and what you want to keep."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why the bubble comes back",
+        "body": [
+          {
+            "text": "Dragging it to the X, or tapping **Dismiss bubble**, only clears the screen for now. Google says the bubble appears again with the next message in that chat. To end it for this chat you need **Don’t bubble conversation**. To end it for all chats you need the main switch."
+          }
+        ]
+      },
+      {
+        "heading": "Samsung Galaxy phones",
+        "body": [
+          {
+            "list": [
+              "Samsung’s page names two styles under **Floating notifications**: **Bubbles** and **Smart pop-up view**. It does not mention a third choice called Off. If your phone lists one, take it.",
+              "With Smart pop-up view you choose the apps yourself under **Included apps**. With no app chosen there, nothing should float.",
+              "The Google Messages app has its own entry: your profile icon, **Messages settings**, **Bubbles**.",
+              "The page covers One UI 3 to 6. Newer versions may use other words."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Messenger chat heads are a separate thing",
+        "body": [
+          {
+            "text": "Facebook Messenger draws its bubbles itself. Open Messenger, tap **Menu**, then the **Settings** icon, and turn off **Chat heads**. Samsung points out that such settings can only be changed inside the app and not in the phone’s settings. The same can be true for other messengers."
+          }
+        ]
+      },
+      {
+        "heading": "Keep bubbles for a few people only",
+        "body": [
+          {
+            "text": "Tap a bubble, then **Manage**, then **Bubbles settings**, and pick the app. You get three choices: **All conversations can bubble**, **Selected conversations can bubble** and **Nothing can bubble**. With the second one you turn it on person by person."
+          }
+        ]
+      },
+      {
+        "heading": "A bubble you did not ask for",
+        "body": [
+          {
+            "text": "If you mark a chat as Important, Android shows it as a bubble and lets it through during Do Not Disturb. If you wanted only the second part, set the chat to Important and then stop the bubble for it. Not all messaging apps support bubbles, and some steps need Android 11 or later."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Which switch for which bubble",
+      "head": [
+        "Bubble from",
+        "Where to turn it off"
+      ],
+      "rows": [
+        [
+          "Any app, Pixel and most phones",
+          "Settings, Notifications, Bubbles"
+        ],
+        [
+          "Any app, Samsung Galaxy",
+          "Advanced settings, Floating notifications"
+        ],
+        [
+          "Google Messages",
+          "Messages settings, Bubbles"
+        ],
+        [
+          "Facebook Messenger",
+          "Chat heads inside Messenger"
+        ],
+        [
+          "One chat",
+          "Manage, Don’t bubble conversation"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Android Help: Chats and bubbles",
+        "url": "https://support.google.com/android/answer/10032925?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Samsung Support: Floating bubbles and pop-ups",
+        "url": "https://www.samsung.com/us/support/answer/ANS10001570/",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Pixel Help: Advanced notification features",
+        "url": "https://support.google.com/pixelphone/answer/16786524?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "android-selective-app-notifications",
+      "android-silent-notifications"
+    ]
+  },
+  {
+    "slug": "android-hide-lockscreen-previews",
+    "app": "Android",
+    "title": "Hide message content on the Android lock screen",
+    "description": "Hide sensitive content or all notifications on the Android lock screen, for the whole phone or one app. The different menu names, and why banking apps may already do it.",
+    "lead": "Your phone lies on the table, and everybody can read the start of a message. You can hide the text and still see that something has arrived.",
+    "answer": "Open Settings, Notifications, Notifications on lock screen and turn off Show sensitive content. The alert then stays, its text is hidden until you unlock. If nothing at all should appear, choose to show no notifications there. For one app only, use the lock screen setting of that app.",
+    "variants": [
+      {
+        "fix": "android-hide-lockscreen-previews",
+        "id": "steps",
+        "label": "Android",
+        "more": "Test it: lock the phone, send yourself a message from another device and look at what is shown."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Three names for one setting",
+        "body": [
+          {
+            "list": [
+              "Newer phones: under Privacy, **Notifications on lock screen**, then **Show sensitive content**.",
+              "Some phones: under Lock screen, a switch called **Sensitive notifications**.",
+              "Others give a list with choices such as **Show alerting and silent notifications** and **Don’t show notifications**.",
+              "On a Pixel the same page opens if you hold an empty spot on the home screen and go through Wallpaper & style to the lock screen."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Only one app should be discreet",
+        "body": [
+          {
+            "text": "Open **App notifications**, choose the app and look for its lock screen setting. There you can hide sensitive content or show nothing from this app, while the rest of the phone stays as it is. This is the better way if only one messenger is a problem."
+          }
+        ]
+      },
+      {
+        "heading": "Some texts are still readable",
+        "body": [
+          {
+            "text": "Google’s page does not say which texts count as sensitive, so do not rely on the switch for an app that worries you. Try it once with that app. If its messages stay readable, set the app to show no notifications on the lock screen: Google describes this as an extra step for single apps."
+          }
+        ]
+      },
+      {
+        "heading": "More that a locked phone gives away",
+        "body": [
+          {
+            "text": "The switch **Show silent notifications** decides whether quiet messages appear there too. The small icons at the top of the screen remain, so somebody can see which app has written. On Pixel phones there is also a command called Lockdown: it stops fingerprint and face unlock and hides notifications until you enter your code."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Turn **Show sensitive content** on again. If texts stay hidden for one app, that app has its own setting, and the general switch does not overrule it."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "What a stranger can read",
+      "head": [
+        "Setting",
+        "App name",
+        "Text"
+      ],
+      "rows": [
+        [
+          "Show sensitive content on",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Show sensitive content off",
+          "Yes",
+          "No"
+        ],
+        [
+          "Don’t show notifications",
+          "No",
+          "No"
+        ],
+        [
+          "One app set to hide",
+          "Yes",
+          "Not from this app"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Pixel Help: Customize the lock screen",
+        "url": "https://support.google.com/pixelphone/answer/16520562?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "whatsapp-hide-message-previews",
+      "android-silent-notifications"
+    ]
+  },
+  {
+    "slug": "android-emergency-alerts",
+    "app": "Android",
+    "title": "Turn off AMBER alerts on Android",
+    "description": "Choose which wireless emergency alerts an Android phone shows: AMBER, severe, extreme, public safety and tests. What cannot be turned off, and the separate earthquake switch.",
+    "lead": "The loudest sound your phone can make wakes you for something that happens far away. You can choose which kinds of warning may do that.",
+    "answer": "Open Settings, Notifications, Wireless emergency alerts and turn off AMBER alerts, or the other types you do not want. Some national alerts cannot be turned off: Google names presidential announcements in the United States. Earthquake alerts are not in this list, they have a switch of their own.",
+    "variants": [
+      {
+        "fix": "android-emergency-alerts",
+        "id": "steps",
+        "label": "Android",
+        "more": "Before you turn off a whole type, look at the sound and vibration settings on the same page. Less noise may be all you need."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The types in the list",
+        "body": [
+          {
+            "list": [
+              "**Extreme threats** and **Severe threats**: two levels for dangers such as extreme weather.",
+              "**AMBER Alerts**: a missing child in your region.",
+              "**Public safety messages**: information from the authorities.",
+              "Tests by the state or the region, where they exist.",
+              "The list depends on your country, so yours may be shorter."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Quieter instead of off",
+        "body": [
+          {
+            "text": "The same page has a switch for **Vibration** and one for **Alert reminder**. The reminder repeats the sound once, every 2 minutes, every 15 minutes or not at all. If one alert kept beeping for half an hour, this was probably the reason, and the alert type itself can stay on."
+          }
+        ]
+      },
+      {
+        "heading": "Earthquake alerts are somewhere else",
+        "body": [
+          {
+            "text": "Open **Safety & emergency**, then **Earthquake alerts**. If your phone has no such entry, Google sends you to **Location**, then **Advanced**. They are on by default, exist only in certain countries and need Wi-Fi or mobile data. Emergency alerts of the network come first on the screen, earthquake alerts second, everything else after that."
+          }
+        ]
+      },
+      {
+        "heading": "Do Not Disturb does not help",
+        "body": [
+          {
+            "text": "Emergency alerts are made to get through. Google lists them among the exceptions of Notification cooldown, and critical notifications are shown even with Do Not Disturb. So if you want silence at night from AMBER alerts, only the switch above works."
+          }
+        ]
+      },
+      {
+        "heading": "Think of the one you turn off",
+        "body": [
+          {
+            "text": "We recommend leaving extreme and severe threats on. They are rare, and they are the reason the system exists. To undo your choice go back to the same page; past alerts are listed there too, so you can read what you missed."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Can it be turned off?",
+      "head": [
+        "Alert",
+        "Switch",
+        "Where"
+      ],
+      "rows": [
+        [
+          "AMBER, severe, extreme, public safety",
+          "Yes",
+          "Wireless emergency alerts"
+        ],
+        [
+          "National alerts in the United States",
+          "No",
+          "-"
+        ],
+        [
+          "Earthquake alerts from Google",
+          "Yes",
+          "Safety & emergency"
+        ],
+        [
+          "Tests",
+          "Where offered",
+          "Wireless emergency alerts"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Pixel Help: Wireless Emergency Alerts",
+        "url": "https://support.google.com/pixelphone/answer/16786430?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Android Help: Help during an emergency",
+        "url": "https://support.google.com/android/answer/9319337?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "iphone-government-alerts",
+      "android-silent-notifications"
+    ]
+  },
+  {
+    "slug": "iphone-hide-lockscreen-previews",
+    "app": "iPhone",
+    "title": "Hide message previews on the iPhone Lock Screen",
+    "description": "Show Previews: Always, When Unlocked or Never, for all iPhone apps or one. Plus the switch that keeps alerts off the screen while you share or mirror it.",
+    "lead": "Two moments in which others can read along: the phone lies on the table, or your screen is on the big display. The iPhone has a setting for each.",
+    "answer": "Open Settings, Notifications, Show Previews and choose When Unlocked: alerts then say that something came, and the text appears once the iPhone recognises you. For one app, open that app in the same list. To keep alerts out of a shared screen, turn off Allow Notifications under Screen Sharing.",
+    "variants": [
+      {
+        "fix": "iphone-hide-lockscreen-previews",
+        "id": "previews",
+        "label": "On the Lock Screen",
+        "more": "These steps are for one app. The general setting for all apps is on the first page of Notifications, and an app’s own choice wins over it."
+      },
+      {
+        "fix": "iphone-screen-sharing-notifications",
+        "id": "screen-sharing",
+        "label": "While sharing your screen",
+        "more": "Apple allows notifications in SharePlay and Screen Mirroring unless you change this. So check it before a presentation, not during it."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Always, When Unlocked or Never",
+        "body": [
+          {
+            "list": [
+              "**Always**: text visible to everybody who sees the phone.",
+              "**When Unlocked**: text appears after a look at the phone, or after Touch ID.",
+              "**Never**: you have to open the app, even when the phone is in your hand.",
+              "A preview can hold the text of a message or a mail, or the details of an invitation."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which apps to set to Never",
+        "body": [
+          {
+            "text": "Few people need Never for all apps. It suits an app whose very content is private, for example a health or dating app. If the app does not show **Show Previews** on its page, it does not support the setting. Then the honest choice is to take it off the Lock Screen: below Alerts turn off **Lock Screen** and leave **Notification Center** on."
+          }
+        ]
+      },
+      {
+        "heading": "Do not forget the locked Notification Center",
+        "body": [
+          {
+            "text": "Older alerts can be reached with a swipe on the locked phone. In **Face ID & Passcode**, under Allow Access When Locked, you can switch off Notification Center for the locked state."
+          }
+        ]
+      },
+      {
+        "heading": "More than one screen",
+        "body": [
+          {
+            "text": "A Mac on your desk shows its own notifications, with its own rule for previews and for [mirroring and sharing](/fix/mac-app-notifications). WhatsApp has a switch inside the app as well. Look at each device that others can see."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Choose **Always** again. For screen sharing turn **Allow Notifications** back on, otherwise you may miss a call for help in the chat while you present."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Which setting for which moment",
+      "head": [
+        "Moment",
+        "Setting"
+      ],
+      "rows": [
+        [
+          "Phone on the table",
+          "Show Previews: When Unlocked"
+        ],
+        [
+          "One very private app",
+          "Show Previews: Never, for that app"
+        ],
+        [
+          "Presentation or SharePlay",
+          "Screen Sharing: Allow Notifications off"
+        ],
+        [
+          "Phone in other hands while locked",
+          "Notification Center off under Face ID & Passcode"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: View and respond to notifications",
+        "url": "https://support.apple.com/guide/iphone/view-and-respond-to-notifications-iph6534c01bc/ios",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "whatsapp-hide-message-previews",
+      "mac-app-notifications"
+    ]
+  },
+  {
+    "slug": "iphone-app-notifications",
+    "app": "iPhone",
+    "title": "Turn off badges, sounds or all alerts for one iPhone app",
+    "description": "One iPhone app, three levels: remove the red badge, silence the sound, or switch notifications off entirely. Where the settings are and which one to try first.",
+    "lead": "One app is too loud, and the rest is fine. Before you block it, see which part bothers you: the number, the noise or the message itself.",
+    "answer": "Open Settings, Notifications and tap the app. Turn off Badges to lose the red number, Sounds to lose the noise, or Allow Notifications to lose everything. Start with the smallest change. The three switches are independent, so an app may stay visible without making a sound.",
+    "variants": [
+      {
+        "fix": "iphone-turn-off-badges",
+        "id": "badges",
+        "label": "Only the red number",
+        "more": "The number counts what the app considers unread. Without it you decide when to look."
+      },
+      {
+        "fix": "iphone-quiet-app-sound",
+        "id": "sounds",
+        "label": "Only the sound",
+        "more": "Apple shows Sounds only for apps that support it. If it is missing, take the app off the Lock Screen and the banners instead."
+      },
+      {
+        "fix": "iphone-disable-all-app-alerts",
+        "id": "all",
+        "label": "Everything from this app"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Choose the place instead of the app",
+        "body": [
+          {
+            "text": "Below Alerts there are three separate places: **Lock Screen**, **Notification Center** and **Banners**. Only Notification Center means: nothing interrupts, but you can look it up. That is a good setting for shops, games and newspapers."
+          }
+        ]
+      },
+      {
+        "heading": "Look for the app’s own types",
+        "body": [
+          {
+            "text": "Some apps have the entry **Customize Notifications**, where you choose the types you want. Others have a line at the bottom with the app’s name and Notification Settings, which leads into the app. Both are better than the main switch when you need one kind of message from this app, for example the delivery but not the offer."
+          }
+        ]
+      },
+      {
+        "heading": "From the alert itself",
+        "body": [
+          {
+            "list": [
+              "Swipe an alert to the left and tap **Options**.",
+              "You can mute the app for an hour or for a day. Alerts then go to Notification Center without sound or banner.",
+              "**Turn Off** ends all alerts of this app, **View Settings** opens its page.",
+              "If you have not used an app for some time, the iPhone may suggest that you turn off its alerts."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "When it is off and still speaks up",
+        "body": [
+          {
+            "text": "Alerts from other apps can look alike: a delivery may be reported by the shop and by the parcel service. Mails and text messages from the company are not affected by the switch. And if you use the app on a Mac as well, the Mac has settings of its own."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Open the app in the same list and turn the switch on. If **Allow Notifications** was off, look at the switches below it once when they appear again, so that the app does not come back louder than you want."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "What stays after each switch",
+      "head": [
+        "Turned off",
+        "Number",
+        "Sound",
+        "Message"
+      ],
+      "rows": [
+        [
+          "Badges",
+          "No",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Sounds",
+          "Yes",
+          "No",
+          "Yes"
+        ],
+        [
+          "Banners and Lock Screen",
+          "Yes",
+          "Yes",
+          "Only in Notification Center"
+        ],
+        [
+          "Allow Notifications",
+          "No",
+          "No",
+          "No"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: View and respond to notifications",
+        "url": "https://support.apple.com/guide/iphone/view-and-respond-to-notifications-iph6534c01bc/ios",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "iphone-time-sensitive-alerts",
+      "iphone-scheduled-summary"
+    ]
+  },
+  {
+    "slug": "iphone-time-sensitive-alerts",
+    "app": "iPhone",
+    "title": "Turn off time-sensitive notifications on iPhone",
+    "description": "Why an app can break through your Focus or Scheduled Summary, how to take that right away from one app, and the second switch inside each Focus that people overlook.",
+    "lead": "You turned on a Focus, and an app speaks up all the same. It has marked its message as time-sensitive, and your iPhone let it pass.",
+    "answer": "Open Settings, Notifications, tap the app and turn off Time Sensitive Notifications. The app can still send alerts, but they no longer count as urgent. If many apps get through one particular Focus, look inside that Focus: it has its own option that lets every app send time-sensitive alerts.",
+    "variants": [
+      {
+        "fix": "iphone-time-sensitive-alerts",
+        "id": "steps",
+        "label": "iPhone",
+        "more": "No such line on the app’s page? Then the app does not support this kind of alert, and something else let it through."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Two switches that work together",
+        "body": [
+          {
+            "text": "The first belongs to the app and stands under Notifications. The second belongs to a Focus: open **Settings**, **Focus**, choose the Focus, then **Apps**, and look for **Time Sensitive Notifications**. It lets all apps send such alerts during this Focus. Turn off the first for one app that abuses it. Turn off the second for a Focus in which nothing should come through, for example sleep."
+          }
+        ]
+      },
+      {
+        "heading": "Who decides what is urgent?",
+        "body": [
+          {
+            "text": "The developer marks the alert, not Apple and not you. A taxi at the door is a fair use. An offer that ends tonight is not, and that is the moment to take away the permission. The rest of the app’s alerts stay as they were."
+          }
+        ]
+      },
+      {
+        "heading": "Other reasons why a Focus lets something through",
+        "body": [
+          {
+            "list": [
+              "The app is on the list of allowed apps in this Focus.",
+              "A person is allowed. Then calls and messages from them come through.",
+              "Repeated calls: a second call from the same person within 3 minutes can be let through.",
+              "A contact has **Emergency Bypass** in its ringtone or text tone. It works in every Focus.",
+              "Emergency alerts of the authorities follow their own rules."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Side effect on the summary",
+        "body": [
+          {
+            "text": "If you use a [Scheduled Summary](/fix/iphone-scheduled-summary), urgent alerts do not wait for it. Without the permission they are treated like the other messages of this app. Think of a parcel service or a bank before you turn it off everywhere."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Turn the line on again for this app, and check the option inside the Focus if you changed both. Emergency calls are best handled with **Emergency Bypass** for the few people who should always reach you, so that you do not need to keep a whole app loud for them."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "App switch and Focus switch",
+      "head": [
+        "Where",
+        "Changes",
+        "Good for"
+      ],
+      "rows": [
+        [
+          "Notifications, the app",
+          "One app, at any time",
+          "An app that calls everything urgent"
+        ],
+        [
+          "Focus, Apps",
+          "All apps, during this Focus",
+          "Sleep, meetings, exams"
+        ],
+        [
+          "Allow Notifications off",
+          "One app, everything",
+          "An app you do not need"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Allow or silence notifications for a Focus",
+        "url": "https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "iphone-scheduled-summary",
+      "iphone-app-notifications"
+    ]
+  },
+  {
+    "slug": "iphone-scheduled-summary",
+    "app": "iPhone",
+    "title": "Bundle iPhone notifications in a Scheduled Summary",
+    "description": "Collect unimportant iPhone alerts and get them at set times. Which apps belong in the summary, what never waits for it, and how it differs from Focus and from muting.",
+    "lead": "News, shops, games and clubs do not need your attention now. They can all arrive together at a time you choose, for example at lunch and in the evening.",
+    "answer": "Open Settings, Notifications, Scheduled Summary, turn it on, set the times and choose the apps. Messages from these apps then wait for the next summary. Time-sensitive alerts do not wait. Everything that is not in the list arrives as before, so add only apps that can wait half a day.",
+    "variants": [
+      {
+        "fix": "iphone-scheduled-summary",
+        "id": "steps",
+        "label": "iPhone",
+        "more": "Tap A to Z to see all your apps in the list, not only the ones that send most."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Which apps belong in it",
+        "body": [
+          {
+            "list": [
+              "Yes: news, shopping, social networks, games, clubs, newsletters.",
+              "Rather not: messages, calendar, doctor, school, taxi, food delivery.",
+              "Never: anything with a code that runs out, such as the sign-in of a bank."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Decide it later, for one app",
+        "body": [
+          {
+            "text": "Once the summary is on, each app has a line called **Notification Delivery** on its page, with **Immediate Delivery** and **Scheduled Summary**. So you can take an app out without opening the whole list. The entry is missing as long as the summary is not in use."
+          }
+        ]
+      },
+      {
+        "heading": "Summary, Focus or mute?",
+        "body": [
+          {
+            "text": "The summary is about apps: these can always wait. A Focus is about you: nothing may disturb me now. Muting an app for an hour is about the moment. They can be combined. Apple mentions that you can also schedule a summary for what you missed during a Focus."
+          }
+        ]
+      },
+      {
+        "heading": "Two things with the same name",
+        "body": [
+          {
+            "text": "The Scheduled Summary collects alerts and changes nothing in their text. On newer iPhones Apple Intelligence can also shorten the text of alerts. That is a different switch, and you find it under [Apple Intelligence in notifications](/fix/iphone-apple-intelligence-notifications)."
+          }
+        ]
+      },
+      {
+        "heading": "Previews and undo",
+        "body": [
+          {
+            "text": "On the same page **Show Previews** decides whether the summary shows text on the Lock Screen. To end the whole thing turn **Scheduled Summary** off: all apps deliver at once again. Your list of apps can be checked first if only one of them was the mistake."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "When does the alert arrive?",
+      "head": [
+        "Kind of alert",
+        "In the summary?"
+      ],
+      "rows": [
+        [
+          "App in the list",
+          "At the next time you set"
+        ],
+        [
+          "Same app, time-sensitive",
+          "At once"
+        ],
+        [
+          "App not in the list",
+          "At once"
+        ],
+        [
+          "App set to Immediate Delivery",
+          "At once"
+        ],
+        [
+          "Emergency alert",
+          "At once"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: View and respond to notifications",
+        "url": "https://support.apple.com/guide/iphone/view-and-respond-to-notifications-iph6534c01bc/ios",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "iphone-time-sensitive-alerts",
+      "iphone-app-notifications"
+    ]
+  },
+  {
+    "slug": "iphone-apple-intelligence-notifications",
+    "app": "iPhone",
+    "title": "Turn off Apple Intelligence in iPhone notifications",
+    "description": "Three separate switches: Summarize Notifications, Prioritize Notifications and the summaries in Mail. Which iPhones have them, and what stays on when you turn off only one.",
+    "lead": "A sentence written by a machine stands where the message used to be. Apple Intelligence works in three places around your alerts, and each has a switch.",
+    "answer": "Open Settings, Notifications: turn off Summarize Notifications to see the original text again, and Prioritize Notifications to stop alerts from being moved to the top. For the summaries in the mail list open Settings, Apps, Mail and turn off Summarize Message Previews. One switch does not change the other two.",
+    "variants": [
+      {
+        "fix": "iphone-apple-intelligence-summaries",
+        "id": "summaries",
+        "label": "Summaries in alerts"
+      },
+      {
+        "fix": "iphone-priority-notifications",
+        "id": "priority",
+        "label": "Priority notifications",
+        "more": "You can also decide this for one app: on the app’s page the same option stands under Lock Screen Appearance."
+      },
+      {
+        "fix": "iphone-mail-ai-previews",
+        "id": "mail",
+        "label": "Summaries in Mail",
+        "more": "After this, the list of mails shows the first lines of the message again."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "You cannot find the switches",
+        "body": [
+          {
+            "list": [
+              "The iPhone must support it. Apple names iPhone 15 Pro, iPhone 15 Pro Max and every model from iPhone 16.",
+              "Siri and the device must be set to the same supported language. It is not offered in all languages and regions.",
+              "If Apple Intelligence is off as a whole, there is nothing to turn off here, and no alert is being summarised."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Why you might want the original text",
+        "body": [
+          {
+            "text": "A summary is made by software and can miss the point of a message, above all with jokes, names and several people in one chat. The full text is always there when you open the app. Apple itself recommends the feature for long or stacked notifications, so with short messages you lose little by turning it off."
+          }
+        ]
+      },
+      {
+        "heading": "Other places in which it writes",
+        "body": [
+          {
+            "text": "Apple’s guide lists more switches of this kind: **Summarize Messages** in the settings of Messages, suggestions in Voicemail under Phone, smart replies in Mail and writing prompts in Journal. They are independent of the three above. If your child uses the phone, Screen Time can limit Apple Intelligence altogether."
+          }
+        ]
+      },
+      {
+        "heading": "Reduce interruptions is not a summary",
+        "body": [
+          {
+            "text": "In a Focus there is an option called **Intelligent Breakthrough & Silencing**. It lets alerts through that seem important and silences others. People and apps you have allowed or silenced yourself keep your rule. If alerts disappear without a sound, look there and not at the summaries."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Turn the same switch on again. Nothing is lost in between: alerts and mails arrive in the normal way, only without a summary or a special place."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Which switch for what you see",
+      "head": [
+        "What you see",
+        "Switch",
+        "Where"
+      ],
+      "rows": [
+        [
+          "One sentence instead of the message",
+          "Summarize Notifications",
+          "Notifications"
+        ],
+        [
+          "An alert set apart at the top",
+          "Prioritize Notifications",
+          "Notifications"
+        ],
+        [
+          "A summary in the list of mails",
+          "Summarize Message Previews",
+          "Apps, Mail"
+        ],
+        [
+          "Alerts that vanish in a Focus",
+          "Intelligent Breakthrough & Silencing",
+          "Focus"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Turn off Apple Intelligence features",
+        "url": "https://support.apple.com/en-ie/guide/iphone/iph3fed3f2c3/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Do Not Disturb on iPhone",
+        "url": "https://support.apple.com/en-us/105112",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "iphone-scheduled-summary",
+      "iphone-hide-lockscreen-previews"
+    ]
+  },
+  {
+    "slug": "iphone-government-alerts",
+    "app": "iPhone",
+    "title": "Turn off AMBER alerts on iPhone (and other emergency alerts)",
+    "description": "The Government Alerts section on iPhone: AMBER, Public Safety, Emergency, test and Enhanced Safety Alerts. What is on by default, what cannot be turned off, and silent mode.",
+    "lead": "They come with a sound like a siren, also at night, and they are on unless you turn them off. For most of them there is a switch at the very end of a long page.",
+    "answer": "Open Settings, Notifications and scroll to the bottom, to Government Alerts. Turn off AMBER Alerts, Public Safety Alerts or Emergency Alerts. Some alerts cannot be turned off, and the list depends on country and carrier. If only the noise at night is the problem, look at Always Play Sound first.",
+    "variants": [
+      {
+        "fix": "iphone-government-alerts",
+        "id": "steps",
+        "label": "iPhone",
+        "more": "Apple supports these alerts with a SIM or eSIM of a supported carrier. If the section is missing, this and your region are the first things to check."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What the names mean",
+        "body": [
+          {
+            "list": [
+              "**AMBER Alerts**: a missing child, with a request for help.",
+              "**Public Safety Alerts**: information from the authorities, not offered in every country.",
+              "**Emergency Alerts**: in the United States these include severe and extreme threats. Tap the entry to see the choices inside.",
+              "**Test Alerts**: only in the United States, off by default. The switch needs iOS 15.4 or later.",
+              "National Alerts are listed by Apple as something you can receive, not as something you can turn off."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The newer Enhanced Safety Alerts",
+        "body": [
+          {
+            "text": "Apple added these for the United States and Taiwan with iOS 26.2 and for Canada with iOS 27.3. Open **Enhanced Safety Alerts** to find **Earthquake Alerts** and **Imminent Threat Alerts**, both on by default, and **Improve Alert Delivery**, which is off. The last one shares your approximate location with Apple. For earthquakes there are two levels: an Awareness Alert with a normal chime, and an Action Alert with a piercing tone at full volume when strong shaking is expected."
+          }
+        ]
+      },
+      {
+        "heading": "Silent mode does not silence them",
+        "body": [
+          {
+            "text": "With **Always Play Sound** an emergency alert is heard even if the iPhone is in Silent mode. If you turn that off, the alert is still shown, but it follows your ringer. This is a good middle way for people who keep the phone beside the bed."
+          }
+        ]
+      },
+      {
+        "heading": "The alert was for somewhere else",
+        "body": [
+          {
+            "text": "Alerts are sent through the mobile network to an area, not to your address. **Local Awareness**, under Emergency Alerts, can make some of them more exact: Apple gives earthquake alerts in California, Oregon and Washington as an example."
+          }
+        ]
+      },
+      {
+        "heading": "Undo, and a request",
+        "body": [
+          {
+            "text": "The same switches bring everything back. We recommend leaving Emergency Alerts on and trying life without AMBER or Public Safety first. In a storm or a fire the few seconds matter."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "On, off or fixed",
+      "head": [
+        "Alert",
+        "From the start",
+        "Can be turned off"
+      ],
+      "rows": [
+        [
+          "AMBER, Public Safety",
+          "On",
+          "Yes"
+        ],
+        [
+          "Emergency Alerts",
+          "On",
+          "Yes"
+        ],
+        [
+          "Test Alerts (U.S.)",
+          "Off",
+          "Yes"
+        ],
+        [
+          "Earthquake and Imminent Threat",
+          "On",
+          "Yes, under Enhanced Safety Alerts"
+        ],
+        [
+          "Some national alerts",
+          "On",
+          "No"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Government, Emergency and Enhanced Safety Alerts",
+        "url": "https://support.apple.com/en-us/102516",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "android-emergency-alerts",
+      "iphone-time-sensitive-alerts"
+    ]
+  },
+  {
+    "slug": "windows-app-notifications",
+    "app": "Windows",
+    "title": "Turn off Windows 11 notifications for one app",
+    "description": "Block one Windows app, keep its messages but lose the sound or the banner, and turn off the tips from Microsoft. What each switch in Windows 11 does.",
+    "lead": "A box slides in at the corner of the screen. Windows 11 lets you decide for each program whether it may do that, whether it may make a sound, and whether it is kept for later.",
+    "answer": "Open Start, Settings, System, Notifications and find the program under Notifications from apps and other senders. Turn it off, or open it and switch off only the banner or only the sound. Tips from Microsoft have a separate box further down, under Additional settings.",
+    "variants": [
+      {
+        "fix": "windows-app-notifications",
+        "id": "one-app",
+        "label": "One app off"
+      },
+      {
+        "fix": "windows-silence-specific-app",
+        "id": "sound",
+        "label": "Only the sound off",
+        "more": "If a program still plays a sound, it comes from the program itself. Then look in its own settings."
+      },
+      {
+        "fix": "windows-tips-suggestions",
+        "id": "tips",
+        "label": "Tips and suggestions off",
+        "more": "Next to it is the box for the Windows welcome experience, the full-screen page after an update. Both can be cleared."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The switches inside an app",
+        "body": [
+          {
+            "list": [
+              "**Show notification banners**: the box at the corner.",
+              "**Show notifications in notification center**: the list behind the bell. With the banner off and this on, nothing disturbs and nothing is lost.",
+              "**Hide content when notifications are on lock screen**: others see that something came, not what.",
+              "**Priority**: Top, High or Normal. Only one program can be Top."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The app is not in the list",
+        "body": [
+          {
+            "text": "Wait for the next message of that program and use it: open the notification center with the Windows key and N, click the three dots next to the name of the program and choose **Turn off all notifications** for it."
+          }
+        ]
+      },
+      {
+        "heading": "It is a website, not a program",
+        "body": [
+          {
+            "text": "If the message names your browser and a web address, a website has the permission to write to you. Turning off the browser in Windows stops all of them, wanted or not. It is better to remove the one site, as shown for [Chrome](/fix/chrome-site-notifications)."
+          }
+        ]
+      },
+      {
+        "heading": "Windows 10",
+        "body": [
+          {
+            "text": "There the page is called **Notifications & actions**, and the list opens with the Windows key and A. Microsoft ended support for Windows 10 on 14 October 2025, so its page now recommends moving to Windows 11."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Turn the program on in the same list. If nothing appears after that, the bell may show **zZ**: then [do not disturb](/fix/windows-do-not-disturb) is on and all banners wait."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "What you see after each change",
+      "head": [
+        "Change",
+        "Banner",
+        "Sound",
+        "Behind the bell"
+      ],
+      "rows": [
+        [
+          "App off",
+          "No",
+          "No",
+          "No"
+        ],
+        [
+          "Banner off",
+          "No",
+          "Depends on the sound switch",
+          "Yes"
+        ],
+        [
+          "Sound off",
+          "Yes",
+          "No",
+          "Yes"
+        ],
+        [
+          "Do not disturb on",
+          "No",
+          "No",
+          "Yes"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Microsoft: Notifications and do not disturb in Windows",
+        "url": "https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "windows-do-not-disturb",
+      "teams-notifications"
+    ]
+  },
+  {
+    "slug": "windows-do-not-disturb",
+    "app": "Windows",
+    "title": "Windows 11 do not disturb: schedule it, let some apps in",
+    "description": "Turn on do not disturb by the clock, in games or in full screen, and choose which calls, reminders and apps still get through. Includes the first hour after an update.",
+    "lead": "Do not disturb holds back the banners of all programs at once. It can start by itself, and it can make exceptions.",
+    "answer": "Open Settings, System, Notifications and expand Turn on do not disturb automatically. Choose the hours or the situations, for example while playing a game. Then open Set priority notifications and add the calls, reminders and apps that may still interrupt you. What was held back waits in the notification center.",
+    "variants": [
+      {
+        "fix": "windows-do-not-disturb",
+        "id": "schedule",
+        "label": "Turn it on by itself"
+      },
+      {
+        "fix": "windows-allow-priority-notifications",
+        "id": "exceptions",
+        "label": "Let some alerts through",
+        "more": "Calls and reminders have a box each. The list of priority apps is for everything else."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "On and off by hand",
+        "body": [
+          {
+            "text": "Press the Windows key and N, and click the bell with **zZ**. It stays on until you click it again. If your banners are missing and you do not know why, look here first: the bell on the taskbar shows the state."
+          }
+        ]
+      },
+      {
+        "heading": "Five situations Windows knows",
+        "body": [
+          {
+            "list": [
+              "Certain hours of the day.",
+              "When you duplicate the screen, for example on a projector.",
+              "When you play a game.",
+              "When an app runs in full screen.",
+              "In the first hour after a larger Windows update.",
+              "The last one explains why it can be on although you never touched it."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Why something still pops up",
+        "body": [
+          {
+            "text": "Microsoft names alarms, reminders and the apps of your choice as the things that still show a banner. So look through the list: a chat program that you added once for one project may still be there. A window that a program opens itself is no notification, and Windows cannot hold it back this way."
+          }
+        ]
+      },
+      {
+        "heading": "Focus sessions use the same switch",
+        "body": [
+          {
+            "text": "If you start **Focus** from the clock or from Settings, System, Focus, Windows turns on do not disturb for that time and hides the badges and the flashing on the taskbar. When the session ends you get a message. If do not disturb was on before, it stays on afterwards."
+          }
+        ]
+      },
+      {
+        "heading": "One program is the problem",
+        "body": [
+          {
+            "text": "Do not disturb is about time. If the same program annoys you at any hour, [turn off that program](/fix/windows-app-notifications) and leave the rest alone."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Do not disturb, Focus or one app off",
+      "head": [
+        "",
+        "Do not disturb",
+        "Focus session",
+        "App off"
+      ],
+      "rows": [
+        [
+          "Lasts",
+          "Until you end it, or by a rule",
+          "A set time",
+          "Always"
+        ],
+        [
+          "Affects",
+          "All banners",
+          "All banners and taskbar badges",
+          "One program"
+        ],
+        [
+          "Exceptions",
+          "Priority list",
+          "Priority list",
+          "None"
+        ],
+        [
+          "Missed messages",
+          "In the notification center",
+          "In the notification center",
+          "Not kept"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Microsoft: Notifications and do not disturb in Windows",
+        "url": "https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Microsoft: Focus in Windows",
+        "url": "https://support.microsoft.com/en-us/windows/focus-stay-on-task-without-distractions-in-windows-cbcc9ddb-8164-43fa-8919-b9a2af072382",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "windows-app-notifications",
+      "slack-pause-notifications"
+    ]
+  },
+  {
+    "slug": "mac-app-notifications",
+    "app": "Mac",
+    "title": "Turn off notifications for an app on Mac",
+    "description": "Stop one Mac app, or keep it and change the alert style, the sound and the badge. With previews, sharing your screen, website alerts and critical alerts in macOS 27.",
+    "lead": "On a Mac each app has its own page of switches. Off is one of them, and often not the best.",
+    "answer": "Open System Settings, Notifications, choose the app and turn off Allow notifications. To keep the messages without the box on your screen, leave it on and take Desktop away below Alert Style, so that alerts wait in Notification Center. Sound and badge have their own switches.",
+    "variants": [
+      {
+        "fix": "mac-app-notifications",
+        "id": "steps",
+        "label": "Mac",
+        "more": "Apple’s page is written for macOS 27. In older versions the order of the switches differs, but the app list is in the same place."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Temporary or Persistent",
+        "body": [
+          {
+            "text": "Below Alert Style you choose where an alert appears and how long it stays. **Temporary** alerts disappear by themselves. **Persistent** ones stay until you do something. If an app keeps a box on your screen until you click it, change it to Temporary before you turn it off."
+          }
+        ]
+      },
+      {
+        "heading": "The switches worth knowing",
+        "body": [
+          {
+            "list": [
+              "**Play sound for notification**: takes away the noise and nothing else.",
+              "**Badge application icon**: the number in the Dock.",
+              "**Allow critical alerts**: always shown, even during a Focus. Apple’s example is a smoke sensor in the Home app. **Allow time sensitive alerts** needs a second permission inside the Focus.",
+              "**Show previews**: Always, When Unlocked or Never, for this app.",
+              "**Notification grouping**: by app, or each alert on its own."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Before you share your screen",
+        "body": [
+          {
+            "text": "At the top of the page there are rules for the whole Mac: whether alerts may appear while the display sleeps, while the screen is locked, and while you mirror or share it. Set the last one to **Notifications Off**, and no message from a colleague lands in your presentation."
+          }
+        ]
+      },
+      {
+        "heading": "Alerts that come from a website",
+        "body": [
+          {
+            "text": "If the entry in the list is a web address, Safari has given a site the permission. Turn it off here or remove it in Safari’s settings under Websites. Apple lists websites and apps in the same place, so an address between the names of programs is nothing unusual."
+          }
+        ]
+      },
+      {
+        "heading": "Silence for an hour, not for ever",
+        "body": [
+          {
+            "text": "Use a Focus from Control Center when you want quiet now. The switches on this page are for the long run. To undo a change, turn **Allow notifications** on again: the app does not have to be started anew."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Small change or large change",
+      "head": [
+        "You want",
+        "Change"
+      ],
+      "rows": [
+        [
+          "No noise",
+          "Play sound for notification off"
+        ],
+        [
+          "No box on the screen",
+          "Alert Style without Desktop"
+        ],
+        [
+          "A box that goes away",
+          "Alert Style Temporary"
+        ],
+        [
+          "Nothing at all",
+          "Allow notifications off"
+        ],
+        [
+          "Nothing while presenting",
+          "Notifications Off when mirroring or sharing"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Notifications settings on Mac",
+        "url": "https://support.apple.com/guide/mac-help/notifications-settings-mh40583/mac",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Allow or block pop-ups in Safari on Mac",
+        "url": "https://support.apple.com/guide/safari/block-pop-ups-sfri40696/mac",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "iphone-app-notifications",
+      "chrome-site-notifications"
+    ]
+  },
+  {
+    "slug": "slack-pause-notifications",
+    "app": "Slack",
+    "title": "Pause Slack notifications for a while",
+    "description": "Snooze Slack on computer and phone, with the menu or a /dnd command. What colleagues see, who can still reach you, and how to mute one channel instead.",
+    "lead": "An hour of quiet work, and the messages can wait. Slack has a pause for that, and your colleagues can see that you use it.",
+    "answer": "On a computer click your profile picture, move to Notifications and choose a time. On the phone tap your profile picture, then Pause notifications. Messages keep coming in without an alert. Somebody who writes to you directly can still push one urgent alert through once a day.",
+    "variants": [
+      {
+        "fix": "slack-snooze-desktop",
+        "id": "computer",
+        "label": "Computer",
+        "more": "It is a small menu that opens when the mouse rests on Notifications, so do not click straight past it into the preferences."
+      },
+      {
+        "fix": "slack-snooze-iphone",
+        "id": "phone",
+        "label": "Phone",
+        "more": "Slack describes one way for its mobile app; the steps are not special to iPhone."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Faster with a command",
+        "body": [
+          {
+            "list": [
+              "Type **/dnd for 15 mins** in any message field for a short break.",
+              "**/dnd until 5pm** or **/dnd until tomorrow morning** for longer.",
+              "**/dnd off** ends it.",
+              "The command works for every member and on all plans."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What the others notice",
+        "body": [
+          {
+            "text": "A snooze icon appears next to your name. A person who sends you a direct message can override the pause and notify you about something urgent. Slack allows that once per day. If you use the VIP list of a paid plan, messages from these people can come through a pause as well."
+          }
+        ]
+      },
+      {
+        "heading": "One channel is the problem",
+        "body": [
+          {
+            "text": "Then mute the channel, not Slack. On a computer open it, click the **Notifications** icon at the top and choose **Mute and hide**. On the phone tap the name of the channel, then **Mute channel**. You still see a badge if somebody mentions you there. For a short time there is **Temporarily mute** with one hour or until tomorrow, on the computer only. Slackbot cannot be muted."
+          }
+        ]
+      },
+      {
+        "heading": "The phone buzzes although you sit at the computer",
+        "body": [
+          {
+            "text": "That is a setting, not a fault. By default the phone takes over one minute after you lock the computer, or 10 minutes after Slack sees no more movement of the mouse. You can change that in the notification preferences under **When I’m not active on desktop**. The choice **Immediately, even if I’m active** is the one that makes both ring."
+          }
+        ]
+      },
+      {
+        "heading": "Undo",
+        "body": [
+          {
+            "text": "Open the same menu and choose **Resume notifications**. After that Slack shows the messages that came in meanwhile. If you pause every evening by hand, set a [schedule](/fix/slack-notification-schedule)."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Pause, mute or schedule",
+      "head": [
+        "",
+        "Pause",
+        "Mute a channel",
+        "Schedule"
+      ],
+      "rows": [
+        [
+          "Affects",
+          "All of Slack",
+          "One channel",
+          "All of Slack"
+        ],
+        [
+          "Ends",
+          "After the time you chose",
+          "When you unmute it",
+          "Every day at the hour you set"
+        ],
+        [
+          "Others can see it",
+          "Yes, snooze icon",
+          "Not described by Slack",
+          "Not described by Slack"
+        ],
+        [
+          "Direct mention",
+          "No alert",
+          "A badge",
+          "No alert outside the hours"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Slack Help: Pause your notifications",
+        "url": "https://slack.com/help/articles/214908388-Pause-your-Slack-notifications",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Slack Help: Mute channels and direct messages",
+        "url": "https://slack.com/help/articles/204411433-Mute-channels-and-direct-messages",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Slack Help: Configure your notifications",
+        "url": "https://slack.com/help/articles/201355156-Configure-your-Slack-notifications",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "slack-notification-schedule",
+      "teams-notifications"
+    ]
+  },
+  {
+    "slug": "slack-notification-schedule",
+    "app": "Slack",
+    "title": "Limit Slack notifications to your working hours",
+    "description": "Set a Slack notification schedule for every day, weekdays or your own hours, on computer and phone. How it relates to the default of your company, and who still gets through.",
+    "lead": "Work ends at five, Slack does not know that. With a schedule it learns your hours once and stays quiet for the rest of the week.",
+    "answer": "On a computer open Preferences, Notifications and choose Every day, Weekdays or Custom under Working hours, then the start and end time. On the phone the same choice is called Notification schedule. You set when alerts are allowed, not when they are blocked. Your own schedule overrides the one of your company.",
+    "variants": [
+      {
+        "fix": "slack-schedule-desktop",
+        "id": "computer",
+        "label": "Computer",
+        "more": "Slack saves at once. There is no button to confirm, you just close the window."
+      },
+      {
+        "fix": "slack-schedule-iphone",
+        "id": "phone",
+        "label": "Phone",
+        "more": "With Custom you tap each day and give it its own start and end. A day without hours is a day without alerts."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Think the other way round",
+        "body": [
+          {
+            "text": "The page asks for the hours in which Slack may notify you. If you enter 5 pm to 9 am because you want quiet then, you get exactly the opposite: silence during the day and alerts at night. That is the most likely mistake if the schedule seems not to work."
+          }
+        ]
+      },
+      {
+        "heading": "The default of your company",
+        "body": [
+          {
+            "text": "Owners and admins can set quiet hours for the whole workspace. They apply to you only until you set your own schedule. So if you have never touched the setting and get nothing after a certain hour, that is why. And if you work in another time zone than most colleagues, set your own hours."
+          }
+        ]
+      },
+      {
+        "heading": "Who can still reach you",
+        "body": [
+          {
+            "list": [
+              "Somebody who writes a direct message can notify you in spite of the pause, once per day.",
+              "People on your VIP list, if your plan has it.",
+              "Messages are not held back. They are in Slack when you open it, and mails from Slack have their own setting."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Useful together with it",
+        "body": [
+          {
+            "text": "Set **Mentions and direct messages** instead of **Everything** as the general level, so that the working day gets quieter too. For words that you must not miss, there are **Channel keywords**: you get an alert when one of them is used in a channel you have joined. Only exact matches count."
+          }
+        ]
+      },
+      {
+        "heading": "Holidays and undo",
+        "body": [
+          {
+            "text": "For a week off use the [pause](/fix/slack-pause-notifications) with a custom end, and leave the schedule alone. To remove the schedule choose **Every day** and hours that cover the whole day."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Examples for the three choices",
+      "head": [
+        "Choice",
+        "Fits",
+        "Weekend"
+      ],
+      "rows": [
+        [
+          "Every day",
+          "Same hours all week, for example on call",
+          "Alerts in these hours"
+        ],
+        [
+          "Weekdays",
+          "Monday to Friday",
+          "Quiet"
+        ],
+        [
+          "Custom",
+          "Part time, shifts, a free Friday",
+          "As you set it"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Slack Help: Pause your notifications",
+        "url": "https://slack.com/help/articles/214908388-Pause-your-Slack-notifications",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Slack Help: Configure your notifications",
+        "url": "https://slack.com/help/articles/201355156-Configure-your-Slack-notifications",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Slack Help: Default Do Not Disturb hours",
+        "url": "https://slack.com/help/articles/214888418-Set-default-Do-Not-Disturb-hours",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "slack-pause-notifications",
+      "windows-do-not-disturb"
+    ]
+  },
+  {
+    "slug": "teams-notifications",
+    "app": "Microsoft Teams",
+    "title": "Quieter Microsoft Teams: channels, meetings, missed emails",
+    "description": "Quiet one Teams channel, stop banners during meetings and end the missed activity emails. Three settings, where each one is, and what still gets through.",
+    "lead": "Teams talks to you in three ways: a banner, a number in the Activity feed and a mail about what you did not read. Each can be reduced without touching the others.",
+    "answer": "For one channel open its More channel options, Manage notifications, and choose only the Activity feed or turn posts off. For quiet in meetings turn off Show notifications during calls and meetings under Settings, Notifications and activity. The mails have a list there called Missed activity emails, with a choice to turn them off.",
+    "variants": [
+      {
+        "fix": "teams-quiet-channel-desktop",
+        "id": "channel",
+        "label": "One channel",
+        "more": "Only Activity feed is a good middle way: no banner, but a number that you can look at later."
+      },
+      {
+        "fix": "teams-notify-during-meetings",
+        "id": "meetings",
+        "label": "During meetings",
+        "more": "This is the switch that keeps a private chat out of the screen you share."
+      },
+      {
+        "fix": "teams-missed-activity-emails",
+        "id": "emails",
+        "label": "Missed activity emails",
+        "more": "If you read Teams every day, these mails only tell you what you already know."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "All channels at once",
+        "body": [
+          {
+            "text": "Under **Chats and channels** in the same settings there is a list of types, for example replies to posts and threads you follow. For each one you choose banner and feed, feed only, or **Off**. This is the place to start if every channel is too loud, and the menu of the single channel is for the exceptions."
+          }
+        ]
+      },
+      {
+        "heading": "Channels with threads",
+        "body": [
+          {
+            "text": "Newer channels can have the Threads layout. Their menu has two more choices: **Include thread replies** and following all new threads by itself. If one post brings you fifty alerts, one of these is on."
+          }
+        ]
+      },
+      {
+        "heading": "Chats of meetings",
+        "body": [
+          {
+            "list": [
+              "For meetings you accepted, the chat notifies you by default.",
+              "For meetings you marked as tentative or did not answer, the default is **Mute until I join or send a message**.",
+              "Both are under **Meetings**. Set the first one to mute as well if the chat of a large meeting goes on for hours."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Everything quiet for a while",
+        "body": [
+          {
+            "text": "**Mute all notifications (except for calls and meetings)** is a single switch, but Microsoft offers it in Teams for Windows only. On a Mac use the system’s Focus. On Windows you can also use [do not disturb](/fix/windows-do-not-disturb), which covers all other programs too."
+          }
+        ]
+      },
+      {
+        "heading": "If a choice is missing",
+        "body": [
+          {
+            "text": "Your company can manage Teams, and the free version of Teams has help pages of its own. The settings have a search field at the top; type a word such as email or channel. On the phone the path is your profile picture, then **Notifications**, and it has its own switches."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "From loud to quiet",
+      "head": [
+        "Setting",
+        "Banner",
+        "Activity feed",
+        "Mail"
+      ],
+      "rows": [
+        [
+          "Activity feed and banner",
+          "Yes",
+          "Yes",
+          "By its own setting"
+        ],
+        [
+          "Only Activity feed",
+          "No",
+          "Yes",
+          "By its own setting"
+        ],
+        [
+          "Off for this channel",
+          "No",
+          "No",
+          "By its own setting"
+        ],
+        [
+          "Missed activity emails off",
+          "As before",
+          "As before",
+          "No"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Microsoft: Manage notifications in Teams",
+        "url": "https://support.microsoft.com/en-us/teams/notifications-settings/manage-notifications-in-microsoft-teams",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Microsoft: Manage channel notifications in Teams",
+        "url": "https://support.microsoft.com/en-us/teams/teams-channels/manage-channel-notifications-in-microsoft-teams",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Microsoft: Notifications and do not disturb in Windows",
+        "url": "https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "slack-pause-notifications",
+      "windows-app-notifications",
+      "linkedin-push-notifications"
+    ]
+  }
+]

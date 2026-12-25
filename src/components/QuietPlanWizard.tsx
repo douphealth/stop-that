@@ -1,9 +1,10 @@
 import { Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { ArrowRight, Bookmark, Check, Clock, Sparkles, X } from "lucide-react";
-import { apps, categories, deviceLabel, emptyFilters, fixes, type Fix } from "@/lib/fixes";
+import { apps, categories, deviceLabel, fixes, type Fix } from "@/lib/fixes";
 import { AppBadge } from "@/components/AppBadge";
 import { StatusBadge } from "@/components/StatusBadge";
+import { fixLink } from "@/lib/guide-links";
 import { useSaved } from "@/lib/saved";
 
 export function QuietPlanWizard({ open, onClose }: { open: boolean; onClose: () => void }) {
@@ -244,9 +245,7 @@ export function QuietPlanWizard({ open, onClose }: { open: boolean; onClose: () 
                 {plan.map((fix) => (
                   <Link
                     key={fix.slug}
-                    to="/fix/$slug"
-                    params={{ slug: fix.slug }}
-                    search={emptyFilters}
+                    {...fixLink(fix.slug)}
                     onClick={onClose}
                     className="flex items-center justify-between gap-3 rounded-2xl border border-border bg-secondary/40 p-3.5 transition hover:border-primary/60"
                   >

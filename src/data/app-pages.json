@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "iphone",
+    "app": "iPhone",
+    "title": "iPhone notification settings: which switch does what",
+    "description": "Lock Screen, sounds, badges, summaries, Focus and emergency alerts on iPhone: start from what bothers you and go straight to the switch that stops it.",
+    "lead": "The iPhone has more than one place for quiet. Settings, Notifications holds most of it, Focus holds the rest, and some apps keep a list of their own.",
+    "answer": "Decide first whether one app is the problem or the hour of the day. For one app open its page under Settings, Notifications. For a time of day use a Focus, and for messages that can wait use the Scheduled Summary. Emergency alerts are at the very end of the same page.",
+    "sections": [
+      {
+        "heading": "In which order to try things",
+        "body": [
+          {
+            "list": [
+              "**One app is too loud.** Take away the sound or the red number before you block it. Often that is enough.",
+              "**Many apps are a little too loud.** Put them in a summary, twice a day. That is one setting instead of twenty.",
+              "**Everything is too much at certain hours.** Then it is not about apps. A Focus for work or sleep does more than any list of switches.",
+              "**Only other people should not read along.** Leave the alerts on and hide their text."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which setting wins",
+        "body": [
+          {
+            "text": "An app’s own page is stronger than the general page: if previews are off for everybody but on for one app, that app shows its text. A Focus comes on top of both while it is active. Time-sensitive alerts can pass a Focus, and emergency alerts of the authorities follow rules of their own."
+          },
+          {
+            "text": "So if something gets through although you were sure that you had turned it off, look in this order: the app’s page, the Focus that is active, the time-sensitive option, and last the settings inside the app."
+          }
+        ]
+      },
+      {
+        "heading": "Settings that are not in the iPhone’s list",
+        "body": [
+          {
+            "text": "Some choices exist only inside an app. [WhatsApp hides message text](/fix/whatsapp-hide-message-previews) with a switch of its own, [Snapchat](/fix/snapchat-notifications) and [Instagram](/fix/instagram-notifications) sort their alerts by type, and [YouTube](/apps/youtube) separates recommendations from your subscriptions. Offers from [Uber Eats](/fix/uber-eats-promotions) are chosen at Uber, because the iPhone cannot tell an offer from an order."
+          }
+        ]
+      },
+      {
+        "heading": "The same app on a Mac",
+        "body": [
+          {
+            "text": "A Mac keeps its own list, app by app, so a chat you silenced on the phone may still show a banner on the desk: see [notifications on Mac](/fix/mac-app-notifications). Do not forget the second device before you conclude that a switch does not work."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "What bothers you, and where to go",
+      "head": [
+        "What bothers you",
+        "Page",
+        "Place on the iPhone"
+      ],
+      "rows": [
+        [
+          "A red number, a sound or everything from one app",
+          "[Badges, sounds or all alerts](/fix/iphone-app-notifications)",
+          "Notifications, the app"
+        ],
+        [
+          "Others can read my messages",
+          "[Previews on the Lock Screen](/fix/iphone-hide-lockscreen-previews)",
+          "Notifications, Show Previews"
+        ],
+        [
+          "Shops and news all day long",
+          "[Scheduled Summary](/fix/iphone-scheduled-summary)",
+          "Notifications, Scheduled Summary"
+        ],
+        [
+          "An app speaks up during a Focus",
+          "[Time-sensitive alerts](/fix/iphone-time-sensitive-alerts)",
+          "Notifications, the app"
+        ],
+        [
+          "A machine rewrites my messages",
+          "[Apple Intelligence in alerts](/fix/iphone-apple-intelligence-notifications)",
+          "Notifications, and Mail"
+        ],
+        [
+          "A siren at night",
+          "[AMBER and other emergency alerts](/fix/iphone-government-alerts)",
+          "Notifications, last section"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Apple: Change notification settings on iPhone",
+        "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: Allow or silence notifications for a Focus",
+        "url": "https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Apple: View and respond to notifications",
+        "url": "https://support.apple.com/guide/iphone/view-and-respond-to-notifications-iph6534c01bc/ios",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "safari-iphone-popups",
+      "safari-hide-page-items",
+      "whatsapp-hide-message-previews"
+    ]
+  },
+  {
+    "slug": "android",
+    "app": "Android",
+    "title": "Android notification settings: which switch does what",
+    "description": "Categories, Silent, bubbles, lock screen, Do Not Disturb and emergency alerts on Android: find the setting that fits, and what to do if your phone names it differently.",
+    "lead": "Android can be quieter in small steps: one kind of message, one app, one chat or the whole phone. The names change from maker to maker, the idea behind them does not.",
+    "answer": "Hold the notification that bothers you. The menu that opens belongs to exactly this kind of message, and there you can make it silent or switch it off. For quiet hours use Do Not Disturb, which Google’s current guide puts under Settings, Modes. Emergency alerts have a page of their own.",
+    "sections": [
+      {
+        "heading": "Do Not Disturb, and what still comes through",
+        "body": [
+          {
+            "text": "Do Not Disturb silences the phone as a whole. You decide which people, which apps and which other sounds are let through, for example alarms and calendar events. **Allow repeat callers** lets a call through if the same person rings twice in 15 minutes. You can also choose how long it lasts, so that you do not forget to end it."
+          },
+          {
+            "text": "Critical notifications are shown in any case: Google’s example is a security message of the system. Next to Do Not Disturb, under **Modes**, there are a Bedtime mode with a start and an end time and a Driving mode that comes on by itself."
+          }
+        ]
+      },
+      {
+        "heading": "One word, several names",
+        "body": [
+          {
+            "list": [
+              "**Silent** is the same on most phones. Its opposite is called Default on a Pixel and Alerting in Google’s general guide.",
+              "**Categories** may be hidden behind Notification categories, or be missing if the app does not use them.",
+              "**Bubbles** are under Floating notifications on a Samsung Galaxy.",
+              "**Notification cooldown** is described by Google for Pixel phones with Android 14 or later.",
+              "If a path on this site does not fit, open Settings and type one of these words in the search field at the top."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "When it is the app and not the phone",
+        "body": [
+          {
+            "text": "Android can only switch what the app has separated. [YouTube recommendations](/fix/youtube-recommended-notifications), [Instagram types](/fix/instagram-notifications) and [Gmail labels](/fix/gmail-label-notifications-android) are chosen inside the app. Messages from websites come through the browser: look at [Chrome notifications](/fix/chrome-site-notifications) if an alert carries the name of a page and not of an app."
+          }
+        ]
+      },
+      {
+        "heading": "Test before you trust it",
+        "body": [
+          {
+            "text": "After a change let somebody send you a message, or send one from another device. That takes a minute and shows two things at once: whether the alert is gone, and whether the ones you need still arrive. If your phone has the **notification history**, look there after a day for what you did not hear."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "What bothers you, and where to go",
+      "head": [
+        "What bothers you",
+        "Page",
+        "How far it goes"
+      ],
+      "rows": [
+        [
+          "Offers from an app I need",
+          "[One type of notification](/fix/android-selective-app-notifications)",
+          "One category"
+        ],
+        [
+          "It rings, but it is not urgent",
+          "[Silent notifications](/fix/android-silent-notifications)",
+          "One app or one type"
+        ],
+        [
+          "Twenty sounds in one minute",
+          "[Cooldown for a burst](/fix/android-silent-notifications#cooldown)",
+          "Whole phone, for a moment"
+        ],
+        [
+          "A round chat picture on the screen",
+          "[Chat bubbles](/fix/android-chat-bubbles)",
+          "One chat or all"
+        ],
+        [
+          "Others can read my messages",
+          "[Text on the lock screen](/fix/android-hide-lockscreen-previews)",
+          "Whole phone or one app"
+        ],
+        [
+          "A siren at night",
+          "[AMBER and other alerts](/fix/android-emergency-alerts)",
+          "One type of alert"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "Android Help: Control notifications",
+        "url": "https://support.google.com/android/answer/9079661?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Android Help: Modes and Do Not Disturb",
+        "url": "https://support.google.com/android/answer/9069335?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Pixel Help: Modes and Do Not Disturb",
+        "url": "https://support.google.com/pixelphone/answer/6111295?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "Pixel Help: Advanced notification features",
+        "url": "https://support.google.com/pixelphone/answer/16786524?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "uber-eats-promotions",
+      "chrome-popups",
+      "snapchat-notifications"
+    ]
+  },
+  {
+    "slug": "youtube",
+    "app": "YouTube",
+    "title": "YouTube settings to turn off: autoplay, alerts, dubbing",
+    "description": "Autoplay, moving previews, recommended video alerts, machine dubbing and the break reminder: five things YouTube does by itself, and the switch for each.",
+    "lead": "YouTube does several things without being asked, and they are easy to mix up. Each has a switch of its own, and turning off one changes nothing in the others.",
+    "answer": "Next video by itself: Settings, Autoplay. Pictures that move in the feed: Settings, General, Playback in feeds. Alerts for videos you never asked for: Settings, Notifications, Recommended videos. You reach all of them through your profile picture in the app.",
+    "sections": [
+      {
+        "heading": "Per phone or for the whole account?",
+        "body": [
+          {
+            "text": "This is the question that causes most trouble. Autoplay is kept per device, so the TV goes on after you turned it off on the phone. The bell of a channel belongs to your account. Previews in the feed are a setting of the app on this phone. If something comes back, first ask on which device you changed it."
+          }
+        ]
+      },
+      {
+        "heading": "A quiet evening in four steps",
+        "body": [
+          {
+            "list": [
+              "Turn off **Autoplay** on the device you use in bed.",
+              "Switch on **Disable sounds & vibrations** for the night.",
+              "Let the **bedtime reminder** wait until the video is over.",
+              "Set the bell of the loudest channels to **None** or **Personalized**."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What none of these switches does",
+        "body": [
+          {
+            "text": "They do not change what the Home feed suggests, and they do not remove ads. YouTube’s help pages that we read for this site name no switch for either, so we do not list one. The reminders for a break and for bedtime can be waved away. For a fixed limit use the tools of your phone."
+          }
+        ]
+      },
+      {
+        "heading": "Shorts are a case of their own",
+        "body": [
+          {
+            "text": "The endless row of short videos follows neither Autoplay nor Playback in feeds. YouTube mentions a separate setting called **Shorts Autoscroll** for moving on by itself. If only Shorts bother you, look for that name first. The help menu of YouTube also lists a page about a feed limit for Shorts."
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "What you see, and the switch behind it",
+      "head": [
+        "What you see",
+        "Page",
+        "Counts for"
+      ],
+      "rows": [
+        [
+          "The next video starts",
+          "[Autoplay](/fix/youtube-next-video-autoplay)",
+          "This device"
+        ],
+        [
+          "Pictures move while you scroll",
+          "[Previews in the feed](/fix/youtube-feed-preview)",
+          "The app on this phone"
+        ],
+        [
+          "Alerts from channels you never followed",
+          "[Recommended videos](/fix/youtube-recommended-notifications)",
+          "Push notifications"
+        ],
+        [
+          "A strange voice in a known video",
+          "[Auto-dubbing](/fix/youtube-original-audio)",
+          "One video, or your languages"
+        ],
+        [
+          "A question whether you want a break",
+          "[Break reminder](/fix/youtube-break-reminder)",
+          "Phone and tablet app"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "YouTube Help: Autoplay videos",
+        "url": "https://support.google.com/youtube/answer/6327615?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "YouTube Help: Use the inline player (app)",
+        "url": "https://support.google.com/youtube/answer/7640367?co=GENIE.Platform%3DAndroid&hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "YouTube Help: Manage YouTube notifications",
+        "url": "https://support.google.com/youtube/answer/3382248?hl=en",
+        "read": "2026-12-25"
+      },
+      {
+        "label": "YouTube Help: Take a break reminder",
+        "url": "https://support.google.com/youtube/answer/9012523?hl=en",
+        "read": "2026-12-25"
+      }
+    ],
+    "read": "2026-12-25",
+    "related": [
+      "spotify-notifications",
+      "chrome-site-notifications",
+      "iphone-scheduled-summary"
+    ]
+  }
+]
