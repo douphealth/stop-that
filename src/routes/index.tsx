@@ -1,5 +1,5 @@
 import { createFileRoute, Link, stripSearchParams } from "@tanstack/react-router";
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import {
   ArrowUpRight,
   Ban,
@@ -99,6 +99,14 @@ function Index() {
   const update = (values: Partial<typeof filters>, replace = false) =>
     navigate({ search: (prev) => ({ ...prev, ...values }), replace, resetScroll: false });
 
+  // The results stand far below the search field. Smooth or not is decided by the stylesheet, which respects reduced motion.
+  const resultsRef = useRef<HTMLDivElement>(null);
+  const showResults = () =>
+    requestAnimationFrame(() => {
+      resultsRef.current?.focus({ preventScroll: true });
+      resultsRef.current?.scrollIntoView({ block: "start" });
+    });
+
   const results = useMemo(() => filterFixes(fixes, filters, saved), [filters, saved]);
   const appCounts = useMemo(
     () => Object.fromEntries(apps.map((a) => [a, fixes.filter((f) => f.app === a).length])),
@@ -149,6 +157,10 @@ function Index() {
             <input
               value={filters.q}
               onChange={(e) => update({ q: e.target.value }, true)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" && !e.nativeEvent.isComposing) showResults();
+              }}
+              enterKeyHint="search"
               placeholder="Search an app or annoyance…"
               aria-label="Search fixes"
               className="w-full min-w-0 bg-transparent text-base outline-none placeholder:text-muted-foreground"
@@ -176,8 +188,11 @@ function Index() {
               <button
                 type="button"
                 key={q}
-                onClick={() => update({ q })}
-                className="inline-flex items-center gap-1 rounded-full border border-border bg-card/70 px-2.5 py-1 text-xs font-medium text-muted-foreground transition hover:border-primary/50 hover:text-foreground"
+                aria-pressed={filters.q === q}
+                onClick={() => void update({ q }).then(showResults)}
+                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-medium transition hover:border-primary/50 hover:text-foreground ${
+                  filters.q === q ? "border-primary bg-primary/15 text-foreground" : "border-border bg-card/70 text-muted-foreground"
+                }`}
               >
                 {q}
                 <ArrowUpRight className="size-3 opacity-60" />
@@ -381,17 +396,18 @@ function Index() {
         </div>
       </section>
 
-      <div className="my-6 flex flex-wrap items-center justify-between gap-2">
+      <div ref={resultsRef} tabIndex={-1} className="my-6 flex scroll-mt-24 flex-wrap items-center justify-between gap-2 outline-none">
         <div className="flex items-center gap-3">
           <p aria-live="polite" className="text-sm text-muted-foreground">
             Showing <span className="font-mono font-bold text-foreground">{results.length}</span>{" "}
             {results.length === 1 ? "fix" : "fixes"}
+            {filters.q.trim() && <> for “{filters.q.trim()}”</>}
           </p>
           {filtered && (
             <button
               type="button"
               onClick={() => navigate({ search: emptyFilters, resetScroll: false })}
-              className="inline-flex items-center gap-1 rounded-full bg-primary/15 px-2.5 py-0.5 text-xs font-semibold text-primary transition hover:bg-primary/25"
+              className="inline-flex shrink-0 items-center gap-1 rounded-full bg-primary/15 px-2.5 py-0.5 text-xs font-semibold text-primary transition hover:bg-primary/25"
             >
               <RotateCcw className="size-3" /> Reset filters
             </button>
